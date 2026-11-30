@@ -74,7 +74,7 @@ Second paragraph.`,                 // empty line = new paragraph
 | A1 | about 150 | 8 | 6 | 6 to 7 (with word box) |
 | A2 | about 250 | 10 | 8 | 8 |
 | B1 | about 350 | 10 | 8 | 8 |
-| B2 | about 450 to 500 | 12 | 10 | 10 |
+| B2 | about 450 | 12 | 10 | 10 |
 
 B1 and B2 questions use different words from the text and are not in text order, so students must understand, not just find matching words.
 
