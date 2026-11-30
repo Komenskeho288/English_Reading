@@ -1,6 +1,13 @@
-# "Send to my teacher": setting it up (once, about 10 minutes)
+# "Send to my teacher": results and writing (set up once, about 10 minutes)
 
 When a student presses **Send to my teacher**, their writing goes straight into a Google Sheet in **your** school Google Drive. Each class gets its own tab: date, name, class, school account, text, level, number of words, the writing itself, and an empty column for your mark or comment.
+
+The last step of every text, **Send to my teacher**, has two buttons:
+
+- **Send my results** adds a row to the **Scores** tab: date, name, class, school account, text, level, try number (1st, 2nd … time this student sent this text), the scores for Questions, Words and Gaps, the total and the total in %. Only the student's **first try** at each task counts, so scores can't be pushed up by guessing again.
+- **Send my writing** adds the text to the class tab (as described above).
+
+A **Summary** tab updates itself: one line per student with how many results they have sent, their average % and their best %.
 
 Nothing goes through Claude or any other company. It all stays in your school Google account, and it's free.
 
@@ -36,7 +43,7 @@ Optional: to get an email for every text as well, change `const EMAIL_ME = false
    If you see "Google hasn't verified this app", click **Advanced** → **Go to … (unsafe)**. That's normal for a script you wrote yourself.
 6. Copy the **Web app URL**. It starts with `https://script.google.com/macros/s/` and ends with `/exec`.
 
-Test it: paste the URL into a new browser tab. You should see **"It works!"**.
+Test it: paste the URL into a new browser tab. You should see **"You're signed in"**.
 
 ## Step 4. Add yourself to the website
 
@@ -60,5 +67,6 @@ The website remembers the name, class and code on the student's device, so they 
 
 - **Students** type their name, class and teacher code. Because access is limited to your school, they must be signed in to their **school** Google account, and the Sheet also records which account sent the text. That way nobody outside the school can send rubbish.
 - **If students get a Google error page** when they press Send, it's usually because they're signed in to several Google accounts in the same browser. Ask them to use a browser profile with only their school account. If that's a problem for many students, go back to Step 3 (**Deploy** → **Manage deployments** → ✏️) and set **Who has access** to **Anyone**. The URL stays the same, but the "School account" column will then be empty.
+- **Students who are not signed in** can still read and do every exercise; signing in is only needed to send. If they press Send while signed out, Google shows its sign-in page in the new tab. After they sign in, Google shows "You're signed in": they go back to the reading tab and press Send again. Nothing is lost: their writing and their scores stay on the page (and on the device, even if they reload it).
 - **Changing the script later:** after editing Code.gs, use **Deploy** → **Manage deployments** → ✏️ → **Version: New version** → **Deploy**. The URL doesn't change.
 - **Privacy:** only you can open the Sheet. It holds students' names, classes and texts, so treat it like any other class record and delete old rows at the end of the school year.

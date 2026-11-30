@@ -301,6 +301,9 @@ body.text-docked { padding-top: 42vh; }
 /* Writing */
 textarea.write { width: 100%; min-height: 200px; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 12px 14px; font-size: 1.05rem; line-height: 1.7; resize: vertical; }
 .task { background: var(--accent-soft); border-radius: 8px; padding: 12px 14px; margin: 0 0 12px; font-weight: 500; }
+.res { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 12px; }
+.res-item { display: grid; gap: 0; }
+.res-item b { font-family: var(--font-display); font-size: 1.1rem; }
 .send { margin-top: 18px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
 .send h3 { font-size: 1.1rem; margin-bottom: 10px; }
 .send-fields { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -556,6 +559,7 @@ function renderLesson(L) {
   if (D.vocab.length) steps.push(["words", "Words"]);
   if (D.gaps.length) steps.push(["gaps", "Fill the gaps"]);
   if (L.writing) steps.push(["write", "Write"]);
+  if (TEACHERS_.length) steps.push(["send", "Send"]);
   const num = id => steps.findIndex(s => s[0] === id) + 1;
   const g = groups().find(g => g.includes(L));
   const nWords = D.T.words.length;
@@ -639,19 +643,30 @@ function renderLesson(L) {
         <p class="task">${esc(L.writing)}</p>
         <textarea class="write" id="write-${esc(L.id)}" aria-label="Your text" placeholder="Start writing here…"></textarea>
         <div class="row-btns"><span class="wcount" id="w-count">0 words</span><button class="btn" id="w-copy">Copy my text</button><span class="small" id="w-msg" aria-live="polite"></span></div>
-        ${TEACHERS_.length ? `
+        <p class="small">Your text is kept on this device while you write.${TEACHERS_.length ? " When you finish, send it to your teacher in the last step." : " Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom."}</p>
+      </section>` : ""}
+
+      ${TEACHERS_.length ? `
+      <section class="step" id="s-send" aria-labelledby="h-send">
+        ${stepHead(num("send"), "send", "Send to my teacher")}
+        <p class="hint">Send your results${L.writing ? " and your writing" : ""} to your teacher. Only your first try at each task counts.</p>
+        <div class="res" id="res" aria-live="polite"></div>
         <form class="send" id="send-form" method="post" action="" target="_blank">
-          <h3>Send it to your teacher</h3>
           <div class="send-fields">
             <label>First name and surname<input name="name" id="s-name" required maxlength="60" autocomplete="name"></label>
             <label>Class<input name="cls" id="s-cls" required maxlength="20" placeholder="e.g. 8.A"></label>
             <label>Teacher code<input name="code" id="s-code" required maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="from your teacher"></label>
           </div>
           <p class="small" id="s-who" aria-live="polite"></p>
-          <input type="hidden" name="title" value="${esc(L.title)}"><input type="hidden" name="level" value="${esc(L.level || "")}"><input type="hidden" name="text" id="s-text">
-          <div class="row-btns"><button class="btn primary" type="submit" id="s-send">Send to my teacher</button><span class="small" id="s-msg" aria-live="polite"></span></div>
-          <p class="small">A new tab opens to confirm that your text has arrived. Use your school Google account.</p>
-        </form>` : `<p class="small">Your text is kept on this device while you write. Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom.</p>`}
+          <input type="hidden" name="title" value="${esc(L.title)}"><input type="hidden" name="level" value="${esc(L.level || "")}">
+          <input type="hidden" name="text" id="f-text"><input type="hidden" name="quiz" id="f-quiz"><input type="hidden" name="vocab" id="f-vocab"><input type="hidden" name="gaps" id="f-gaps"><input type="hidden" name="writingWords" id="f-ww">
+          <div class="row-btns">
+            <button class="btn primary" type="submit" name="kind" value="scores" id="s-send-scores">Send my results</button>
+            ${L.writing ? `<button class="btn primary" type="submit" name="kind" value="writing" id="s-send-text">Send my writing</button>` : ""}
+            <span class="small" id="s-msg" aria-live="polite"></span>
+          </div>
+          <p class="small">A new tab opens to confirm that it has arrived. You need to be signed in with your <b>school Google account</b>. If Google asks you to sign in, do it, then come back to this tab and press Send again. Your work stays here.</p>
+        </form>
       </section>` : ""}
     </div></div>
     <button class="btn primary txt-fab" id="txt-fab" type="button" hidden>${ICON.book}<span>Show the text</span></button>
@@ -763,6 +778,18 @@ function renderLesson(L) {
   if ($("#ra-rate")) $("#ra-rate").onchange = e => { setPref("rate", e.target.value); if (audio) { audio.playbackRate = rate(); audio.defaultPlaybackRate = rate(); } else if (speaking) startSpeech(speakFrom); };
   if ($("#ra-accent")) $("#ra-accent").onchange = e => { setPref("accent", e.target.value); const y = window.scrollY; renderLesson(L); window.scrollTo(0, y); };
 
+  /* This visit's first-try scores, for "Send my results". */
+  /* Kept on this device, so reloading the page (for example after signing in to Google) loses nothing. */
+  const RES = (() => { try { return Object.assign({ quiz: "", vocab: "", gaps: "" }, JSON.parse(getPref("res-" + L.id, "{}"))); } catch (e) { return { quiz: "", vocab: "", gaps: "" }; } })();
+  const wordsIn = t => (String(t || "").match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
+  function showRes() {
+    setPref("res-" + L.id, JSON.stringify(RES));
+    const box = $("#res"); if (!box) return;
+    const ta_ = $("textarea.write");
+    const rows = [D.questions.length && ["Questions", RES.quiz], D.vocab.length && ["Words", RES.vocab], D.gaps.length && ["Gaps", RES.gaps], ta_ && ["Writing", wordsIn(ta_.value) ? wordsIn(ta_.value) + " words" : ""]].filter(Boolean);
+    box.innerHTML = rows.map(([k, v]) => `<span class="res-item"><span class="label">${k}</span><b>${v ? esc(v) : "not done yet"}</b></span>`).join("");
+  }
+
   /* ----- 2. Questions ----- */
   const answered = {};
   app.querySelectorAll(".q").forEach(fs => {
@@ -776,7 +803,7 @@ function renderLesson(L) {
       if (Object.keys(answered).length === D.questions.length) {
         const ok = Object.values(answered).filter(Boolean).length;
         $("#qscore").textContent = `Score: ${ok} out of ${D.questions.length} right first time.`;
-        saveProgress(L.id, "quiz", `${ok}/${D.questions.length}`);
+        saveProgress(L.id, "quiz", `${ok}/${D.questions.length}`); RES.quiz = `${ok}/${D.questions.length}`; showRes();
       }
     });
   });
@@ -808,7 +835,7 @@ function renderLesson(L) {
       mds.forEach(b => { const d = +b.dataset.i, right = pairs[d] === d;
         if (right) { ok++; b.classList.add("right"); b.disabled = true; const w = mws.find(x => +x.dataset.i === d); w.classList.add("right"); w.disabled = true; }
         else { b.classList.add("wrong"); delete pairs[d]; } });
-      if (!checked) { checked = true; saveProgress(L.id, "words", `${ok}/${D.vocab.length}`); }
+      if (!checked) { checked = true; saveProgress(L.id, "words", `${ok}/${D.vocab.length}`); RES.vocab = `${ok}/${D.vocab.length}`; showRes(); }
       $("#mscore").textContent = ok === D.vocab.length ? `All ${ok} right!` : `${ok} of ${D.vocab.length} right. The red ones are wrong: match them again and check.`;
       draw();
     };
@@ -831,7 +858,7 @@ function renderLesson(L) {
         else inp.classList.add("no");
       });
       if (first && empty === total) { $("#gscore").textContent = "Fill in the gaps first."; return; }
-      if (first) { first = false; saveProgress(L.id, "gaps", `${ok}/${total}`); $("#g-show").hidden = false; }
+      if (first) { first = false; saveProgress(L.id, "gaps", `${ok}/${total}`); RES.gaps = `${ok}/${total}`; showRes(); $("#g-show").hidden = false; }
       $("#gscore").textContent = ok === total ? `All ${total} right!` : `${ok} of ${total} right. Correct the red gaps and check again, or show the answers.`;
       if (L.gapBank) { const done = inputs.filter(i => i.disabled).map(i => D.gaps[+i.dataset.g][+i.dataset.p].answers[0]); app.querySelectorAll(".bank span").forEach(s => { const k = done.indexOf(s.textContent); if (k >= 0) { s.classList.add("done"); done.splice(k, 1); } else s.classList.remove("done"); }); }
     };
@@ -851,28 +878,35 @@ function renderLesson(L) {
     ta.value = getPref(key, "");
     const count = () => { const n = (ta.value.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length; $("#w-count").textContent = `${n} ${n === 1 ? "word" : "words"}`; };
     count();
-    ta.oninput = () => { count(); setPref(key, ta.value); };
+    ta.oninput = () => { count(); setPref(key, ta.value); showRes(); };
     $("#w-copy").onclick = async () => {
       try { await navigator.clipboard.writeText(ta.value); $("#w-msg").textContent = "Copied. Now paste it where your teacher asked."; }
       catch (e) { ta.select(); $("#w-msg").textContent = "Press Ctrl+C (or Copy) to copy the selected text."; }
     };
-    const form = $("#send-form");
-    if (form) {
-      $("#s-name").value = getPref("name", ""); $("#s-cls").value = getPref("class", ""); $("#s-code").value = getPref("teacher", "");
-      const who = () => { const t = findTeacher($("#s-code").value);
-        form.action = t ? t.sendTo : "";
-        $("#s-who").textContent = t ? `Your text goes to ${t.name}.` : ($("#s-code").value.trim() ? "This teacher code doesn't exist. Check it with your teacher." : "Your teacher gives you a code, so your text goes only to them.");
-        $("#s-send").disabled = !t; return t; };
-      $("#s-code").oninput = who; who();
-      form.onsubmit = e => {
-        const t = who(); if (!t) { e.preventDefault(); return; }
-        const words = (ta.value.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
-        if (words < 3) { e.preventDefault(); $("#s-msg").textContent = "Write your text first."; ta.focus(); return; }
-        setPref("name", $("#s-name").value.trim()); setPref("class", $("#s-cls").value.trim()); setPref("teacher", t.code.toUpperCase());
-        $("#s-text").value = ta.value;
-        $("#s-msg").textContent = `Sending ${words} words… Check the new tab.`;
-      };
-    }
+  }
+
+  /* ----- Send to my teacher (results and writing) ----- */
+  const form = $("#send-form");
+  if (form) {
+    showRes();
+    $("#s-name").value = getPref("name", ""); $("#s-cls").value = getPref("class", ""); $("#s-code").value = getPref("teacher", "");
+    const btns = [...form.querySelectorAll("button[type=submit]")];
+    const who = () => { const t = findTeacher($("#s-code").value);
+      form.action = t ? t.sendTo : "";
+      $("#s-who").textContent = t ? `This goes to ${t.name}.` : ($("#s-code").value.trim() ? "This teacher code doesn't exist. Check it with your teacher." : "Your teacher gives you a code, so your work goes only to them.");
+      btns.forEach(b => b.disabled = !t); return t; };
+    $("#s-code").oninput = who; who();
+    form.onsubmit = e => {
+      const t = who(); if (!t) { e.preventDefault(); return; }
+      const kind = e.submitter && e.submitter.value === "writing" ? "writing" : "scores";
+      const ta_ = $("textarea.write"), n = ta_ ? wordsIn(ta_.value) : 0;
+      if (kind === "writing" && n < 3) { e.preventDefault(); $("#s-msg").textContent = "Write your text first (step " + num("write") + ")."; ta_.focus(); return; }
+      if (kind === "scores" && !RES.quiz && !RES.vocab && !RES.gaps) { e.preventDefault(); $("#s-msg").textContent = "Do at least one task first."; return; }
+      setPref("name", $("#s-name").value.trim()); setPref("class", $("#s-cls").value.trim()); setPref("teacher", t.code.toUpperCase());
+      $("#f-text").value = kind === "writing" ? ta_.value : "";
+      $("#f-quiz").value = RES.quiz; $("#f-vocab").value = RES.vocab; $("#f-gaps").value = RES.gaps; $("#f-ww").value = n || "";
+      $("#s-msg").textContent = kind === "writing" ? `Sending ${n} words… Check the new tab.` : "Sending your results… Check the new tab.";
+    };
   }
   window.scrollTo(0, 0);
 }
