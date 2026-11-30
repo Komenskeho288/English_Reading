@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Lexend:wght@300;400;500;600&display=swap">
+<style>
+:root {
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --ink: #15203a;
+  --muted: #56627c;
+  --line: #dbe2ee;
+  --accent: #2346c4;
+  --accent-soft: #e4eafc;
+  --good: #1d7f47;
+  --good-soft: #def3e6;
+  --bad: #b8332b;
+  --bad-soft: #fbe3e1;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1321; --surface: #171f33; --ink: #e7ecf6; --muted: #9ba7c0; --line: #2a3552;
+    --accent: #93abff; --accent-soft: #1f2b4f;
+    --good: #5fd08e; --good-soft: #143524; --bad: #ff867c; --bad-soft: #3d1a18;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1321; --surface: #171f33; --ink: #e7ecf6; --muted: #9ba7c0; --line: #2a3552;
+  --accent: #93abff; --accent-soft: #1f2b4f;
+  --good: #5fd08e; --good-soft: #143524; --bad: #ff867c; --bad-soft: #3d1a18;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+[hidden] { display: none !important; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.15; margin: 0; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.55; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+
+/* Header */
+.site-head { margin-bottom: 28px; }
+.brand { font-size: clamp(2rem, 6vw, 3rem); font-weight: 800; letter-spacing: -0.02em; }
+.tagline { color: var(--muted); margin: 6px 0 0; max-width: 56ch; }
+
+/* Filters */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; align-items: center; }
+.label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.chip { border: 1px solid var(--line); background: var(--surface); padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.filters .chip.small { padding: 4px 11px; font-size: 0.82rem; }
+.chip:disabled { opacity: 0.4; cursor: default; }
+.btn.small { padding: 4px 12px; font-size: 0.82rem; }
+.muted { color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.gtag { font-size: 0.75rem; border: 1px solid var(--line); color: var(--muted); padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
+
+/* Library */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.card h2 { font-size: 1.3rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.8rem; color: var(--muted); }
+.level { font-family: var(--font-display); font-weight: 800; font-size: 0.85rem; background: var(--accent-soft); color: var(--accent); padding: 2px 9px; border-radius: 6px; letter-spacing: 0.02em; }
+.card-link { color: inherit; text-decoration: none; }
+.num { display: inline-block; min-width: 1.6em; margin-right: 0.35em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.card-link:hover { color: var(--accent); }
+.pic { margin: 16px 0 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.pic figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
+.pic.small img { max-width: 560px; }
+/* Quiz with a picture (e.g. a map): the picture stays beside the questions on wide screens; on phones a button shows it on top. */
+.pic-hint-phone { display: none; }
+@media (min-width: 760px) {
+  .quiz-wrap.has-pic { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  .quiz-wrap.has-pic .quiz-pic { position: sticky; top: 12px; margin: 0; }
+  .pic-fab { display: none; }
+}
+@media (max-width: 759px) {
+  .quiz-wrap.has-pic .quiz-pic { display: none; }
+  .pic-hint { display: none; }
+  .pic-hint-phone { display: inline; }
+  .pic-fab:not([hidden]) { position: fixed; right: 16px; bottom: 16px; z-index: 20; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+}
+.pic-pop:not([hidden]) { position: fixed; inset: 0; z-index: 30; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.pic-pop-in { background: var(--surface); border-radius: 12px; padding: 10px; max-width: 100%; max-height: 100%; overflow: auto; text-align: center; }
+.pic-pop-in img { display: block; width: 100%; max-width: 800px; height: auto; border-radius: 8px; margin-bottom: 10px; }
+.lvls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: auto; }
+.lvl { font-family: var(--font-display); font-weight: 800; font-size: 0.95rem; text-decoration: none; border: 1px solid var(--line); background: var(--accent-soft); color: var(--accent); padding: 6px 14px; border-radius: 8px; }
+.lvl:hover { border-color: var(--accent); }
+.lvl .sc { display: block; font-family: var(--font-body, inherit); font-weight: 600; font-size: 0.75rem; line-height: 1.3; color: var(--ink, inherit); opacity: 0.85; }
+.lvl.on .sc { color: inherit; }
+.reset-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 22px 0 4px; }
+.reset-row button { font: inherit; font-size: 0.9rem; border: 1px solid var(--line); background: transparent; color: inherit; padding: 6px 12px; border-radius: 8px; cursor: pointer; }
+.reset-row button.warn { border-color: #c0392b; color: #c0392b; }
+.lvl.on { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.progress { margin-top: auto; font-size: 0.8rem; color: var(--good); font-weight: 500; min-height: 1.2em; }
+.empty { color: var(--muted); }
+
+/* Lesson */
+.back { display: inline-flex; gap: 6px; align-items: center; background: none; border: 0; padding: 4px 0; color: var(--accent); font-weight: 500; margin-bottom: 14px; }
+.lesson-head { margin-bottom: 16px; display: grid; gap: 10px; }
+.lesson-head h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 800; letter-spacing: -0.01em; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.jump a { font-size: 0.82rem; text-decoration: none; border: 1px solid var(--line); background: var(--surface); padding: 4px 10px; border-radius: 999px; color: var(--ink); }
+.jump a:hover { border-color: var(--accent); }
+.steps { display: grid; gap: 18px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; scroll-margin-top: 12px; }
+.step-title { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+.step-num { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--accent); line-height: 1; }
+.step-title h2 { font-size: 1.35rem; }
+.hint { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; max-width: 65ch; }
+
+/* Player */
+.player { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--surface); padding: 9px 16px; border-radius: 8px; font-weight: 500; font-size: 0.95rem; text-decoration: none; color: var(--ink); }
+.btn:hover:not(:disabled) { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.btn.big { padding: 12px 22px; font-size: 1.05rem; }
+.btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.field { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--muted); }
+.field select { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 8px; }
+.bar { width: 100%; height: 8px; background: var(--accent-soft); border-radius: 99px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 99px; transition: width .3s; }
+.status { font-size: 0.85rem; color: var(--muted); margin: 0; min-height: 1.4em; font-variant-numeric: tabular-nums; }
+.player .status { width: 100%; }
+.warn { background: var(--bad-soft); color: var(--bad); padding: 10px 14px; border-radius: 8px; font-size: 0.9rem; }
+
+/* Questions */
+.q { margin: 0 0 18px; border: 0; padding: 0; min-width: 0; }
+.q legend { font-weight: 500; margin-bottom: 8px; padding: 0; }
+.opts { display: grid; gap: 8px; }
+.opt { text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 14px; }
+.opt:hover:not(:disabled) { border-color: var(--accent); }
+.opt.right { background: var(--good-soft); border-color: var(--good); color: var(--good); font-weight: 500; opacity: 1; }
+.opt.wrong { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); text-decoration: line-through; opacity: 1; }
+.score { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; margin: 6px 0 0; min-height: 1.4em; }
+
+/* Typing exercises */
+.dict { display: grid; gap: 12px; }
+.ditem { display: grid; grid-template-columns: auto 1fr; gap: 10px 12px; align-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); min-width: 0; }
+.ditem.ok { border-color: var(--good); background: var(--good-soft); }
+.say { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--accent); color: var(--surface); display: grid; place-items: center; flex: none; }
+.say svg { width: 20px; height: 20px; fill: currentColor; }
+.dbody { display: grid; gap: 6px; min-width: 0; }
+.prompt { font-weight: 500; }
+.prompt span { color: var(--muted); letter-spacing: 0.1em; }
+.dinput { display: flex; gap: 8px; min-width: 0; }
+.dinput input { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 12px; font-size: 1rem; }
+.dinput input:disabled { color: var(--good); font-weight: 500; }
+.plays { font-size: 0.75rem; color: var(--muted); min-height: 1em; }
+.feedback { grid-column: 1 / -1; font-size: 0.95rem; min-width: 0; overflow-wrap: anywhere; }
+.feedback:empty { display: none; }
+.feedback .row { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.small { font-size: 0.8rem; color: var(--muted); }
+.d-ok { color: var(--good); }
+.d-bad { color: var(--bad); background: var(--bad-soft); border-radius: 3px; padding: 0 2px; font-weight: 600; }
+.d-miss { color: var(--bad); text-decoration: underline wavy; }
+.d-gap { color: var(--bad); font-weight: 600; }
+.linkish { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; font-size: 0.85rem; }
+
+/* Full dictation */
+.sent.dsel { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.dictbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+textarea.full { width: 100%; min-height: 220px; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 12px 14px; font-size: 1.05rem; line-height: 1.7; resize: vertical; }
+.result { margin-top: 14px; display: grid; gap: 12px; }
+.result .box { border: 1px solid var(--line); border-radius: 8px; padding: 14px; line-height: 1.9; font-size: 1.02rem; max-height: 420px; overflow: auto; overflow-wrap: anywhere; }
+.big-score { font-family: var(--font-display); font-weight: 800; font-size: 2rem; color: var(--accent); }
+
+/* Transcript */
+.transcript { margin-top: 14px; font-size: 1.08rem; line-height: 1.85; max-width: 65ch; }
+.transcript p { margin: 0 0 1em; }
+.sent { border-radius: 4px; cursor: pointer; transition: background .2s; }
+.sent:hover { background: var(--accent-soft); }
+.sent.now { background: var(--accent-soft); color: var(--accent); }
+
+footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
+
+/* Topics A to Z: a sticky list on the left on wide screens, a fold-out menu above the page on phones. */
+.shell { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 32px; }
+.shell .wrap { margin: 0; width: 100%; }
+.toc-side { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; padding-block: 28px 24px; }
+.toc summary { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; list-style: none; cursor: pointer; padding: 8px 0; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: " ▾"; color: var(--muted); }
+.toc[open] summary::after { content: " ▴"; }
+.toc ol { list-style: none; margin: 4px 0 0; padding: 0; font-size: 0.9rem; }
+.toc a { display: flex; gap: 6px; padding: 5px 8px; border-radius: 6px; color: var(--ink); text-decoration: none; line-height: 1.3; }
+.toc a:hover { background: var(--accent-soft); }
+.toc a[aria-current="page"] { background: var(--accent); color: var(--surface); }
+.toc a[aria-current="page"] .tnum { color: inherit; }
+.tnum { min-width: 1.7em; color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600; }
+@media (min-width: 1000px) { .toc summary { pointer-events: none; } .toc summary::after, .toc[open] summary::after { content: ""; } }
+@media (max-width: 999px) {
+  .shell { display: block; }
+  .toc-side { position: static; max-height: none; overflow: visible; padding: 12px 0 0; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 14px; }
+  .toc ol { max-height: 60vh; overflow-y: auto; padding-bottom: 8px; }
+}
+
+@media (max-width: 520px) {
+  .step { padding: 16px; }
+  .dinput { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+
+/* ---------- Reading site additions ---------- */
+:root { --hl: #ffe58a; --hl-ink: #15203a; --sent: #fff6d1; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --hl: #8a6d00; --hl-ink: #fff; --sent: #2e2a14; } }
+:root[data-theme="dark"] { --hl: #8a6d00; --hl-ink: #fff; --sent: #2e2a14; }
+
+/* The reading text */
+.reading { font-size: 1.12rem; line-height: 1.9; max-width: 68ch; margin-top: 14px; }
+.reading p { margin: 0 0 1.05em; }
+.reading .w { border-radius: 3px; transition: background .12s; }
+.reading.ra .sent.now { background: var(--sent); color: inherit; border-radius: 4px; }
+.reading.ra .w.now { background: var(--hl); color: var(--hl-ink); box-shadow: 0 0 0 2px var(--hl); }
+.reading.ra .sent { cursor: pointer; }
+.reading.ra .sent:hover { background: var(--accent-soft); }
+.reading.size-l { font-size: 1.3rem; }
+.wcount { font-size: 0.8rem; color: var(--muted); }
+
+/* Read-along switch */
+.ra-bar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding: 12px 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+.switch { display: inline-flex; align-items: center; gap: 10px; font-weight: 500; cursor: pointer; user-select: none; }
+.switch input { appearance: none; -webkit-appearance: none; width: 44px; height: 26px; border-radius: 99px; background: var(--line); position: relative; margin: 0; cursor: pointer; transition: background .15s; flex: none; }
+.switch input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: left .15s; }
+.switch input:checked { background: var(--accent); }
+.switch input:checked::after { left: 21px; }
+.ra-controls { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; width: 100%; }
+.ra-controls audio { width: 100%; }
+.ra-tip { font-size: 0.8rem; color: var(--muted); width: 100%; margin: 0; }
+
+/* Text pop-up for the exercises */
+.txt-fab:not([hidden]) { position: fixed; right: 16px; bottom: 16px; z-index: 20; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.txt-pop:not([hidden]) { position: fixed; inset: 0; z-index: 30; background: rgba(0,0,0,.55); display: flex; justify-content: flex-end; }
+.txt-pop-in { background: var(--surface); width: min(560px, 100%); height: 100%; overflow-y: auto; padding: 18px 20px 40px; box-shadow: -4px 0 20px rgba(0,0,0,.25); }
+.txt-pop-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; position: sticky; top: -18px; background: var(--surface); padding: 8px 0; }
+.txt-pop .reading { font-size: 1.02rem; line-height: 1.75; }
+
+/* Vocabulary matching */
+.match { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 10px 18px; align-items: start; }
+.match .col { display: grid; gap: 8px; }
+.mw, .md { text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 12px; min-height: 44px; }
+.mw { font-weight: 600; font-family: var(--font-body); }
+.mw.sel { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.mw.used { opacity: 0.55; }
+.md:hover:not(:disabled), .mw:hover:not(:disabled) { border-color: var(--accent); }
+.md .pick { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 0.9rem; }
+.md .pick:empty { display: none; }
+.md.right, .mw.right { background: var(--good-soft); border-color: var(--good); color: var(--good); opacity: 1; }
+.md.wrong { background: var(--bad-soft); border-color: var(--bad); }
+.md.wrong .pick { background: var(--bad); color: var(--surface); }
+@media (max-width: 560px) { .match { grid-template-columns: 1fr; } .match .col.words { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); position: sticky; top: 0; background: var(--surface); padding: 6px 0; z-index: 2; } }
+
+/* Gap fill */
+.bank { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px; border: 1px dashed var(--line); border-radius: 8px; margin-bottom: 14px; }
+.bank span { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 2px 10px; font-weight: 500; }
+.bank span.done { text-decoration: line-through; opacity: 0.5; }
+.gaps { margin: 0; padding-left: 1.6em; display: grid; gap: 12px; line-height: 2.2; font-size: 1.04rem; }
+.gaps li { padding-left: 4px; }
+.gap { display: inline-block; border: 0; border-bottom: 2px solid var(--accent); background: var(--accent-soft); border-radius: 4px 4px 0 0; padding: 0 6px; font-size: 1rem; min-width: 4ch; max-width: 100%; line-height: 1.7; }
+.gap.ok { border-color: var(--good); background: var(--good-soft); color: var(--good); font-weight: 500; }
+.gap.no { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+.ghint { color: var(--muted); font-size: 0.85rem; margin-left: 3px; }
+.gfix { color: var(--good); font-weight: 600; font-size: 0.9rem; margin-left: 4px; }
+
+/* Writing */
+textarea.write { width: 100%; min-height: 200px; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 12px 14px; font-size: 1.05rem; line-height: 1.7; resize: vertical; }
+.task { background: var(--accent-soft); border-radius: 8px; padding: 12px 14px; margin: 0 0 12px; font-weight: 500; }
+.row-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="toc-side"><details class="toc" id="toc"><summary>Topics A–Z</summary><ol id="toc-list"></ol></details></aside>
+<div class="wrap">
+  <header class="site-head">
+    <h1 class="brand" id="brand">Read · Understand · Write</h1>
+    <p class="tagline" id="tagline"></p>
+  </header>
+  <main id="app"></main>
+  <footer>Read-along recordings were made with Kokoro, a free, open-source computer voice. If a recording can't play, the page uses your device's own English voice. Your scores are saved only on this device.</footer>
+</div>
+</div>
+
+<!-- Texts live in lessons.js. Edit that file to add or change texts. -->
+<script src="lessons.js"></script>
+<script src="readalong.js"></script>
+<script>
+/* You don't need to change anything in this file. Texts are in lessons.js. */
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ICON = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>',
+  restart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>',
+  book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zm16 0h-4a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h5z"/></svg>'
+};
+
+/* ---------- saved progress (only on this device) ---------- */
+const STORE_KEY = "rd-progress-v1";
+function loadProgress() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } }
+function scoreVal(v) { const m = /^(\d+)\/(\d+)$/.exec(v || ""); return m && +m[2] ? m[1] / m[2] : -1; }
+function saveProgress(id, part, value) {
+  try {
+    const p = loadProgress(), old = (p[id] || {})[part];
+    if (old && scoreVal(old) >= scoreVal(value)) return;
+    p[id] = Object.assign(p[id] || {}, { [part]: value }); localStorage.setItem(STORE_KEY, JSON.stringify(p));
+  } catch (e) {}
+}
+function getPref(k, d) { try { return localStorage.getItem("rd-" + k) || d; } catch (e) { return d; } }
+function setPref(k, v) { try { localStorage.setItem("rd-" + k, v); } catch (e) {} }
+
+/* ---------- device voice (used only when there is no recording) ---------- */
+const synth = window.speechSynthesis;
+const canSpeak = !!(synth && window.SpeechSynthesisUtterance);
+let voices = [];
+function refreshVoices() { if (canSpeak) voices = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang)); }
+if (canSpeak) { refreshVoices(); if (synth.addEventListener) synth.addEventListener("voiceschanged", refreshVoices); }
+function pickVoice(accent) {
+  const want = voices.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(accent === "US" ? "en-us" : "en-gb"));
+  const pool = want.length ? want : voices;
+  return pool.find(v => /natural|neural|google|samantha|daniel|serena/i.test(v.name)) || pool[0] || null;
+}
+
+/* ---------- reading the lesson data ---------- */
+function seeded(str) { let h = 2166136261; for (const ch of String(str)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
+  return () => { h = (h + 0x6D2B79F5) | 0; let t = Math.imul(h ^ (h >>> 15), 1 | h); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function shuffleWith(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+/* Words are split at spaces. A word ending in . ! or ? (maybe followed by a quote mark) ends a sentence. */
+function parseText(text) {
+  const paras = String(text || "").trim().split(/\n\s*\n/).map(p => p.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const words = []; let s = 0;
+  paras.forEach((p, pi) => {
+    const ws = p.split(" ");
+    ws.forEach((w, k) => {
+      words.push({ w, p: pi, s });
+      const next = ws[k + 1];
+      const ends = /[.!?]["'”’)]*$/.test(w) && !/^(?:[A-Z]\.){1,}$/.test(w) && !/^(Mr|Mrs|Ms|Dr|St)\.$/.test(w);
+      if (k === ws.length - 1 || (ends && next && /^["'“‘(]?[A-Z0-9]/.test(next))) s++;
+    });
+  });
+  return { paras, words, nSent: s };
+}
+function parseLesson(L) {
+  const T = parseText(L.text);
+  const rnd = seeded(L.id || L.title || "");
+  const n = (L.questions || []).length;
+  const want = (() => { const off = Math.floor(rnd() * 3); let best = null;
+    for (let t = 0; t < 40; t++) { const a = shuffleWith([...Array(n).keys()].map(i => (i + off) % 3), rnd);
+      if (!a.some((x, i) => i >= 2 && x === a[i - 1] && x === a[i - 2])) return a; best = a; }
+    return best || []; })();
+  const questions = (L.questions || []).map((q, qi) => {
+    let correct = -1;
+    const raw = (q.options || []).map((o, i) => { const s = String(o).trim(); if (s.startsWith("*")) { correct = i; return s.slice(1).trim(); } return s; });
+    if (correct < 0 || raw.length < 2) return { q: q.q, options: raw, correct };
+    const others = shuffleWith(raw.filter((_, i) => i !== correct), rnd);
+    const at = want[qi] % raw.length;
+    others.splice(at, 0, raw[correct]);
+    return { q: q.q, options: others, correct: at };
+  });
+  const vocab = (L.vocab || []).filter(v => Array.isArray(v) && v.length >= 2).map(v => ({ word: String(v[0]), def: String(v[1]) }));
+  const defOrder = shuffleWith([...vocab.keys()], seeded((L.id || "") + "-vocab"));
+  /* Gaps: "She [was reading](read) when ..." → parts of text and gaps */
+  const gaps = (L.gaps || []).map(g => {
+    const parts = []; const re = /\[([^\]]*)\](?:\(([^)]*)\))?/g; let last = 0, m;
+    const str = String(g);
+    while ((m = re.exec(str))) {
+      if (m.index > last) parts.push({ text: str.slice(last, m.index) });
+      parts.push({ answers: m[1].split("/").map(s => s.trim()).filter(Boolean), hint: m[2] || "" });
+      last = re.lastIndex;
+    }
+    if (last < str.length) parts.push({ text: str.slice(last) });
+    return parts;
+  });
+  return { T, questions, vocab, defOrder, gaps };
+}
+
+/* Comparing typed answers: ignore capitals, curly quotes, extra spaces and short forms. */
+const EXPAND = [[/\bwon't\b/g, "will not"], [/\bcan't\b/g, "cannot"], [/\bshan't\b/g, "shall not"], [/n't\b/g, " not"], [/'ll\b/g, " will"], [/'ve\b/g, " have"], [/'re\b/g, " are"], [/\bi'm\b/g, "i am"], [/'d\b/g, " would/had"]];
+function normAns(s) {
+  let t = String(s).toLowerCase().replace(/[‘’`´]/g, "'").replace(/[.,!?;:"“”]/g, " ").replace(/\s+/g, " ").trim();
+  if (/^(-|–|—|0|x|ø|no article|nothing|none)$/.test(t)) return "–";
+  EXPAND.forEach(([re, r]) => { t = t.replace(re, r); });
+  return t.replace(/\bcan not\b/g, "cannot").replace(/\s+/g, " ").trim();
+}
+function sameAns(typed, answer) {
+  const a = normAns(answer), t = normAns(typed);
+  if (a === t) return true;
+  /* "'d" can mean "would" or "had". */
+  if (a.includes("would/had") || t.includes("would/had")) {
+    const opts = x => x.includes("would/had") ? [x.replace(/would\/had/g, "would"), x.replace(/would\/had/g, "had")] : [x];
+    return opts(a).some(x => opts(t).includes(x));
+  }
+  return false;
+}
+
+/* ---------- library ---------- */
+const app = $("#app");
+const SITE_ = window.SITE || {};
+if (SITE_.name) { $("#brand").textContent = SITE_.name; document.title = SITE_.name.replace(/·/g, "").replace(/\s+/g, " ").trim(); }
+$("#tagline").textContent = SITE_.tagline || "";
+const LESSONS_ = window.LESSONS || [];
+const RA = window.READALONG || {};
+let levelFilter = getPref("level", "All");
+let grammarPicked = (() => { try { const v = JSON.parse(getPref("grammar", "[]")); return Array.isArray(v) ? v : []; } catch (e) { return []; } })();
+const GRAMMAR_ORDER = ["Present Simple", "Present Continuous", "There is / There are", "Past Simple", "Past Continuous", "Future", "Present Perfect", "Present Perfect Continuous", "Past Perfect", "Past Perfect Continuous", "Conditionals", "Imperatives", "Countability", "Articles"];
+const gRank = t => { const i = GRAMMAR_ORDER.indexOf(t); return i < 0 ? 99 : i; };
+const tagsOf = l => Array.isArray(l.grammar) ? l.grammar : (l.grammar ? [l.grammar] : []);
+const tagList = ls => [...new Set(ls.flatMap(tagsOf))].sort((a, b) => gRank(a) - gRank(b) || a.localeCompare(b));
+const tagHtml = ts => ts.length ? `<div class="tags" aria-label="Grammar">${ts.map(t => `<span class="gtag">${esc(t)}</span>`).join("")}</div>` : "";
+const LEVEL_ORDER = ["Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"];
+const levelRank = lv => { const i = LEVEL_ORDER.indexOf(lv); return i < 0 ? 99 : i; };
+const byLevel = (a, b) => levelRank(a.level) - levelRank(b.level);
+function groups() {
+  const map = new Map();
+  LESSONS_.forEach(l => { const k = String(l.title).trim().toLowerCase(); if (!map.has(k)) map.set(k, []); map.get(k).push(l); });
+  return [...map.values()].map(g => g.sort(byLevel)).sort((a, b) => String(a[0].title).localeCompare(String(b[0].title), "en", { sensitivity: "base" }));
+}
+const PARTS = [["quiz", "Questions"], ["words", "Words"], ["gaps", "Gaps"]];
+
+function renderLibrary() {
+  stopAll();
+  const progress = loadProgress();
+  const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort((a, b) => levelRank(a) - levelRank(b))];
+  if (!levels.includes(levelFilter)) levelFilter = "All";
+  const grammars = ["All", ...tagList(LESSONS_)];
+  grammarPicked = grammarPicked.filter(t => grammars.includes(t) && t !== "All");
+  const levelOk = l => levelFilter === "All" || l.level === levelFilter;
+  const hasAll = (l, picked) => picked.every(t => tagsOf(l).includes(t));
+  const fits = l => levelOk(l) && hasAll(l, grammarPicked);
+  const wouldMatch = t => LESSONS_.some(l => levelOk(l) && hasAll(l, [...grammarPicked, t]));
+  const all = groups(), list = all.filter(g => g.some(fits));
+  app.innerHTML = `
+    <div class="filters" role="group" aria-label="Choose your level">
+      <span class="label">My level</span>
+      ${levels.map(lv => `<button class="chip" data-level="${esc(lv)}" aria-pressed="${lv === levelFilter}">${esc(lv)}</button>`).join("")}
+    </div>
+    <div class="filters" role="group" aria-label="Choose grammar">
+      <span class="label">Grammar</span>
+      ${grammars.map(t => {
+        const on = t === "All" ? !grammarPicked.length : grammarPicked.includes(t);
+        const off = !on && t !== "All" && !wouldMatch(t);
+        return `<button class="chip small" data-grammar="${esc(t)}" aria-pressed="${on}"${off ? " disabled" : ""}>${esc(t)}</button>`;
+      }).join("")}
+      <span class="small muted" style="flex-basis:100%">${grammarPicked.length
+        ? `Showing texts that use ${grammarPicked.map(esc).join(" + ")}. Tap a tag again to remove it.`
+        : "Tap one or more grammar points. With several, you get texts that use all of them."}</span>
+    </div>
+    <div class="grid">
+      ${list.map(g => {
+        const shown = g.filter(fits), first = shown[0];
+        return `<div class="card">
+          <div class="meta"><span>${esc(first.topic || "")}</span></div>
+          <h2><a class="card-link" href="#${esc(first.id)}"><span class="num">${all.indexOf(g) + 1}</span>${esc(first.title)}</a></h2>
+          ${first.intro ? `<p>${esc(first.intro)}</p>` : ""}
+          ${tagHtml(tagList(shown))}
+          <div class="lvls">${shown.map(l => {
+            const p = progress[l.id] || {};
+            const sc = PARTS.filter(([k]) => p[k]).map(([k, name]) => name + " " + p[k]);
+            return `<a class="lvl" href="#${esc(l.id)}"${sc.length ? ` title="Your best: ${esc(sc.join(", "))}"` : ""}>${esc(l.level || "Start")}${sc.map(x => `<span class="sc">${esc(x)}</span>`).join("")}</a>`;
+          }).join("")}</div>
+        </div>`;
+      }).join("") || `<p class="empty">No texts match these choices. Try removing a grammar point or choosing another level.</p>`}
+    </div>
+    ${Object.keys(progress).length ? `<div class="reset-row"><span class="small">Your best scores are saved on this device only.</span><button id="reset-progress">Reset my progress</button></div>` : ""}`;
+  const rp = $("#reset-progress");
+  if (rp) rp.onclick = () => {
+    if (!rp.classList.contains("warn")) { rp.classList.add("warn"); rp.textContent = "Delete all my scores? Tap again"; setTimeout(() => { if (rp.isConnected) { rp.classList.remove("warn"); rp.textContent = "Reset my progress"; } }, 5000); return; }
+    try { localStorage.removeItem(STORE_KEY); } catch (e) {}
+    renderLibrary(); renderToc();
+  };
+  app.querySelectorAll(".chip[data-level]").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); renderToc(); });
+  app.querySelectorAll(".chip[data-grammar]").forEach(b => b.onclick = () => {
+    const t = b.dataset.grammar;
+    grammarPicked = t === "All" ? [] : grammarPicked.includes(t) ? grammarPicked.filter(x => x !== t) : [...grammarPicked, t];
+    setPref("grammar", JSON.stringify(grammarPicked)); renderLibrary(); renderToc();
+  });
+  window.scrollTo(0, 0);
+}
+
+/* ---------- lesson ---------- */
+let stopAll = () => { if (canSpeak) synth.cancel(); };
+function stepHead(n, id, title) { return `<div class="step-title"><span class="step-num">${n}</span><h2 id="h-${id}">${title}</h2></div>`; }
+function textHtml(T, idPrefix) {
+  return T.paras.map((_, pi) => {
+    const ws = T.words.map((w, i) => [w, i]).filter(([w]) => w.p === pi);
+    let html = "", cur = -1;
+    ws.forEach(([w, i]) => {
+      if (w.s !== cur) { if (cur >= 0) html += "</span> "; html += `<span class="sent" data-s="${w.s}">`; cur = w.s; }
+      else html += " ";
+      html += idPrefix ? `<span class="w" data-w="${i}">${esc(w.w)}</span>` : esc(w.w);
+    });
+    return `<p>${html}</span></p>`;
+  }).join("");
+}
+
+function renderLesson(L) {
+  stopAll();
+  const D = parseLesson(L);
+  const accent = getPref("accent", "UK");
+  const SRC = accent === "US" && L.audioUS ? L.audioUS : (L.audio || L.audioUS || "");
+  const timesRaw = (RA[L.id] || {})[SRC === L.audioUS ? "us" : "uk"];
+  let times = String(timesRaw || "").trim().split(/\s+/).filter(Boolean).map(Number);
+  if (times.length !== D.T.words.length) times = null;
+  let raOn = getPref("readalong", "on") === "on";
+  const hasPlayer = !!SRC || canSpeak;
+  const steps = [["read", "Read"]];
+  if (D.questions.length) steps.push(["quiz", "Questions"]);
+  if (D.vocab.length) steps.push(["words", "Words"]);
+  if (D.gaps.length) steps.push(["gaps", "Fill the gaps"]);
+  if (L.writing) steps.push(["write", "Write"]);
+  const num = id => steps.findIndex(s => s[0] === id) + 1;
+  const g = groups().find(g => g.includes(L));
+  const nWords = D.T.words.length;
+
+  app.innerHTML = `
+    <button class="back" id="back">← All texts</button>
+    <div class="lesson-head">
+      <div class="meta"><span class="level">${esc(L.level || "")}</span><span>${esc(L.topic || "")}</span><span>· ${nWords} words</span></div>
+      <h1><span class="num">${groups().findIndex(x => x.includes(L)) + 1}</span>${esc(L.title)}</h1>
+      ${tagHtml(tagList([L]))}
+      ${g && g.length > 1 ? `<div class="lvls" aria-label="Other levels"><span class="label">Level</span>${g.map(l => `<a class="lvl${l === L ? " on" : ""}" href="#${esc(l.id)}" ${l === L ? 'aria-current="page"' : ""}>${esc(l.level)}</a>`).join("")}</div>` : ""}
+    </div>
+    <nav class="jump" aria-label="Lesson steps">${steps.map((s, i) => `<a href="#${esc(L.id)}" data-jump="${s[0]}">${i + 1}. ${s[1]}</a>`).join("")}</nav>
+    <div class="steps">
+      <section class="step" id="s-read" aria-labelledby="h-read">
+        ${stepHead(1, "read", "Read")}
+        <p class="hint">Read the text carefully. Read-along plays the text and shows each word as you hear it. Strong readers can switch it off and read on their own.</p>
+        ${hasPlayer ? `<div class="ra-bar">
+          <label class="switch"><input type="checkbox" id="ra-toggle" ${raOn ? "checked" : ""}> Read-along</label>
+          <div class="ra-controls" id="ra-controls" ${raOn ? "" : "hidden"}>
+            ${SRC ? `<audio id="ra-audio" controls preload="metadata" src="${esc(SRC)}"></audio>` : `
+              <button class="btn primary" id="ra-play">${ICON.play}<span>Play</span></button>
+              <button class="btn" id="ra-restart">${ICON.restart}<span>Start again</span></button>`}
+            <label class="field" for="ra-rate">Speed
+              <select id="ra-rate">
+                <option value="0.8" ${getPref("rate", "1") === "0.8" ? "selected" : ""}>Slow</option>
+                <option value="1" ${getPref("rate", "1") === "1" ? "selected" : ""}>Normal</option>
+              </select>
+            </label>
+            ${(L.audio && L.audioUS) || (!SRC && canSpeak) ? `<label class="field" for="ra-accent">Accent
+              <select id="ra-accent">
+                <option value="UK" ${accent !== "US" ? "selected" : ""}>British</option>
+                <option value="US" ${accent === "US" ? "selected" : ""}>American</option>
+              </select>
+            </label>` : ""}
+            <p class="ra-tip">Tap a sentence to read along from there.${SRC ? "" : " This text has no recording yet, so your device's voice reads it."}</p>
+          </div>
+        </div>` : ""}
+        <div class="reading${raOn ? " ra" : ""}" id="reading">${textHtml(D.T, true)}</div>
+      </section>
+
+      ${D.questions.length ? `
+      <section class="step" id="s-quiz" aria-labelledby="h-quiz">
+        ${stepHead(num("quiz"), "quiz", "Questions")}
+        <p class="hint">Choose the right answer. If you're wrong, try again. Only your first tries count. Need the text? Tap <b>Show the text</b> at the bottom of the screen.</p>
+        <div id="quiz">${D.questions.map((q, qi) => `
+          <fieldset class="q" data-q="${qi}"><legend>${qi + 1}. ${esc(q.q)}</legend>
+            <div class="opts">${q.options.map((o, oi) => `<button class="opt" data-o="${oi}">${esc(o)}</button>`).join("")}</div>
+          </fieldset>`).join("")}</div>
+        <p class="score" id="qscore" aria-live="polite"></p>
+      </section>` : ""}
+
+      ${D.vocab.length ? `
+      <section class="step" id="s-words" aria-labelledby="h-words">
+        ${stepHead(num("words"), "words", "Words: match the meanings")}
+        <p class="hint">All these words are in the text. Tap a word, then tap its meaning. To change an answer, tap the meaning again. When every word has a meaning, press Check.</p>
+        <div class="match">
+          <div class="col words">${D.vocab.map((v, i) => `<button class="mw" data-i="${i}">${esc(v.word)}</button>`).join("")}</div>
+          <div class="col defs">${D.defOrder.map(i => `<button class="md" data-i="${i}"><span class="pick"></span>${esc(D.vocab[i].def)}</button>`).join("")}</div>
+        </div>
+        <div class="row-btns"><button class="btn primary" id="m-check">Check</button><button class="btn" id="m-reset">Start again</button></div>
+        <p class="score" id="mscore" aria-live="polite"></p>
+      </section>` : ""}
+
+      ${D.gaps.length ? `
+      <section class="step" id="s-gaps" aria-labelledby="h-gaps">
+        ${stepHead(num("gaps"), "gaps", "Fill the gaps")}
+        <p class="hint">${L.gapBank ? "Use the words in the box. " : ""}Write the right form of the word in brackets. Short forms (don't, I'm) are fine.${L.gapNote ? " " + esc(L.gapNote) : ""}</p>
+        ${L.gapBank ? `<div class="bank" aria-label="Words to use">${shuffleWith(D.gaps.flatMap((g, gi) => g.filter(p => p.answers).map(p => p.answers[0])), seeded(L.id + "-bank")).map(a => `<span>${esc(a)}</span>`).join("")}</div>` : ""}
+        <ol class="gaps">${D.gaps.map((g, gi) => `<li>${g.map((p, pi) => p.answers
+          ? `<input class="gap" data-g="${gi}" data-p="${pi}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap ${gi + 1}${p.hint ? ", " + esc(p.hint) : ""}" size="${Math.max(...p.answers.map(a => a.length)) <= 4 ? 5 : 15}">${p.hint ? `<span class="ghint">(${esc(p.hint)})</span>` : ""}`
+          : esc(p.text)).join("")}</li>`).join("")}</ol>
+        <div class="row-btns"><button class="btn primary" id="g-check">Check</button><button class="btn" id="g-show" hidden>Show the answers</button></div>
+        <p class="score" id="gscore" aria-live="polite"></p>
+      </section>` : ""}
+
+      ${L.writing ? `
+      <section class="step" id="s-write" aria-labelledby="h-write">
+        ${stepHead(num("write"), "write", "Write")}
+        <p class="task">${esc(L.writing)}</p>
+        <textarea class="write" id="write-${esc(L.id)}" aria-label="Your text" placeholder="Start writing here…"></textarea>
+        <div class="row-btns"><span class="wcount" id="w-count">0 words</span><button class="btn" id="w-copy">Copy my text</button><span class="small" id="w-msg" aria-live="polite"></span></div>
+        <p class="small">Your text is kept on this device while you write. Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom.</p>
+      </section>` : ""}
+    </div>
+    <button class="btn primary txt-fab" id="txt-fab" type="button" hidden>${ICON.book}<span>Show the text</span></button>
+    <div class="txt-pop" id="txt-pop" hidden role="dialog" aria-label="The text">
+      <div class="txt-pop-in"><div class="txt-pop-head"><strong>${esc(L.title)} (${esc(L.level || "")})</strong><button class="btn" id="txt-close">Close</button></div>
+      <div class="reading">${textHtml(D.T, false)}</div></div>
+    </div>`;
+
+  $("#back").onclick = () => { history.replaceState(null, "", location.pathname + location.search); renderRoute(); };
+  app.querySelectorAll("[data-jump]").forEach(a => a.onclick = e => { e.preventDefault(); const el = $("#s-" + a.dataset.jump); if (el) el.scrollIntoView({ behavior: "smooth" }); });
+
+  /* ----- Show the text while doing the exercises ----- */
+  const fab = $("#txt-fab"), pop = $("#txt-pop");
+  fab.onclick = () => { pop.hidden = false; $("#txt-close").focus(); };
+  $("#txt-close").onclick = () => { pop.hidden = true; fab.focus(); };
+  pop.onclick = e => { if (e.target === pop) pop.hidden = true; };
+  document.onkeydown = e => { if (e.key === "Escape" && !pop.hidden) pop.hidden = true; };
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => es.forEach(e => { fab.hidden = e.isIntersecting || window.scrollY < 50; })).observe($("#s-read"));
+  }
+
+  /* ----- 1. Read-along ----- */
+  const reading = $("#reading");
+  const wordEls = [...reading.querySelectorAll(".w")], sentEls = [...reading.querySelectorAll(".sent")];
+  let curW = -1;
+  function mark(i) {
+    if (i === curW) return;
+    if (curW >= 0 && wordEls[curW]) { wordEls[curW].classList.remove("now"); }
+    reading.querySelectorAll(".sent.now").forEach(x => x.classList.remove("now"));
+    curW = i;
+    if (i >= 0 && wordEls[i]) {
+      wordEls[i].classList.add("now");
+      const s = D.T.words[i].s; if (sentEls[s]) sentEls[s].classList.add("now");
+      /* keep the word on the screen */
+      const r = wordEls[i].getBoundingClientRect();
+      if (r.top < 60 || r.bottom > window.innerHeight - 80) wordEls[i].scrollIntoView({ block: "center", behavior: "smooth" });
+    }
+  }
+  const firstWordOf = s => D.T.words.findIndex(w => w.s === s);
+  const rate = () => parseFloat(getPref("rate", "1"));
+  const audio = $("#ra-audio");
+  let raf = 0;
+  /* Without measured timings, word times are estimated from the word lengths. */
+  function estTimes(dur) {
+    const lens = D.T.words.map(w => w.w.length + 2 + (/[.!?]["'”’]*$/.test(w.w) ? 8 : /[,;:]$/.test(w.w) ? 3 : 0));
+    const total = lens.reduce((a, b) => a + b, 0); let acc = 0;
+    return lens.map(l => { const t = acc / total * dur; acc += l; return t; });
+  }
+  function wordAt(t) {
+    const tt = times || (audio && audio.duration ? (times = estTimes(audio.duration)) : null);
+    if (!tt) return -1;
+    let lo = 0, hi = tt.length - 1, ans = -1;
+    while (lo <= hi) { const m = (lo + hi) >> 1; if (tt[m] <= t + 0.03) { ans = m; lo = m + 1; } else hi = m - 1; }
+    return ans;
+  }
+  let speaking = false, speakFrom = 0;
+  function stopSpeech() { speaking = false; if (canSpeak) synth.cancel(); const b = $("#ra-play"); if (b) b.innerHTML = `${ICON.play}<span>Play</span>`; }
+  stopAll = () => { if (audio) audio.pause(); stopSpeech(); cancelAnimationFrame(raf); };
+  if (audio) {
+    const setRate = () => { audio.playbackRate = rate(); audio.defaultPlaybackRate = rate(); };
+    setRate(); audio.addEventListener("loadedmetadata", setRate);
+    const tick = () => { if (raOn) mark(wordAt(audio.currentTime)); if (!audio.paused) raf = requestAnimationFrame(tick); };
+    audio.addEventListener("play", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); });
+    audio.addEventListener("seeked", () => { if (raOn) mark(wordAt(audio.currentTime)); });
+    audio.addEventListener("ended", () => mark(-1));
+    /* If the recording is missing, use the device voice instead. */
+    audio.addEventListener("error", () => { if (canSpeak) { const c = $("#ra-controls"); audio.remove(); c.insertAdjacentHTML("afterbegin", `<button class="btn primary" id="ra-play">${ICON.play}<span>Play</span></button><button class="btn" id="ra-restart">${ICON.restart}<span>Start again</span></button>`); wireSpeech(); } });
+  }
+  /* Device voice: reads sentence by sentence and marks the words it reaches. */
+  function speakSentence(s) {
+    if (!speaking || s >= D.T.nSent) { stopSpeech(); mark(-1); speakFrom = 0; return; }
+    speakFrom = s;
+    const idx = D.T.words.map((w, i) => [w, i]).filter(([w]) => w.s === s);
+    const text = idx.map(([w]) => w.w).join(" ");
+    const starts = []; let pos = 0; idx.forEach(([w, i]) => { starts.push([pos, i]); pos += w.w.length + 1; });
+    const u = new SpeechSynthesisUtterance(text);
+    const v = pickVoice(getPref("accent", "UK")); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-GB";
+    u.rate = 0.9 * rate();
+    mark(idx[0][1]);
+    u.onboundary = e => { if (!raOn || e.name === "sentence") return; let k = idx[0][1]; starts.forEach(([p, i]) => { if (p <= e.charIndex) k = i; }); mark(k); };
+    u.onend = () => { if (speaking) speakSentence(s + 1); };
+    synth.speak(u);
+  }
+  function startSpeech(s) { if (audio) audio.pause(); synth.cancel(); speaking = true; const b = $("#ra-play"); if (b) b.innerHTML = `${ICON.pause}<span>Pause</span>`; setTimeout(() => speakSentence(s), 50); }
+  function wireSpeech() {
+    const b = $("#ra-play"); if (!b) return;
+    b.onclick = () => speaking ? stopSpeech() : startSpeech(speakFrom);
+    $("#ra-restart").onclick = () => startSpeech(0);
+  }
+  wireSpeech();
+  sentEls.forEach(el => el.onclick = () => {
+    if (!raOn) return;
+    const s = +el.dataset.s, w = firstWordOf(s);
+    if (audio) {
+      const go = () => { const tt = times || (audio.duration ? (times = estTimes(audio.duration)) : null); if (tt) audio.currentTime = Math.max(0, tt[w] - 0.05); audio.play(); };
+      audio.readyState >= 1 ? go() : (audio.addEventListener("loadedmetadata", go, { once: true }), audio.load());
+    } else if (canSpeak) startSpeech(s);
+  });
+  const tg = $("#ra-toggle");
+  if (tg) tg.onchange = () => {
+    raOn = tg.checked; setPref("readalong", raOn ? "on" : "off");
+    $("#ra-controls").hidden = !raOn; reading.classList.toggle("ra", raOn);
+    if (!raOn) { if (audio) audio.pause(); stopSpeech(); mark(-1); }
+  };
+  if ($("#ra-rate")) $("#ra-rate").onchange = e => { setPref("rate", e.target.value); if (audio) { audio.playbackRate = rate(); audio.defaultPlaybackRate = rate(); } else if (speaking) startSpeech(speakFrom); };
+  if ($("#ra-accent")) $("#ra-accent").onchange = e => { setPref("accent", e.target.value); const y = window.scrollY; renderLesson(L); window.scrollTo(0, y); };
+
+  /* ----- 2. Questions ----- */
+  const answered = {};
+  app.querySelectorAll(".q").forEach(fs => {
+    const qi = +fs.dataset.q, q = D.questions[qi];
+    fs.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      const oi = +b.dataset.o;
+      if (oi === q.correct || q.correct < 0) {
+        b.classList.add("right"); fs.querySelectorAll(".opt").forEach(x => x.disabled = true);
+        if (!(qi in answered)) answered[qi] = true;
+      } else { b.classList.add("wrong"); b.disabled = true; if (!(qi in answered)) answered[qi] = false; }
+      if (Object.keys(answered).length === D.questions.length) {
+        const ok = Object.values(answered).filter(Boolean).length;
+        $("#qscore").textContent = `Score: ${ok} out of ${D.questions.length} right first time.`;
+        saveProgress(L.id, "quiz", `${ok}/${D.questions.length}`);
+      }
+    });
+  });
+
+  /* ----- 3. Word matching ----- */
+  if (D.vocab.length) {
+    const pairs = {}; /* definition index → word index */
+    let sel = -1, checked = false;
+    const mws = [...app.querySelectorAll(".mw")], mds = [...app.querySelectorAll(".md")];
+    const draw = () => {
+      const used = new Set(Object.values(pairs));
+      mws.forEach(b => { const i = +b.dataset.i; b.classList.toggle("sel", i === sel); b.classList.toggle("used", used.has(i) && i !== sel); });
+      mds.forEach(b => { const d = +b.dataset.i; $(".pick", b).textContent = d in pairs ? D.vocab[pairs[d]].word : ""; });
+    };
+    mws.forEach(b => b.onclick = () => { const i = +b.dataset.i; sel = sel === i ? -1 : i; draw(); });
+    mds.forEach(b => b.onclick = () => {
+      const d = +b.dataset.i;
+      b.classList.remove("wrong");
+      if (sel < 0) { delete pairs[d]; draw(); return; }
+      Object.keys(pairs).forEach(k => { if (pairs[k] === sel) delete pairs[k]; });
+      pairs[d] = sel; sel = -1;
+      const next = mws.find(x => !Object.values(pairs).includes(+x.dataset.i) && !x.disabled);
+      draw();
+      if (next && window.matchMedia("(min-width: 561px)").matches) next.focus({ preventScroll: true });
+    });
+    $("#m-check").onclick = () => {
+      if (Object.keys(pairs).length < D.vocab.length) { $("#mscore").textContent = `Match all ${D.vocab.length} words first (${Object.keys(pairs).length} done).`; return; }
+      let ok = 0;
+      mds.forEach(b => { const d = +b.dataset.i, right = pairs[d] === d;
+        if (right) { ok++; b.classList.add("right"); b.disabled = true; const w = mws.find(x => +x.dataset.i === d); w.classList.add("right"); w.disabled = true; }
+        else { b.classList.add("wrong"); delete pairs[d]; } });
+      if (!checked) { checked = true; saveProgress(L.id, "words", `${ok}/${D.vocab.length}`); }
+      $("#mscore").textContent = ok === D.vocab.length ? `All ${ok} right!` : `${ok} of ${D.vocab.length} right. The red ones are wrong: match them again and check.`;
+      draw();
+    };
+    $("#m-reset").onclick = () => { Object.keys(pairs).forEach(k => delete pairs[k]); sel = -1;
+      mds.concat(mws).forEach(b => { b.disabled = false; b.classList.remove("right", "wrong"); }); $("#mscore").textContent = ""; draw(); };
+  }
+
+  /* ----- 4. Gap fill ----- */
+  if (D.gaps.length) {
+    const inputs = [...app.querySelectorAll(".gap")];
+    let first = true;
+    const total = inputs.length;
+    $("#g-check").onclick = () => {
+      let ok = 0, empty = 0;
+      inputs.forEach(inp => {
+        const p = D.gaps[+inp.dataset.g][+inp.dataset.p];
+        if (inp.disabled) { ok++; return; }
+        if (!inp.value.trim()) { empty++; inp.classList.remove("ok", "no"); return; }
+        if (p.answers.some(a => sameAns(inp.value, a))) { ok++; inp.classList.add("ok"); inp.classList.remove("no"); inp.disabled = true; }
+        else inp.classList.add("no");
+      });
+      if (first && empty === total) { $("#gscore").textContent = "Fill in the gaps first."; return; }
+      if (first) { first = false; saveProgress(L.id, "gaps", `${ok}/${total}`); $("#g-show").hidden = false; }
+      $("#gscore").textContent = ok === total ? `All ${total} right!` : `${ok} of ${total} right. Correct the red gaps and check again, or show the answers.`;
+      if (L.gapBank) { const done = inputs.filter(i => i.disabled).map(i => D.gaps[+i.dataset.g][+i.dataset.p].answers[0]); app.querySelectorAll(".bank span").forEach(s => { const k = done.indexOf(s.textContent); if (k >= 0) { s.classList.add("done"); done.splice(k, 1); } else s.classList.remove("done"); }); }
+    };
+    $("#g-show").onclick = () => {
+      inputs.forEach(inp => { if (inp.disabled || (inp.nextElementSibling && inp.nextElementSibling.classList.contains("gfix"))) return;
+        const p = D.gaps[+inp.dataset.g][+inp.dataset.p];
+        inp.insertAdjacentHTML("afterend", `<span class="gfix">→ ${esc(p.answers[0])}</span>`); });
+      $("#g-show").hidden = true;
+    };
+    inputs.forEach(inp => inp.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); const nx = inputs[inputs.indexOf(inp) + 1]; if (nx) nx.focus(); else $("#g-check").click(); } });
+  }
+
+  /* ----- 5. Writing ----- */
+  const ta = $("textarea.write");
+  if (ta) {
+    const key = "draft-" + L.id;
+    ta.value = getPref(key, "");
+    const count = () => { const n = (ta.value.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length; $("#w-count").textContent = `${n} ${n === 1 ? "word" : "words"}`; };
+    count();
+    ta.oninput = () => { count(); setPref(key, ta.value); };
+    $("#w-copy").onclick = async () => {
+      try { await navigator.clipboard.writeText(ta.value); $("#w-msg").textContent = "Copied. Now paste it where your teacher asked."; }
+      catch (e) { ta.select(); $("#w-msg").textContent = "Press Ctrl+C (or Copy) to copy the selected text."; }
+    };
+  }
+  window.scrollTo(0, 0);
+}
+
+/* ---------- A to Z list ---------- */
+const wideToc = window.matchMedia("(min-width: 1000px)");
+function renderToc(current) {
+  const list = document.getElementById("toc-list"), box = document.getElementById("toc");
+  const want = current ? current.level : levelFilter;
+  list.innerHTML = groups().map((g, i) => {
+    const L = g.find(l => l.level === want) || g[0];
+    return `<li><a href="#${esc(L.id)}"${current && g.includes(current) ? ' aria-current="page"' : ""}><span class="tnum">${i + 1}</span><span>${esc(L.title)}</span></a></li>`;
+  }).join("");
+  if (wideToc.matches) box.open = true;
+  list.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { if (!wideToc.matches) box.open = false; }));
+}
+if (wideToc.addEventListener) wideToc.addEventListener("change", e => { document.getElementById("toc").open = e.matches; });
+function renderRoute() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const L = LESSONS_.find(l => l.id === id);
+  L ? renderLesson(L) : renderLibrary();
+  renderToc(L);
+}
+window.addEventListener("hashchange", renderRoute);
+renderRoute();
+</script>
+</body>
+</html>
