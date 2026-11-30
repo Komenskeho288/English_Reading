@@ -287,6 +287,12 @@ footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
 /* Writing */
 textarea.write { width: 100%; min-height: 200px; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 12px 14px; font-size: 1.05rem; line-height: 1.7; resize: vertical; }
 .task { background: var(--accent-soft); border-radius: 8px; padding: 12px 14px; margin: 0 0 12px; font-weight: 500; }
+.send { margin-top: 18px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+.send h3 { font-size: 1.1rem; margin-bottom: 10px; }
+.send-fields { display: flex; flex-wrap: wrap; gap: 12px; }
+.send-fields label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); flex: 1 1 200px; }
+.send-fields label:not(:first-child) { flex: 0 1 140px; }
+.send-fields input { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 12px; font-size: 1rem; color: var(--ink); }
 .row-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
 </style>
 </head>
@@ -306,6 +312,7 @@ textarea.write { width: 100%; min-height: 200px; border: 1px solid var(--line); 
 <!-- Texts live in lessons.js. Edit that file to add or change texts. -->
 <script src="lessons.js"></script>
 <script src="readalong.js"></script>
+<script src="teachers.js"></script>
 <script>
 /* You don't need to change anything in this file. Texts are in lessons.js. */
 const $ = (s, el = document) => el.querySelector(s);
@@ -422,9 +429,14 @@ if (SITE_.name) { $("#brand").textContent = SITE_.name; document.title = SITE_.n
 $("#tagline").textContent = SITE_.tagline || "";
 const LESSONS_ = window.LESSONS || [];
 const RA = window.READALONG || {};
+/* Teachers who collect writing are listed in teachers.js. A student types their teacher's code once
+   (or opens the site with ?teacher=CODE) and the text goes only to that teacher's Google Sheet. */
+const TEACHERS_ = (window.TEACHERS || []).filter(t => t && t.code && /^https:\/\/script\.google\.com\//.test(t.sendTo || ""));
+const findTeacher = c => TEACHERS_.find(t => String(t.code).trim().toUpperCase() === String(c || "").trim().toUpperCase()) || null;
+(() => { const m = /[?&]teacher=([^&#]+)/i.exec(location.search); if (m) setPref("teacher", decodeURIComponent(m[1]).toUpperCase()); })();
 let levelFilter = getPref("level", "All");
 let grammarPicked = (() => { try { const v = JSON.parse(getPref("grammar", "[]")); return Array.isArray(v) ? v : []; } catch (e) { return []; } })();
-const GRAMMAR_ORDER = ["Present Simple", "Present Continuous", "There is / There are", "Past Simple", "Past Continuous", "Future", "Present Perfect", "Present Perfect Continuous", "Past Perfect", "Past Perfect Continuous", "Conditionals", "Imperatives", "Countability", "Articles"];
+const GRAMMAR_ORDER = ["Present Simple", "Present Continuous", "There is / There are", "Past Simple", "Past Continuous", "Future", "Present Perfect", "Present Perfect Continuous", "Past Perfect", "Past Perfect Continuous", "Conditionals", "Imperatives", "Countability", "Comparatives & Superlatives", "Articles"];
 const gRank = t => { const i = GRAMMAR_ORDER.indexOf(t); return i < 0 ? 99 : i; };
 const tagsOf = l => Array.isArray(l.grammar) ? l.grammar : (l.grammar ? [l.grammar] : []);
 const tagList = ls => [...new Set(ls.flatMap(tagsOf))].sort((a, b) => gRank(a) - gRank(b) || a.localeCompare(b));
@@ -612,7 +624,19 @@ function renderLesson(L) {
         <p class="task">${esc(L.writing)}</p>
         <textarea class="write" id="write-${esc(L.id)}" aria-label="Your text" placeholder="Start writing here…"></textarea>
         <div class="row-btns"><span class="wcount" id="w-count">0 words</span><button class="btn" id="w-copy">Copy my text</button><span class="small" id="w-msg" aria-live="polite"></span></div>
-        <p class="small">Your text is kept on this device while you write. Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom.</p>
+        ${TEACHERS_.length ? `
+        <form class="send" id="send-form" method="post" action="" target="_blank">
+          <h3>Send it to your teacher</h3>
+          <div class="send-fields">
+            <label>First name and surname<input name="name" id="s-name" required maxlength="60" autocomplete="name"></label>
+            <label>Class<input name="cls" id="s-cls" required maxlength="20" placeholder="e.g. 8.A"></label>
+            <label>Teacher code<input name="code" id="s-code" required maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="from your teacher"></label>
+          </div>
+          <p class="small" id="s-who" aria-live="polite"></p>
+          <input type="hidden" name="title" value="${esc(L.title)}"><input type="hidden" name="level" value="${esc(L.level || "")}"><input type="hidden" name="text" id="s-text">
+          <div class="row-btns"><button class="btn primary" type="submit" id="s-send">Send to my teacher</button><span class="small" id="s-msg" aria-live="polite"></span></div>
+          <p class="small">A new tab opens to confirm that your text has arrived. Use your school Google account.</p>
+        </form>` : `<p class="small">Your text is kept on this device while you write. Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom.</p>`}
       </section>` : ""}
     </div>
     <button class="btn primary txt-fab" id="txt-fab" type="button" hidden>${ICON.book}<span>Show the text</span></button>
@@ -813,6 +837,23 @@ function renderLesson(L) {
       try { await navigator.clipboard.writeText(ta.value); $("#w-msg").textContent = "Copied. Now paste it where your teacher asked."; }
       catch (e) { ta.select(); $("#w-msg").textContent = "Press Ctrl+C (or Copy) to copy the selected text."; }
     };
+    const form = $("#send-form");
+    if (form) {
+      $("#s-name").value = getPref("name", ""); $("#s-cls").value = getPref("class", ""); $("#s-code").value = getPref("teacher", "");
+      const who = () => { const t = findTeacher($("#s-code").value);
+        form.action = t ? t.sendTo : "";
+        $("#s-who").textContent = t ? `Your text goes to ${t.name}.` : ($("#s-code").value.trim() ? "This teacher code doesn't exist. Check it with your teacher." : "Your teacher gives you a code, so your text goes only to them.");
+        $("#s-send").disabled = !t; return t; };
+      $("#s-code").oninput = who; who();
+      form.onsubmit = e => {
+        const t = who(); if (!t) { e.preventDefault(); return; }
+        const words = (ta.value.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
+        if (words < 3) { e.preventDefault(); $("#s-msg").textContent = "Write your text first."; ta.focus(); return; }
+        setPref("name", $("#s-name").value.trim()); setPref("class", $("#s-cls").value.trim()); setPref("teacher", t.code.toUpperCase());
+        $("#s-text").value = ta.value;
+        $("#s-msg").textContent = `Sending ${words} words… Check the new tab.`;
+      };
+    }
   }
   window.scrollTo(0, 0);
 }

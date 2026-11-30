@@ -41,7 +41,7 @@ Best scores are saved only on the student's own device. You don't see them.
   title: "My Text",                 // the same title for the A1, A2, B1 and B2 versions
   level: "A2",
   topic: "Environment",
-  grammar: ["Past Simple", "Articles"],
+  grammar: ["Past Simple", "Comparatives & Superlatives"],
   intro: "One line shown on the card.",
   text: `First paragraph.
 
@@ -87,7 +87,9 @@ B1 and B2 questions use different words from the text and are not in text order,
 | B1 | + Present Perfect Continuous, Past Perfect, second conditional, articles with geographical names |
 | B2 | + Past Perfect Continuous, third and mixed conditionals |
 
-Grammar tags (use these names so the filter groups texts correctly): Present Simple, Present Continuous, There is / There are, Past Simple, Past Continuous, Future, Present Perfect, Present Perfect Continuous, Past Perfect, Past Perfect Continuous, Conditionals, Imperatives, Countability, Articles.
+Each text shows only its 3 to 5 main grammar points as tags. Use these names so the Grammar filter groups texts correctly: Present Simple, Present Continuous, There is / There are, Past Simple, Past Continuous, Future, Present Perfect, Past Perfect, Conditionals, Imperatives, Countability, Comparatives & Superlatives, Articles. (Continuous forms such as the present perfect continuous go under Present Perfect.)
+
+The texts also use everyday spoken expressions ("Sound familiar?", "Let's be honest") and idioms (a night owl, a drop in the ocean, set in stone), and the word-matching exercise usually includes one or two of them.
 
 ## If the website goes blank after an edit
 
