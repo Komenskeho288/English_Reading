@@ -2768,6 +2768,901 @@ The tablet cost me nothing, and the time it took cost me a few evenings. It's ea
       "Frank sends pictures of [–](a / the / –) kangaroos in his garden."
     ],
     writing: "Write an article (150 to 200 words) for a teen magazine: 'The best presents don't come from shops.' Use your own experience or invent one, refer to the research in the text, and include a third or mixed conditional."
+  },
+
+  /* ================== STUDY SMARTER, NOT HARDER ================== */
+  {
+    id: "study-a1",
+    audio: "audio/uk/study-a1.mp3",
+    audioUS: "audio/us/study-a1.mp3",
+    title: "Study Smarter, Not Harder",
+    level: "A1",
+    topic: "School & Learning",
+    grammar: ["Present Simple", "Imperatives", "Comparatives & Superlatives", "Countability"],
+    intro: "Reading your notes again and again? Try these better ways to learn.",
+    text: `Have you got a test tomorrow? What do you do? A lot of students read their notes again and again. They use a yellow pen and colour every line. It feels good, but scientists say it isn't the best way to learn.
+
+So what works better? Test yourself! Close your book and write down everything you remember. Then open the book and check. Or ask a friend to ask you questions. It's harder than reading, but your brain remembers more.
+
+Here's another tip. Don't study for four hours on the evening before the test. Study for twenty minutes every day. Short lessons on many days are better than one long lesson.
+
+Do you know the tomato trick? Study for twenty-five minutes, then take a five-minute break. An Italian student invented it with a kitchen timer in the shape of a tomato!
+
+And remember: your phone is not your friend when you study. Put it in another room. Drink some water, and go to bed early. Your brain needs sleep to remember new things.
+
+Good luck!`,
+    questions: [
+      { q: "What do a lot of students do before a test?", options: ["*Read their notes again and again", "Sleep all day", "Play games"] },
+      { q: "What do scientists say about reading notes again and again?", options: ["*It isn't the best way to learn.", "It's the best way to learn.", "It's very bad for your eyes."] },
+      { q: "What is 'testing yourself'?", options: ["*Closing the book and writing down what you remember", "Colouring every line", "Reading the book again"] },
+      { q: "Why is testing yourself good?", options: ["*Your brain remembers more.", "It's easier than reading.", "It's faster than reading."] },
+      { q: "What is better than one long lesson?", options: ["*Short lessons on many days", "Four hours on the evening before the test", "No lessons at all"] },
+      { q: "How long is a 'tomato' study time?", options: ["*Twenty-five minutes", "Five minutes", "Four hours"] },
+      { q: "Where should your phone be when you study?", options: ["*In another room", "Next to your book", "In your hand"] },
+      { q: "Why do you need to sleep?", options: ["*Your brain needs sleep to remember new things.", "Tests are in the morning.", "It's boring to study."] }
+    ],
+    vocab: [
+      ["notes", "short pieces of writing to help you remember"],
+      ["remember", "keep something in your head"],
+      ["check", "look again to see if something is right"],
+      ["break", "a short time when you stop working"],
+      ["invent", "make something new for the first time"],
+      ["kitchen timer", "a small clock that rings after some minutes"]
+    ],
+    gapBank: true,
+    gaps: [
+      "A lot of students [read](read) their notes again and again.",
+      "[Close](close) your book and write down everything you remember.",
+      "[Don't study/Do not study](not study) for four hours the evening before.",
+      "Testing yourself is [harder](hard) than reading.",
+      "Short lessons are [better](good) than one long lesson.",
+      "Drink [some](some / any) water when you study.",
+      "My brain [needs](need) a lot of sleep."
+    ],
+    writing: "Write 4 to 6 sentences about how you study. Where do you study? When? Where is your phone? What new tip are you going to try?"
+  },
+  {
+    id: "study-a2",
+    audio: "audio/uk/study-a2.mp3",
+    audioUS: "audio/us/study-a2.mp3",
+    title: "Study Smarter, Not Harder",
+    level: "A2",
+    topic: "School & Learning",
+    grammar: ["Past Simple", "Present Perfect", "Conditionals", "Comparatives & Superlatives"],
+    intro: "Ben studied for hours and failed. Then he tried a few simple tricks.",
+    text: `Last term, Ben had a big history test. The evening before, he sat at his desk for four hours. He read his notes five times and highlighted almost every sentence in his book. He went to bed at midnight, feeling ready. The next morning, he looked at the first question and his mind went completely blank. He got a four.
+
+Sound familiar? Ben wasn't lazy. He just used the wrong method. Scientists have studied learning for more than a hundred years, and they have found that some popular methods don't work very well. Reading your notes again and again feels easy, so you think you know everything. But it's often an illusion.
+
+So Ben's sister, who has just finished university, taught him three tricks.
+
+First, test yourself. Close the book, write down everything you can remember, and then check. It's harder than reading, but that's exactly why it works.
+
+Second, don't do everything on one evening. If you study for twenty minutes every day for a week, you'll remember much more than after one long night. Your brain needs time between the lessons.
+
+Third, sleep. While you're sleeping, your brain saves the things you learned during the day.
+
+Ben has tried all three tricks this term. He has also started leaving his phone in the kitchen when he studies, which was the hardest part! Last week he had another history test. This time, he didn't panic, and he got a two.
+
+'I've studied less, but I've learned more,' he says. 'It's the best tip I've ever had.'`,
+    questions: [
+      { q: "How long did Ben study the evening before the test?", options: ["*Four hours", "Twenty minutes", "One hour"] },
+      { q: "What happened when Ben saw the first question?", options: ["*He couldn't remember anything.", "He knew all the answers.", "He fell asleep."] },
+      { q: "Why didn't Ben do well, according to the text?", options: ["*He used the wrong method.", "He was lazy.", "He didn't study at all."] },
+      { q: "Why is reading notes again and again a problem?", options: ["*It feels easy, so you think you know everything.", "It's too hard.", "It takes too little time."] },
+      { q: "Who taught Ben the three tricks?", options: ["*His sister", "His teacher", "A scientist"] },
+      { q: "What is the first trick?", options: ["*Test yourself", "Highlight everything", "Study at night"] },
+      { q: "Why should you study a little every day?", options: ["*Your brain needs time between the lessons.", "Teachers like it.", "It's faster."] },
+      { q: "What does the brain do while you sleep?", options: ["*It saves what you learned.", "It forgets everything.", "It stops working."] },
+      { q: "What was the hardest part for Ben?", options: ["*Leaving his phone in the kitchen", "Testing himself", "Sleeping more"] },
+      { q: "What happened in Ben's last history test?", options: ["*He got a two.", "He got a four.", "He panicked again."] }
+    ],
+    vocab: [
+      ["term", "one part of the school year"],
+      ["highlight", "colour words with a bright pen"],
+      ["my mind went blank", "I suddenly couldn't remember anything"],
+      ["method", "a way of doing something"],
+      ["illusion", "something that seems true but isn't"],
+      ["exactly", "precisely; completely"],
+      ["save", "keep something so that you can use it later"],
+      ["panic", "suddenly feel very afraid and unable to think"]
+    ],
+    gaps: [
+      "The evening before the test, Ben [sat](sit) at his desk for four hours.",
+      "Scientists [have studied/'ve studied](study) learning for more than a hundred years.",
+      "His sister [has just finished/'s just finished](just finish) university.",
+      "If you study a little every day, you [will remember/'ll remember](remember) more.",
+      "While you [are sleeping/'re sleeping](sleep), your brain saves new information.",
+      "[Have you ever tried](you / ever / try) testing yourself?",
+      "Testing yourself is [harder](hard) than reading your notes.",
+      "It's [the best](good) tip I've ever had.",
+      "I didn't have [much](much / many) time, so I studied for twenty minutes."
+    ],
+    writing: "Write a message to a friend who has a big test next week (50 to 80 words). Give them three tips from the text. Use 'If you …, you will …' at least once."
+  },
+  {
+    id: "study-b1",
+    audio: "audio/uk/study-b1.mp3",
+    audioUS: "audio/us/study-b1.mp3",
+    title: "Study Smarter, Not Harder",
+    level: "B1",
+    topic: "School & Learning",
+    grammar: ["Present Perfect", "Past Perfect", "Conditionals", "Comparatives & Superlatives"],
+    intro: "What science says about highlighting, rereading, self-testing and spreading out your learning.",
+    text: `Picture the scene: it's the night before a big exam, and you've been staring at the same page for an hour. Your notes are a rainbow of highlighter pens, you've read them four times, and everything seems familiar. You feel ready. Then, in the exam, half of it has vanished. What went wrong?
+
+According to learning scientists, the problem isn't how much you studied, but how. In 2013, a team of psychologists looked at hundreds of studies on ten popular learning techniques. Two of the most common ones, highlighting and rereading, came near the bottom: they feel productive, but they don't help much. Rereading creates what researchers call an 'illusion of knowing'. Because the words look familiar, you think you've learned them, but recognising something isn't the same as remembering it.
+
+So what came top? The first winner was practice testing. In a well-known experiment from 2006, students read a short text and then either read it again several times or tried to write down what they remembered. A week later, the students who had tested themselves remembered far more. Every time you pull information out of your memory, you make it stronger, a bit like a path through a forest that gets clearer the more often you walk it.
+
+The second winner was spacing. As long ago as 1885, the German psychologist Hermann Ebbinghaus showed that we forget new information surprisingly quickly unless we review it. If you spread your learning over several days, with breaks in between, it sticks much better than if you cram everything into one night.
+
+Putting this into practice is easy. Make flashcards or ask a friend to quiz you. Do a little every day instead of a lot at the last minute. And don't forget sleep: while you're sleeping, your brain sorts out what you learned during the day.
+
+It sounds like more work, and in a way it is, because testing yourself is harder than reading. But that's the point. If learning felt completely easy, you probably wouldn't be learning very much.`,
+    questions: [
+      { q: "Why do students often feel ready after rereading their notes?", options: ["*Everything looks familiar.", "They have tested themselves.", "They have slept well."] },
+      { q: "What did the psychologists do in 2013?", options: ["*They compared research on ten learning techniques.", "They invented highlighter pens.", "They tested students in exams."] },
+      { q: "What did they find out about highlighting and rereading?", options: ["*They don't help much.", "They are the best methods.", "They are harmful."] },
+      { q: "What is the 'illusion of knowing'?", options: ["*Thinking you've learned something because it looks familiar", "Forgetting everything in an exam", "Knowing more than the teacher"] },
+      { q: "What happened in the 2006 experiment?", options: ["*Students who tested themselves remembered more a week later.", "Students who reread the text did better.", "Both groups forgot everything."] },
+      { q: "What does the writer compare memory to?", options: ["*A path through a forest", "A rainbow", "A computer"] },
+      { q: "What did Ebbinghaus show?", options: ["*We forget new information quickly unless we review it.", "We never forget what we read.", "Sleep is not important."] },
+      { q: "What is 'spacing'?", options: ["*Spreading learning over several days", "Leaving space in your notes", "Studying in a big room"] },
+      { q: "Which piece of advice is NOT in the text?", options: ["*Study with music.", "Make flashcards.", "Do a little every day."] },
+      { q: "What does the writer say in the last paragraph?", options: ["*Learning that feels difficult is often more effective.", "Learning should always feel easy.", "Testing is a waste of time."] }
+    ],
+    vocab: [
+      ["stare at", "look at something for a long time"],
+      ["vanish", "disappear suddenly"],
+      ["productive", "achieving a lot"],
+      ["recognise", "know something because you have seen it before"],
+      ["review", "look at something again to learn it better"],
+      ["stick", "(about information) stay in your memory"],
+      ["cram", "learn a lot very quickly just before an exam"],
+      ["quiz", "ask someone questions to test them"]
+    ],
+    gaps: [
+      "I [have been staring/'ve been staring](stare) at the same page for an hour.",
+      "In the experiment, the students who [had tested/'d tested](test) themselves remembered more.",
+      "If you [spread](spread) your learning over several days, it sticks better.",
+      "If learning [felt](feel) completely easy, you [wouldn't learn/would not learn](not learn) much.",
+      "By the time the exam started, half of what I [had read/'d read](read) had vanished.",
+      "Testing yourself is [harder](hard) than reading, but it's [more effective](effective).",
+      "Psychologists [have known/'ve known](know) about the spacing effect since 1885.",
+      "While you [are sleeping/'re sleeping](sleep), your brain sorts out new information.",
+      "There isn't [much](much / many) time left before the exam."
+    ],
+    writing: "Write a short article for your school website (100 to 130 words): 'Three ways to study smarter'. Use ideas from the text, your own experience and one 'If you …, you would …' sentence."
+  },
+  {
+    id: "study-b2",
+    audio: "audio/uk/study-b2.mp3",
+    audioUS: "audio/us/study-b2.mp3",
+    title: "Study Smarter, Not Harder",
+    level: "B2",
+    topic: "School & Learning",
+    grammar: ["Past Perfect", "Conditionals", "Present Perfect", "Countability"],
+    intro: "Why the study methods that feel best often work worst, and what to do instead.",
+    text: `Here's an uncomfortable truth about studying: the methods that feel most effective are often the least effective, and the ones that feel frustrating are frequently the ones that work. Once you understand why, you'll never look at a highlighter pen in quite the same way again.
+
+Take the classic exam-night routine. You reread your notes, colour the important bits and nod along because everything looks familiar. It feels like progress. But in 2013, when a team of psychologists led by John Dunlosky reviewed the research on ten popular study techniques, highlighting and rereading were rated as having 'low utility'. The trouble is that familiarity is a poor guide to memory. Recognising a page is far easier than recalling what was on it, and exams rarely ask you to recognise anything.
+
+Two techniques, by contrast, earned the top rating. The first, practice testing, has been studied for over a century. In one famous experiment published in 2006, students read a short passage and then either restudied it repeatedly or tried to recall it from memory. Five minutes later, the rereaders did slightly better. A week later, the picture had reversed: the students who had been testing themselves remembered around sixty percent of the passage, compared with about forty percent for those who had simply reread it. Had the researchers only checked after five minutes, they would have drawn exactly the wrong conclusion.
+
+The second technique is spacing, which builds on a discovery made in 1885. Hermann Ebbinghaus, a German psychologist who had spent months memorising lists of nonsense syllables, found that forgetting is steepest in the first hours and days after learning, but that each well-timed review slows it down. Cramming may get you through tomorrow's test, yet much of it will have evaporated by the end of the month.
+
+What links the two methods is something the psychologist Robert Bjork calls 'desirable difficulty'. Struggling to retrieve an answer, especially after a gap of a few days, forces the brain to rebuild the memory, which makes it more durable. In other words, the effort isn't a sign that you're failing; it's the learning itself.
+
+None of this requires expensive apps or extra hours. Swap some rereading for flashcards, practice questions or explaining a topic aloud to an imaginary audience. Spread your sessions out. Keep your phone in another room, and protect your sleep, because that is when the brain consolidates what it has practised. If more students knew this, a lot of late-night cramming would simply disappear, and so, perhaps, would a few highlighter pens.`,
+    questions: [
+      { q: "What is the 'uncomfortable truth' at the start of the text?", options: ["*Methods that feel effective often aren't.", "Studying is always boring.", "Highlighter pens are expensive."] },
+      { q: "Why is familiarity 'a poor guide to memory'?", options: ["*Recognising something is easier than recalling it.", "Familiar things are always forgotten.", "Exams only ask about new things."] },
+      { q: "What did Dunlosky's team do?", options: ["*They reviewed research on ten study techniques.", "They invented practice testing.", "They tested students for a year."] },
+      { q: "What was surprising about the 2006 results after five minutes?", options: ["*The rereaders were slightly ahead.", "Both groups had forgotten everything.", "The testing group was far ahead."] },
+      { q: "About how much did the testing group remember after a week?", options: ["*Around sixty percent", "Around forty percent", "Almost everything"] },
+      { q: "What would have happened if the researchers had only checked after five minutes?", options: ["*They would have reached the wrong conclusion.", "They would have found the same results.", "They would have stopped the experiment."] },
+      { q: "How did Ebbinghaus do his research?", options: ["*He memorised lists of nonsense syllables himself.", "He tested thousands of school students.", "He used computer programs."] },
+      { q: "According to Ebbinghaus, when is forgetting fastest?", options: ["*In the first hours and days after learning", "After a month", "During sleep"] },
+      { q: "What does the writer say about cramming?", options: ["*It may help in the short term but is quickly forgotten.", "It is the best way to prepare.", "It never helps at all."] },
+      { q: "What does 'desirable difficulty' mean here?", options: ["*Useful effort that makes memories stronger", "Exams that are too hard", "Topics students enjoy"] },
+      { q: "Which suggestion is NOT made in the last paragraph?", options: ["*Buy a learning app.", "Explain a topic aloud.", "Protect your sleep."] },
+      { q: "What is the tone of the final sentence?", options: ["*Light-hearted", "Angry", "Sad"] }
+    ],
+    vocab: [
+      ["frustrating", "making you feel annoyed because things are difficult"],
+      ["utility", "usefulness"],
+      ["recall", "bring something back into your memory"],
+      ["reverse", "change to the opposite"],
+      ["draw a conclusion", "decide what is true after looking at the facts"],
+      ["nonsense syllable", "a short sound with no meaning, e.g. 'zof'"],
+      ["steep", "rising or falling very quickly"],
+      ["evaporate", "disappear gradually"],
+      ["durable", "lasting a long time"],
+      ["consolidate", "make something stronger and more permanent"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Ebbinghaus [had spent/'d spent](spend) months memorising nonsense syllables before he published his results.",
+      "The students who [had been testing/'d been testing](test) themselves remembered much more.",
+      "If the researchers [had only checked/'d only checked](only check) after five minutes, they [would have drawn/'d have drawn](draw) the wrong conclusion.",
+      "If I [had known/'d known](know) this last year, I [would be/'d be](be) much better at chemistry now.",
+      "Practice testing [has been studied/'s been studied](study) for over a century.",
+      "By the end of the month, much of what you crammed [will have evaporated/'ll have evaporated](evaporate).",
+      "Swap some rereading for [–](a / the / –) flashcards.",
+      "[The](a / the / –) brain consolidates memories during sleep.",
+      "You don't need [much](much / many) money or [many](much / many) extra hours.",
+      "The [more](much) you practise recalling, the [stronger](strong) the memory becomes."
+    ],
+    writing: "Write an opinion essay (150 to 200 words): 'Schools should teach students how to learn.' Use evidence from the text and include at least one third or mixed conditional."
+  },
+  /* ================== BEATING PROCRASTINATION ================== */
+  {
+    id: "procrastination-a1",
+    audio: "audio/uk/procrastination-a1.mp3",
+    audioUS: "audio/us/procrastination-a1.mp3",
+    title: "Beating Procrastination",
+    level: "A1",
+    topic: "Life & Goals",
+    grammar: ["Present Simple", "Present Continuous", "Imperatives", "Future"],
+    intro: "Sam has a project for Friday. So why is he watching cat videos?",
+    text: `It's Wednesday evening. Sam has a science project for Friday, but he isn't working on it. He's watching funny cat videos on his phone. Then he's tidying his desk. Now he's making a sandwich. He's very busy, but not with his project!
+
+This is called procrastination. It means 'leaving something for later'. Almost everybody does it. Why? Usually the job looks big, difficult or boring, so we don't want to start.
+
+Here are some tips. First, make the job small. Don't think 'I'm going to do my project.' Think 'I'm going to write the title.' Small jobs are easier than big jobs.
+
+Second, start with five minutes. Set a timer and work for only five minutes. Often, when you start, you don't want to stop!
+
+Third, put your phone in another room. It's the biggest problem for a lot of people.
+
+And when you finish, give yourself a small prize: a snack, a song or a walk with the dog.
+
+Sam is going to try the five-minute trick tonight. Good luck, Sam!`,
+    questions: [
+      { q: "When is Sam's project for?", options: ["*Friday", "Wednesday", "Tomorrow morning"] },
+      { q: "What is Sam doing first?", options: ["*Watching cat videos", "Writing the title", "Eating dinner"] },
+      { q: "What does 'procrastination' mean?", options: ["*Leaving something for later", "Working very hard", "Making a sandwich"] },
+      { q: "Why do people procrastinate, according to the text?", options: ["*The job looks big, difficult or boring.", "They are ill.", "They like science."] },
+      { q: "What is the first tip?", options: ["*Make the job small.", "Watch videos.", "Work all night."] },
+      { q: "How long do you work with the timer?", options: ["*Five minutes", "One hour", "All evening"] },
+      { q: "What is the biggest problem for a lot of people?", options: ["*Their phone", "Their dog", "Their desk"] },
+      { q: "What can you do when you finish?", options: ["*Give yourself a small prize", "Start a new project", "Go to bed"] }
+    ],
+    vocab: [
+      ["project", "a big piece of school work"],
+      ["tidy", "make a place clean and in order"],
+      ["boring", "not interesting"],
+      ["timer", "a small clock that rings after some minutes"],
+      ["prize", "something nice you get when you win or do well"],
+      ["snack", "a small amount of food between meals"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Look! Sam [is watching/'s watching](watch) cat videos.",
+      "Almost everybody [leaves](leave) things for later.",
+      "[Put](put) your phone in another room.",
+      "Small jobs are [easier](easy) than big jobs.",
+      "The phone is [the biggest](big) problem for a lot of people.",
+      "Sam [is going to try/'s going to try](try) the five-minute trick tonight.",
+      "[Don't think/Do not think](not think) about the whole project."
+    ],
+    writing: "Write 4 to 6 sentences. What do you often leave for later? What do you do instead? Which tip are you going to try?"
+  },
+  {
+    id: "procrastination-a2",
+    audio: "audio/uk/procrastination-a2.mp3",
+    audioUS: "audio/us/procrastination-a2.mp3",
+    title: "Beating Procrastination",
+    level: "A2",
+    topic: "Life & Goals",
+    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Future"],
+    intro: "Three weeks for a project, one night to do it. Sam explains how he finally changed.",
+    text: `My teacher gave us a history project three weeks before the deadline. 'Plenty of time,' I thought. In the first week, I was playing football and watching a new series. In the second week, I was 'going to start tomorrow' every single day. On the last evening, while my friends were relaxing, I was sitting at my desk at midnight, eating crisps and panicking. Sound familiar?
+
+That's procrastination, and it's very common. Experts say that it isn't really about laziness. We put things off because they make us feel bad: bored, worried or not sure where to begin. So we choose something that makes us feel better right now, like a video or a snack. The bad feeling comes back later, of course, and it's usually bigger.
+
+Since then, I've tried a few tricks, and some of them have really worked.
+
+The two-minute rule: if a job takes less than two minutes, do it now. Answer that message, put your PE kit in your bag, write the date on the page.
+
+Tiny first steps: I don't write 'do the project' on my list any more. I write 'find three books about the topic'. It's much less scary.
+
+The tomato timer: I work for twenty-five minutes, then I take a five-minute break. It's called the Pomodoro Technique, because 'pomodoro' is the Italian word for tomato.
+
+I haven't stopped procrastinating completely. I'm not a robot! But last month, I finished my geography project two days early. My mum was so surprised that she nearly dropped her coffee.
+
+Next time you hear yourself say 'I'll do it tomorrow', stop and ask: what's one tiny thing I can do right now?`,
+    questions: [
+      { q: "How much time did the class have for the history project?", options: ["*Three weeks", "One night", "Two days"] },
+      { q: "What was the writer doing in the first week?", options: ["*Playing football and watching a series", "Working on the project", "Reading history books"] },
+      { q: "What was the writer doing on the last evening?", options: ["*Panicking at his desk at midnight", "Relaxing with friends", "Sleeping"] },
+      { q: "According to experts, why do people procrastinate?", options: ["*The job makes them feel bad.", "They are lazy.", "They have too much free time."] },
+      { q: "What happens to the bad feeling later?", options: ["*It comes back, usually bigger.", "It disappears.", "It turns into a good feeling."] },
+      { q: "What is the two-minute rule?", options: ["*If a job takes less than two minutes, do it now.", "Work for two minutes every hour.", "Take a two-minute break."] },
+      { q: "What does the writer write on his list now?", options: ["*Tiny first steps", "'Do the project'", "Nothing"] },
+      { q: "Where does the name 'Pomodoro' come from?", options: ["*The Italian word for tomato", "A famous teacher", "A video game"] },
+      { q: "What happened last month?", options: ["*The writer finished a project two days early.", "The writer forgot a project.", "The writer's mum did his project."] },
+      { q: "What question does the writer suggest asking?", options: ["*What's one tiny thing I can do right now?", "Can I do it tomorrow?", "Who can do it for me?"] }
+    ],
+    vocab: [
+      ["deadline", "the time by which you must finish something"],
+      ["plenty of", "a lot of; more than enough"],
+      ["put off", "decide to do something later"],
+      ["laziness", "not wanting to work"],
+      ["PE kit", "the clothes you wear for sport at school"],
+      ["tiny", "very small"],
+      ["scary", "making you feel afraid"],
+      ["completely", "totally"]
+    ],
+    gaps: [
+      "In the first week, I [was playing](play) football and watching a series.",
+      "While my friends [were relaxing](relax), I was panicking at my desk.",
+      "My teacher [gave](give) us the project three weeks before the deadline.",
+      "I [have tried/'ve tried](try) a few tricks since then.",
+      "I [haven't stopped/have not stopped](not stop) procrastinating completely.",
+      "'I [will do/'ll do](do) it tomorrow,' I said every day.",
+      "If a job takes less than two minutes, [do](do) it now.",
+      "A tiny step is much [less scary](scary / less) than a big one.",
+      "This month I was much [calmer](calm) than last month."
+    ],
+    writing: "Write about a time you left something until the last minute (50 to 80 words). What were you doing instead? What happened? What will you do differently next time?"
+  },
+  {
+    id: "procrastination-b1",
+    audio: "audio/uk/procrastination-b1.mp3",
+    audioUS: "audio/us/procrastination-b1.mp3",
+    title: "Beating Procrastination",
+    level: "B1",
+    topic: "Life & Goals",
+    grammar: ["Present Perfect", "Past Perfect", "Conditionals", "Future"],
+    intro: "Why we put things off, what it has to do with feelings, and five tricks that help.",
+    text: `If you've ever cleaned your entire room just to avoid writing an essay, congratulations: you're a completely normal human being. Studies suggest that most students procrastinate at least some of the time, and that around one adult in five does it so often that it causes real problems.
+
+For a long time, people thought procrastination was a time-management problem. Just make a better timetable, they said, and you'll be fine. But psychologists who have been researching it for decades, such as Tim Pychyl in Canada, see it differently. They describe procrastination as a way of managing emotions. When a task makes us feel bored, anxious or unsure, our brain looks for a quick escape, and a video, a snack or a tidy sock drawer suddenly seems very attractive. We feel better for a moment, but the task is still there, and now there's less time to do it.
+
+So how do you break the habit? Here are five tricks that many people find useful.
+
+Make the first step ridiculously small. 'Write my essay' is frightening; 'open the document and write the title' isn't.
+
+Try the two-minute rule, made popular by the productivity writer David Allen: if something takes less than two minutes, do it immediately.
+
+Use a timer. With the Pomodoro Technique, invented by an Italian student in the late 1980s, you work for twenty-five minutes and then take a short break. Knowing that a break is coming makes starting much easier.
+
+Watch out for Parkinson's Law. In 1955, the British historian Cyril Northcote Parkinson wrote that 'work expands so as to fill the time available'. If you give yourself all weekend, the essay will take all weekend. Set your own earlier deadline.
+
+Finally, be kind to yourself. Research suggests that students who forgave themselves for putting off studying for one exam procrastinated less before the next one. Beating yourself up just adds another bad feeling to escape from.
+
+If everybody understood this, there would probably be far fewer midnight panics before deadlines. So, what's the tiny first step you've been avoiding? Why not do it now, before you read anything else?`,
+    questions: [
+      { q: "Why does the writer congratulate people who clean their room to avoid an essay?", options: ["*To show that this behaviour is very normal", "Because cleaning is more important", "Because they have finished the essay"] },
+      { q: "How common is serious procrastination among adults, according to the text?", options: ["*About one in five", "Almost everyone", "Very rare"] },
+      { q: "How did people use to see procrastination?", options: ["*As a time-management problem", "As an illness", "As a good habit"] },
+      { q: "How do psychologists like Tim Pychyl describe it?", options: ["*As a way of managing emotions", "As laziness", "As a lack of intelligence"] },
+      { q: "Why do videos and snacks become attractive when we face a difficult task?", options: ["*They offer a quick escape from bad feelings.", "They help us concentrate.", "They are healthy."] },
+      { q: "Who made the two-minute rule popular?", options: ["*David Allen", "Tim Pychyl", "Cyril Northcote Parkinson"] },
+      { q: "Why does the Pomodoro Technique make starting easier?", options: ["*You know a break is coming soon.", "You work all night.", "You don't need a timer."] },
+      { q: "What does Parkinson's Law say?", options: ["*Work takes as long as the time you give it.", "Work is always finished early.", "Work should be done at night."] },
+      { q: "What did students who forgave themselves do?", options: ["*They procrastinated less before the next exam.", "They stopped studying.", "They got angry with themselves."] },
+      { q: "What does the writer suggest at the end?", options: ["*Doing a tiny first step immediately", "Reading more articles first", "Waiting until tomorrow"] }
+    ],
+    vocab: [
+      ["entire", "whole"],
+      ["avoid", "keep away from something; not do something"],
+      ["anxious", "worried and nervous"],
+      ["escape", "a way to get away from something unpleasant"],
+      ["ridiculously", "extremely, in a funny way"],
+      ["expand", "become bigger"],
+      ["forgive", "stop being angry with someone, or with yourself"],
+      ["beat yourself up", "blame yourself too much"]
+    ],
+    gaps: [
+      "Psychologists [have been researching/'ve been researching](research) procrastination for decades.",
+      "By the time I started my essay, I [had cleaned/'d cleaned](clean) my whole room.",
+      "If you give yourself all weekend, the essay [will take/'ll take](take) all weekend.",
+      "If everybody [understood](understand) this, there [would be/'d be](be) fewer midnight panics.",
+      "I [am going to set/'m going to set](set) my own deadline for Thursday.",
+      "If something takes less than two minutes, [do](do) it immediately.",
+      "What's the first step you [have been avoiding/'ve been avoiding](avoid)?",
+      "There's [less](less / fewer) time to do the task now.",
+      "A small step is [less frightening](frightening / less) than a big one."
+    ],
+    writing: "Write a reply to a friend who says: 'I always leave homework until the last minute.' (100 to 130 words). Explain why this happens and suggest three tricks. Use one 'If I were you, I would …' sentence."
+  },
+  {
+    id: "procrastination-b2",
+    audio: "audio/uk/procrastination-b2.mp3",
+    audioUS: "audio/us/procrastination-b2.mp3",
+    title: "Beating Procrastination",
+    level: "B2",
+    topic: "Life & Goals",
+    grammar: ["Past Perfect", "Conditionals", "Present Perfect", "Future"],
+    intro: "A confession, a pile of clean socks and what psychologists say is really going on.",
+    text: `I'd like to start with a confession. I was supposed to write this article last Tuesday. Instead, I reorganised my bookshelf by colour, watched a documentary about octopuses and alphabetised my spice rack. By Thursday evening, I had been 'just about to start' for three days, and the deadline was looming like a thundercloud. If you recognise yourself in that description, read on. If you're reading this instead of doing something more urgent, then you definitely should.
+
+Procrastination is remarkably widespread. A major review of the research, published by the psychologist Piers Steel in 2007, estimated that somewhere between eighty and ninety-five percent of college students procrastinate, and that around a fifth of adults do so chronically. Yet for decades it was misunderstood as a simple failure of discipline or organisation. Had it really been about timetables, colour-coded planners would have solved it long ago.
+
+Researchers such as Tim Pychyl and Fuschia Sirois have argued instead that procrastination is primarily about emotions. When a task triggers boredom, anxiety or self-doubt, we seek short-term relief, and almost anything, from octopus documentaries to spice racks, will do. The cruel twist is that the relief is temporary, while the task, and the stress that comes with it, keeps growing.
+
+Understanding this changes the strategy. Rather than forcing yourself to feel motivated, which rarely works, the aim is to make starting feel less threatening. Break the task down until the first step is almost embarrassingly small. Set a timer for twenty-five minutes, as the Pomodoro Technique suggests, so that the effort has a visible end. Remove the easiest escape routes, which, for most of us, means putting the phone in another room. And be wary of Parkinson's Law, the observation that work expands to fill the time available: an artificial deadline of your own can be surprisingly effective.
+
+Perhaps the most counterintuitive advice concerns self-criticism. In one study, university students who forgave themselves for procrastinating before a first exam procrastinated less before the next one. Harsh self-blame, it seems, simply adds another unpleasant emotion to run away from.
+
+As for this article, I finally sat down on Thursday night, promised myself I would write just one paragraph, and switched off my Wi-Fi. Two hours later, I had a first draft. If I hadn't wasted those three days, I would have had time to polish it properly, but at least I now have the most beautifully organised spice rack in the country. By the time you read this, I'll probably have found something else to tidy. Let's hope it's not instead of my next deadline.`,
+    questions: [
+      { q: "Why does the writer begin with a confession?", options: ["*To show that procrastination affects everyone, including the writer", "To apologise to the editor", "To explain how to organise a bookshelf"] },
+      { q: "What does 'the deadline was looming like a thundercloud' suggest?", options: ["*It was getting closer and felt threatening.", "The weather was bad.", "The deadline had been cancelled."] },
+      { q: "What did Piers Steel's review estimate?", options: ["*Most college students procrastinate, and about a fifth of adults do so chronically.", "Only a few students procrastinate.", "Procrastination has disappeared."] },
+      { q: "Why does the writer mention colour-coded planners?", options: ["*To show that procrastination isn't just about organisation", "To recommend buying one", "To describe the spice rack"] },
+      { q: "According to Pychyl and Sirois, what is procrastination mainly about?", options: ["*Emotions", "Laziness", "Intelligence"] },
+      { q: "What is 'the cruel twist'?", options: ["*The relief is short, but the task and the stress grow.", "Documentaries are boring.", "Deadlines are always moved."] },
+      { q: "What is the aim of the new strategy?", options: ["*To make starting feel less threatening", "To feel motivated all the time", "To work without breaks"] },
+      { q: "Why does a timer help?", options: ["*It gives the effort a visible end.", "It wakes you up.", "It makes you work faster."] },
+      { q: "Why is the advice about self-criticism 'counterintuitive'?", options: ["*You might expect blaming yourself to help, but forgiving yourself works better.", "It is too complicated.", "Nobody has studied it."] },
+      { q: "What finally helped the writer to start?", options: ["*Promising to write just one paragraph and switching off the Wi-Fi", "A call from the editor", "Watching another documentary"] },
+      { q: "What does the writer regret?", options: ["*Not having time to polish the article", "Buying spices", "Writing the article at all"] },
+      { q: "What is the tone of the last paragraph?", options: ["*Self-mocking and humorous", "Angry", "Sad"] }
+    ],
+    vocab: [
+      ["confession", "telling people something you are ashamed of"],
+      ["loom", "appear in a threatening way, often getting closer"],
+      ["widespread", "happening in many places or to many people"],
+      ["chronically", "for a long time, again and again"],
+      ["trigger", "cause something to start"],
+      ["relief", "the good feeling when something unpleasant stops"],
+      ["be wary of", "be careful about"],
+      ["counterintuitive", "the opposite of what you would expect"],
+      ["harsh", "unkind and too strict"],
+      ["polish", "improve something to make it perfect"]
+    ],
+    gaps: [
+      "By Thursday evening, I [had been planning/'d been planning](plan) to start for three days.",
+      "If I [hadn't wasted/had not wasted](not waste) those three days, I [would have had/'d have had](have) time to polish the article.",
+      "If procrastination [were/was](be) only about timetables, planners [would have solved/'d have solved](solve) it long ago.",
+      "By the time you read this, I [will probably have found/'ll probably have found](probably find) something else to tidy.",
+      "Researchers [have argued/'ve argued](argue) that procrastination is mainly about emotions.",
+      "Two hours later, I [had written/'d written](write) a first draft.",
+      "This time tomorrow, I [will be writing/'ll be writing](write) my next article.",
+      "If you [are reading/'re reading](read) this instead of working, you should stop now!",
+      "The [longer](long) you wait, the [bigger](big) the task seems."
+    ],
+    writing: "Write an article (150 to 200 words) for a school magazine: 'Why we put things off and how to stop'. Include a short personal example, ideas from the text and a third conditional."
+  },
+  /* ================== PEER PRESSURE ================== */
+  {
+    id: "peerpressure-a1",
+    audio: "audio/uk/peerpressure-a1.mp3",
+    audioUS: "audio/us/peerpressure-a1.mp3",
+    title: "Peer Pressure",
+    level: "A1",
+    topic: "Friends & Feelings",
+    grammar: ["Present Simple", "Past Simple", "Imperatives", "Countability"],
+    intro: "Your friends want you to do something. You don't want to. What can you say?",
+    text: `Peers are people of your age, like your friends and classmates. Sometimes they want you to do something, and you feel you must say yes. This is called peer pressure.
+
+Last Saturday, Adam was at the skate park with some older boys. They had a big idea. 'Jump off the wall with your board! We're filming it!' The wall was very high. Adam didn't want to jump. But he didn't want to look scared, either.
+
+What did he do? He smiled and said, 'No, thanks. I like my legs!' The boys laughed, and that was all. Then one boy said, 'Yeah, it's too high. Let's do something else.'
+
+Saying no is not easy. Here are some tips. Say no in a clear, friendly voice. Don't explain too much. Suggest something different. And stay with friends who say no too.
+
+But peer pressure is not always bad. Adam's friend Tom runs every morning, and now Adam runs with him. His friends help him with maths, too. Good friends make us better!`,
+    questions: [
+      { q: "What are 'peers'?", options: ["*People of your age, like friends and classmates", "Your parents", "Your teachers"] },
+      { q: "Where was Adam last Saturday?", options: ["*At the skate park", "At school", "At home"] },
+      { q: "What did the older boys want Adam to do?", options: ["*Jump off a high wall", "Go home", "Film a video"] },
+      { q: "Why didn't Adam want to say no at first?", options: ["*He didn't want to look scared.", "He wanted to jump.", "He liked the wall."] },
+      { q: "What did Adam say?", options: ["*No, thanks. I like my legs!", "Yes, film me!", "I'm going home."] },
+      { q: "What did one boy say after that?", options: ["*Let's do something else.", "Jump now!", "You're boring."] },
+      { q: "Which is NOT a tip in the text?", options: ["*Explain a lot.", "Say no in a friendly voice.", "Suggest something different."] },
+      { q: "What does Adam do with Tom now?", options: ["*He runs every morning.", "He jumps off walls.", "He watches films."] }
+    ],
+    vocab: [
+      ["classmate", "a person in your class at school"],
+      ["pressure", "a strong feeling that you must do something"],
+      ["skate park", "a place where people ride skateboards"],
+      ["scared", "afraid"],
+      ["suggest", "give an idea"],
+      ["clear", "easy to understand"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Adam [was](be) at the skate park last Saturday.",
+      "The boys [had](have) a big idea.",
+      "Adam [didn't want/did not want](not want) to jump.",
+      "[Say](say) no in a clear, friendly voice.",
+      "[Don't explain/Do not explain](not explain) too much.",
+      "Tom [runs](run) every morning.",
+      "Good friends help us with [a lot of](a lot of / many) homework."
+    ],
+    writing: "Write 4 to 6 sentences about a good friend. What do you do together? How does this friend help you?"
+  },
+  {
+    id: "peerpressure-a2",
+    audio: "audio/uk/peerpressure-a2.mp3",
+    audioUS: "audio/us/peerpressure-a2.mp3",
+    title: "Peer Pressure",
+    level: "A2",
+    topic: "Friends & Feelings",
+    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Conditionals"],
+    intro: "A group chat, a mean video and one message that changed everything.",
+    text: `Have you ever done something just because everyone else was doing it? Most of us have. When the people around us all choose one thing, it's very hard to choose another. That's peer pressure.
+
+Last spring, Ema was chatting with her class group online when someone posted a funny video of a new girl, Lucy. Lucy was dancing alone in the school corridor and didn't know anyone was filming. Soon everyone was adding laughing emojis. Ema's thumb was over the laughing face too. Everyone else was doing it, so why not?
+
+But Ema stopped. She remembered her first week at a new school two years before, when she didn't know anybody. Instead of the emoji, she wrote: 'She dances better than all of us. Let's delete this.' For a few seconds, nobody answered. Then her friend Jakub wrote: 'True. Deleting it.' Soon the video was gone. The next day, Ema sat with Lucy at lunch, and they've been friends ever since.
+
+Psychologists have found that one person can make a big difference. When just one person disagrees with a group, it becomes much easier for others to disagree too.
+
+So what can you do if you feel pressure? Stop and ask yourself: 'Do I really want to do this?' Say no calmly, without a long explanation. If you feel uncomfortable, leave the chat or the place. And find your 'Jakub', a friend who will stand next to you.
+
+Remember, peer pressure can be positive too. If your friends study hard, play sport or are kind to new people, you will probably do the same.`,
+    questions: [
+      { q: "What is peer pressure, according to the text?", options: ["*Feeling you must do what the people around you do", "Being a good student", "Chatting online"] },
+      { q: "What was Ema doing when the video appeared?", options: ["*Chatting with her class group online", "Dancing in the corridor", "Having lunch"] },
+      { q: "What did the video show?", options: ["*Lucy dancing alone in the corridor", "Ema at a new school", "A school concert"] },
+      { q: "What were other students doing?", options: ["*Adding laughing emojis", "Deleting the video", "Calling Lucy"] },
+      { q: "Why did Ema stop?", options: ["*She remembered how it felt to be new.", "Her phone broke.", "A teacher saw the chat."] },
+      { q: "What did Ema write?", options: ["*That Lucy dances well and they should delete the video", "A laughing emoji", "Nothing"] },
+      { q: "How did Jakub help?", options: ["*He agreed with Ema.", "He posted another video.", "He told a teacher."] },
+      { q: "What has happened since then?", options: ["*Ema and Lucy have been friends.", "Lucy has left the school.", "Ema has left the group."] },
+      { q: "What have psychologists found?", options: ["*One person who disagrees makes it easier for others to disagree.", "Groups are always right.", "People never change their minds."] },
+      { q: "What does the text say about positive peer pressure?", options: ["*Good friends can help us do good things.", "It doesn't exist.", "It is always dangerous."] }
+    ],
+    vocab: [
+      ["post", "put something on the internet"],
+      ["corridor", "a long passage inside a building"],
+      ["thumb", "the short, thick finger on your hand"],
+      ["delete", "remove from a phone or computer"],
+      ["disagree", "have a different opinion"],
+      ["calmly", "in a quiet, relaxed way"],
+      ["uncomfortable", "feeling a little bad or worried"],
+      ["positive", "good; helpful"]
+    ],
+    gaps: [
+      "Ema [was chatting](chat) with her class when someone posted a video.",
+      "Lucy [was dancing](dance) alone in the corridor.",
+      "Instead of an emoji, Ema [wrote](write) a message.",
+      "Ema and Lucy [have been/'ve been](be) friends ever since.",
+      "[Have you ever done](you / ever / do) something just because everyone else did?",
+      "If your friends are kind, you [will probably be/'ll probably be](probably be) kind too.",
+      "If you [feel](feel) uncomfortable, leave the chat.",
+      "Lucy dances [better](good) than all of us.",
+      "It's [easier](easy) to disagree when one person disagrees first."
+    ],
+    writing: "Write a message to a friend who feels pressure from a group (50 to 80 words). Give two pieces of advice. Use 'If you …, you will …' once."
+  },
+  {
+    id: "peerpressure-b1",
+    audio: "audio/uk/peerpressure-b1.mp3",
+    audioUS: "audio/us/peerpressure-b1.mp3",
+    title: "Peer Pressure",
+    level: "B1",
+    topic: "Friends & Feelings",
+    grammar: ["Present Perfect", "Past Perfect", "Conditionals", "Past Simple"],
+    intro: "Lines on a card, risky drivers in a lab, and why friends change what we do.",
+    text: `Imagine you're sitting in a room with seven other students. The researcher shows you a card with a line on it, then another card with three lines, and asks which of the three is the same length. The answer is obvious. But one by one, the others give the same wrong answer. When it's your turn, what do you say?
+
+This was the famous experiment carried out by the psychologist Solomon Asch in the 1950s. What the real participants didn't know was that the other people in the room were actors who had been told to give wrong answers. Around three quarters of the participants went along with the group at least once, even though they could see the right answer with their own eyes. However, there was a fascinating twist. When just one actor disagreed with the group, the pressure dropped dramatically, and far fewer people followed the crowd.
+
+Teenagers aren't more easily influenced in every situation, but research suggests that friends matter especially during the teenage years. In a well-known study from Temple University in the USA, teenagers played a driving game in which they could stop at yellow lights or take a risk. When their friends were watching, they took far more risks than when they were alone. Adults didn't change their behaviour much. Brain scans later suggested that being watched by friends made the reward areas of the teenage brain more active.
+
+None of this means that peer pressure is always bad. Exactly the same mechanism can push us in a good direction. If your friends revise for tests, volunteer or stand up for people who are being picked on, you're more likely to do those things too.
+
+So what can you do when you feel pushed towards something you don't want? Give yourself a moment to think before you answer. A short, friendly 'No, thanks' usually works better than a long excuse. Suggest an alternative. And remember Asch's twist: if you were the one person who said what everyone else was secretly thinking, you might find that others were relieved to follow you.`,
+    questions: [
+      { q: "What did participants in Asch's experiment have to do?", options: ["*Say which line was the same length", "Draw lines on a card", "Answer maths questions"] },
+      { q: "What didn't the real participants know?", options: ["*The others were actors told to give wrong answers.", "The answer was obvious.", "The experiment was filmed."] },
+      { q: "How many participants went along with the group at least once?", options: ["*About three quarters", "Nobody", "About a tenth"] },
+      { q: "What happened when one actor disagreed with the group?", options: ["*Far fewer people followed the crowd.", "Everyone gave the wrong answer.", "The experiment stopped."] },
+      { q: "What did the teenagers do in the driving game when friends were watching?", options: ["*They took more risks.", "They drove more carefully.", "They stopped playing."] },
+      { q: "How did adults behave in the same game?", options: ["*They didn't change their behaviour much.", "They took even more risks.", "They refused to play."] },
+      { q: "What did brain scans suggest?", options: ["*Being watched made reward areas more active.", "Teenage brains don't react to friends.", "Adults' brains are more active."] },
+      { q: "What does the writer say about the 'same mechanism'?", options: ["*It can also push us to do good things.", "It only causes problems.", "It disappears after school."] },
+      { q: "Which advice is given?", options: ["*A short, friendly 'No, thanks' works better than a long excuse.", "Always give a long explanation.", "Never disagree with friends."] },
+      { q: "What is the main message of the last sentence?", options: ["*Being the first to disagree can help others too.", "Groups are always right.", "It's best to stay silent."] }
+    ],
+    vocab: [
+      ["obvious", "easy to see or understand"],
+      ["participant", "a person who takes part in something"],
+      ["go along with", "agree with or do what others do"],
+      ["twist", "an unexpected change"],
+      ["dramatically", "suddenly and by a large amount"],
+      ["revise", "study again before a test"],
+      ["be picked on", "be treated unkindly again and again"],
+      ["relieved", "happy because a worry has gone"]
+    ],
+    gaps: [
+      "The other people in the room [had been told/'d been told](tell) to give wrong answers.",
+      "Psychologists [have studied/'ve studied](study) peer pressure for more than seventy years.",
+      "If you [were](be) the only person who disagreed, what [would you do](you / do)?",
+      "When their friends [were watching](watch), the teenagers took more risks.",
+      "If your friends revise for tests, you [will probably revise/'ll probably revise](probably revise) too.",
+      "Before the experiment started, the actors [had practised/'d practised](practise) their answers.",
+      "Far [fewer](less / fewer) people followed the crowd when one person disagreed.",
+      "A short 'No, thanks' works [better](good) than a long excuse.",
+      "I [have never felt/'ve never felt](never feel) so relieved!"
+    ],
+    writing: "Write an advice column answer (100 to 130 words) to a student who writes: 'My friends want me to skip a lesson with them. What should I do?' Use one 'If I were you, I would …' sentence."
+  },
+  {
+    id: "peerpressure-b2",
+    audio: "audio/uk/peerpressure-b2.mp3",
+    audioUS: "audio/us/peerpressure-b2.mp3",
+    title: "Peer Pressure",
+    level: "B2",
+    topic: "Friends & Feelings",
+    grammar: ["Past Perfect", "Conditionals", "Present Perfect", "Countability"],
+    intro: "Why the teenage brain cares so much about friends, and why that is not a design flaw.",
+    text: `Ask adults what they think about teenagers and peer pressure, and many will paint a gloomy picture: young people blindly following the crowd into trouble. The science tells a more interesting and more hopeful story.
+
+Start with the basics. Humans of every age are influenced by the people around them. In the 1950s, the psychologist Solomon Asch asked students to compare the lengths of lines on cards, after a room full of actors had confidently given the wrong answer. About three quarters of the participants conformed at least once, despite the evidence of their own eyes. Crucially, though, when a single ally broke ranks and gave the correct answer, conformity collapsed. Had Asch not included that variation, we might have concluded that people are simply sheep. Instead, his work showed how much difference one dissenting voice can make.
+
+Teenagers, however, do seem to be especially sensitive to their peers, at least in certain situations. In a series of studies led by Laurence Steinberg at Temple University, adolescents playing a driving simulation took noticeably more risks when they knew friends were watching, while adults were largely unaffected. Brain imaging later suggested why: the presence of peers increased activity in the brain's reward system, making risky choices feel more exciting. Some scientists see this not as a flaw but as an adaptation. Adolescence is when we learn to build relationships beyond our families, and being highly tuned in to the opinions of our peers helps us do that.
+
+This is where the hopeful part comes in. The same sensitivity that makes teenagers vulnerable to negative pressure makes them highly responsive to positive pressure. Students whose friends value schoolwork tend to work harder; those whose friends volunteer are more likely to volunteer themselves. Some anti-bullying programmes have been built on precisely this idea, training respected students to model kindness rather than relying solely on adults to lay down the rules.
+
+So what does that mean in practice? Firstly, choose your company carefully, because you will gradually become more like the people you spend time with. Secondly, buy yourself time: a quick 'I'll think about it' is often enough to let the pressure fade. Thirdly, keep your refusal short and confident; lengthy justifications only invite argument. And finally, remember Asch's ally. If you had been in that room, the person who gave the right answer first would have changed everything. One day, that person might be you.`,
+    questions: [
+      { q: "What picture of teenagers do many adults have?", options: ["*They blindly follow the crowd into trouble.", "They never listen to friends.", "They are more independent than adults."] },
+      { q: "What did Asch's participants do despite 'the evidence of their own eyes'?", options: ["*They sometimes gave answers they could see were wrong.", "They refused to answer.", "They always gave correct answers."] },
+      { q: "What happened when one person in the room gave the correct answer?", options: ["*Conformity fell sharply.", "Conformity increased.", "The experiment had to stop."] },
+      { q: "Why does the writer mention the variation in Asch's experiment?", options: ["*It shows the power of one person who disagrees.", "It proves people are like sheep.", "It shows the experiment failed."] },
+      { q: "What did Steinberg's driving studies find?", options: ["*Teenagers took more risks when friends were watching.", "Adults took more risks than teenagers.", "Nobody changed their behaviour."] },
+      { q: "What did brain imaging suggest?", options: ["*Peers increase activity in the brain's reward system.", "Teenagers' brains switch off with friends.", "Risk makes the brain sleepy."] },
+      { q: "Why do some scientists see teenage sensitivity to peers as an adaptation?", options: ["*It helps teenagers build relationships outside the family.", "It protects them from all danger.", "It makes them better drivers."] },
+      { q: "What is the 'hopeful part'?", options: ["*Teenagers also respond strongly to positive pressure.", "Peer pressure disappears at sixteen.", "Adults can control peer pressure."] },
+      { q: "How do some anti-bullying programmes work?", options: ["*They train respected students to model kindness.", "They let adults make all the rules.", "They ban group chats."] },
+      { q: "Why should your refusal be short?", options: ["*Long explanations invite argument.", "It's more polite.", "Friends don't listen anyway."] },
+      { q: "What does 'buy yourself time' mean here?", options: ["*Delay your answer so the pressure can fade.", "Pay for extra time.", "Leave school early."] },
+      { q: "What is the writer's overall attitude?", options: ["*Realistic but hopeful", "Very negative", "Not interested"] }
+    ],
+    vocab: [
+      ["gloomy", "sad and without hope"],
+      ["conform", "behave the way a group expects"],
+      ["ally", "a person who supports you"],
+      ["break ranks", "stop agreeing with the rest of a group"],
+      ["dissenting", "disagreeing with an official or popular opinion"],
+      ["flaw", "a mistake or weakness in something"],
+      ["tuned in to", "very aware of"],
+      ["vulnerable", "easily hurt or influenced"],
+      ["model", "show good behaviour for others to copy"],
+      ["justification", "a reason that explains why you did something"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The actors [had confidently given/'d confidently given](confidently give) the wrong answer before the participant spoke.",
+      "If Asch [hadn't included/had not included](not include) that variation, we [might have concluded/would have concluded/'d have concluded](might / conclude) that people are sheep.",
+      "If you [had been/'d been](be) in that room, would you have given the right answer?",
+      "If my friends [hadn't joined/had not joined](not join) the running club, I [wouldn't be/would not be](not be) so fit now.",
+      "Scientists [have been studying/'ve been studying](study) the teenage brain for decades.",
+      "The [more](much) time you spend with people, the [more](much) like them you become.",
+      "Peer pressure is [–](a / the / –) part of growing up.",
+      "Brain scans gave researchers [a lot of](a lot of / many) useful information.",
+      "There is [little](little / few) evidence that teenagers are influenced in every situation.",
+      "[The](a / the / –) teenagers in the study took more risks with friends watching."
+    ],
+    writing: "Write an essay (150 to 200 words): 'Peer pressure does more good than harm.' Do you agree? Use evidence from the text, a personal example and at least one third or mixed conditional."
+  },
+  /* ================== LIFE BEHIND THE FILTER ================== */
+  {
+    id: "socialmedia-a1",
+    audio: "audio/uk/socialmedia-a1.mp3",
+    audioUS: "audio/us/socialmedia-a1.mp3",
+    title: "Life Behind the Filter",
+    level: "A1",
+    topic: "Technology & Life",
+    grammar: ["Present Simple", "Present Continuous", "Comparatives & Superlatives", "Imperatives"],
+    intro: "Perfect photos, perfect lives? Not really.",
+    text: `Nela is fourteen. Every evening, she looks at photos on social media. Her friends are on the beach, at concerts and in nice cafés. Their skin is perfect, and they are always smiling. Nela is sitting on her bed in old pyjamas. 'Everyone's life is better than my life,' she thinks.
+
+But is it true? No! People usually post only their best moments. Nobody posts a photo of a boring Tuesday or a bad hair day. And a lot of photos have filters. A filter changes a photo. It makes skin smoother, eyes bigger and the sky bluer. The photos are prettier than real life.
+
+Social media isn't all bad. It's a great way to talk to friends, find new music and learn new things. But it's important to use it in a smart way.
+
+Here are some tips. Remember: a photo is not a whole life. Follow people who make you happy, and unfollow people who make you sad. Turn off notifications when you do homework. And go outside and meet your friends in real life!
+
+Tonight, Nela is putting her phone away and reading a book. She feels happier already.`,
+    questions: [
+      { q: "What does Nela do every evening?", options: ["*She looks at photos on social media.", "She goes to concerts.", "She goes to the beach."] },
+      { q: "How does Nela feel when she looks at the photos?", options: ["*She thinks everyone's life is better than hers.", "She feels very happy.", "She feels hungry."] },
+      { q: "What do people usually post?", options: ["*Only their best moments", "Boring Tuesdays", "Bad hair days"] },
+      { q: "What does a filter do?", options: ["*It changes a photo.", "It takes a photo.", "It deletes a photo."] },
+      { q: "Which is NOT a good thing about social media, according to the text?", options: ["*It makes skin perfect.", "You can talk to friends.", "You can find new music."] },
+      { q: "Who should you follow?", options: ["*People who make you happy", "Everybody", "Only famous people"] },
+      { q: "When should you turn off notifications?", options: ["*When you do homework", "At the beach", "In the morning"] },
+      { q: "What is Nela doing tonight?", options: ["*Reading a book", "Posting photos", "Watching videos"] }
+    ],
+    vocab: [
+      ["social media", "websites and apps where people share photos and messages"],
+      ["post", "put something on the internet"],
+      ["filter", "an effect that changes how a photo looks"],
+      ["smooth", "flat, with no lines or spots"],
+      ["unfollow", "stop seeing someone's posts"],
+      ["notification", "a message on your phone that tells you something new"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Nela [looks](look) at photos every evening.",
+      "Right now, Nela [is sitting/'s sitting](sit) on her bed.",
+      "A filter makes the sky [bluer](blue).",
+      "The photos are [prettier](pretty) than real life.",
+      "[Turn](turn) off notifications when you do homework.",
+      "People [don't post/do not post](not post) photos of boring days.",
+      "Meeting friends in real life is [the best](good) thing!"
+    ],
+    writing: "Write 4 to 6 sentences about how you use your phone. Which apps do you use? How much time do you spend on them? How do you feel after using them?"
+  },
+  {
+    id: "socialmedia-a2",
+    audio: "audio/uk/socialmedia-a2.mp3",
+    audioUS: "audio/us/socialmedia-a2.mp3",
+    title: "Life Behind the Filter",
+    level: "A2",
+    topic: "Technology & Life",
+    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Comparatives & Superlatives"],
+    intro: "Nela tried a week without social media. Here's what she learned.",
+    text: `Last month, I did an experiment. For one week, I deleted all my social media apps. I've used them every day since I was twelve, so it was a big step.
+
+Why did I do it? One evening, I was scrolling through photos of my friends' amazing weekends while I was eating cold pizza in my pyjamas. Everyone looked happier, prettier and more interesting than me. I felt terrible. Then I realised that I had spent three hours on my phone, and I hadn't done my homework.
+
+The first two days were hard. I picked up my phone about fifty times, but there was nothing to check. On the third day, something strange happened: I felt calmer. I finished a book that I started last summer. I went for a walk with my dog without filming it. And I called my best friend instead of sending her emojis. We talked for an hour!
+
+I also learned something important. When I told my friend Klára about my bad evening, she laughed. 'That beach photo of mine? It was cold and windy, and I used a filter. I took twenty photos and posted the best one.' So her perfect weekend wasn't so perfect after all.
+
+After the week, I put some apps back on my phone, because I missed funny videos and chatting with my cousins. But I've changed a few things. I've turned off notifications, and I've unfollowed accounts that made me feel bad. Now I follow people who make me laugh or teach me something.
+
+Social media isn't good or bad. It's a tool. The question is: are you using it, or is it using you?`,
+    questions: [
+      { q: "What was the writer's experiment?", options: ["*Deleting social media apps for a week", "Posting a photo every day", "Not eating pizza"] },
+      { q: "What was the writer doing when she felt terrible?", options: ["*Scrolling through photos and eating cold pizza", "Doing homework", "Walking the dog"] },
+      { q: "How long had she spent on her phone that evening?", options: ["*Three hours", "One hour", "Fifty minutes"] },
+      { q: "How were the first two days?", options: ["*Hard", "Easy", "Boring but relaxing"] },
+      { q: "How did she feel on the third day?", options: ["*Calmer", "Angrier", "Lonelier"] },
+      { q: "What did she do instead of sending emojis?", options: ["*She called her best friend.", "She wrote a letter.", "She posted a photo."] },
+      { q: "What was true about Klára's beach photo?", options: ["*It was cold and windy, and she used a filter.", "It was a perfect sunny day.", "It was the only photo she took."] },
+      { q: "Why did the writer put some apps back on her phone?", options: ["*She missed funny videos and chatting with her cousins.", "Her friends were angry.", "She needed them for school."] },
+      { q: "What has she changed?", options: ["*She has turned off notifications and unfollowed some accounts.", "She has stopped using her phone.", "She has deleted her cousins."] },
+      { q: "What does the writer think about social media now?", options: ["*It's a tool, neither good nor bad.", "It's always bad.", "It's always good."] }
+    ],
+    vocab: [
+      ["experiment", "a test to see what happens"],
+      ["scroll", "move up or down on a screen to see more"],
+      ["realise", "suddenly understand"],
+      ["calm", "relaxed, not worried"],
+      ["after all", "in spite of what you thought before"],
+      ["miss", "feel sad because you don't have something any more"],
+      ["account", "your page on a website or app"],
+      ["tool", "something that helps you do a job"]
+    ],
+    gaps: [
+      "I [have used/'ve used](use) social media every day since I was twelve.",
+      "I [was scrolling](scroll) through photos while I was eating pizza.",
+      "On the third day, I [felt](feel) calmer.",
+      "Everyone looked [happier](happy) and [more interesting](interesting) than me.",
+      "Klára [took](take) twenty photos and posted the best one.",
+      "I [have turned/'ve turned](turn) off my notifications.",
+      "[Have you ever deleted](you / ever / delete) an app for a week?",
+      "That was [the most relaxing](relaxing) week of the year.",
+      "I didn't spend [much](much / many) time on my phone that week."
+    ],
+    writing: "Could you live without social media for a week? Write 50 to 80 words. What would be easy? What would be difficult? Use the present perfect once."
+  },
+  {
+    id: "socialmedia-b1",
+    audio: "audio/uk/socialmedia-b1.mp3",
+    audioUS: "audio/us/socialmedia-b1.mp3",
+    title: "Life Behind the Filter",
+    level: "B1",
+    topic: "Technology & Life",
+    grammar: ["Present Perfect", "Past Perfect", "Conditionals", "Comparatives & Superlatives"],
+    intro: "Highlight reels, hidden likes and a country that has banned social media for under-16s.",
+    text: `Have you ever compared your ordinary Tuesday with someone else's holiday photos and felt a bit rubbish? You're not alone. Comparing ourselves with others is completely natural, but social media has turned it into a twenty-four-hour activity.
+
+The problem is that we're comparing our whole lives with other people's highlight reels. People tend to post the best moments: the concert, the sunset, the good hair day. And many of those images have been edited. Since Snapchat introduced its playful lenses in 2015, filters that smooth skin, whiten teeth and reshape faces have become so common that some young people say they feel disappointed when they see their real face in the mirror. A few cosmetic surgeons have even reported patients bringing filtered selfies as examples of how they wanted to look.
+
+Likes add extra pressure. In 2019, Instagram started hiding the number of likes in several countries as a test, and later it let all users choose whether to see them. The company said it wanted people to focus on sharing rather than on competing for likes.
+
+Governments have started to act, too. In 2023, the top public health official in the USA warned that social media could pose risks to young people's mental health. And in December 2025, Australia became the first country to ban children under sixteen from having accounts on major platforms such as TikTok, Instagram and Snapchat. Supporters said it would protect young people; critics argued that teenagers would simply find ways around the rules and lose useful contacts.
+
+It isn't all negative, though. Social media helps people stay in touch with friends and family, discover new interests and find communities when they feel alone. The key seems to be how we use it. Researchers have found that actively chatting with friends tends to feel better than passively scrolling through strangers' posts.
+
+So if you deleted one app tomorrow, which would it be? You don't have to go that far. Turning off notifications, unfollowing accounts that make you feel bad and keeping your phone out of the bedroom could make a real difference. And next time you see a perfect photo, remember: you're only seeing the bit that somebody wanted you to see.`,
+    questions: [
+      { q: "What has social media done to comparing ourselves with others?", options: ["*It has made it possible all day, every day.", "It has stopped it.", "It has made it less natural."] },
+      { q: "What is a 'highlight reel' in this text?", options: ["*A collection of someone's best moments", "A boring Tuesday", "A camera"] },
+      { q: "What do some young people say about filters?", options: ["*Their real face in the mirror disappoints them.", "Filters make them laugh.", "They never use them."] },
+      { q: "What did some cosmetic surgeons report?", options: ["*Patients bringing filtered selfies as examples", "Fewer patients than before", "Patients who had stopped using phones"] },
+      { q: "Why did Instagram start hiding likes?", options: ["*To make people focus on sharing, not competing", "To make the app faster", "Because users complained about photos"] },
+      { q: "What happened in the USA in 2023?", options: ["*A top health official warned about risks to young people.", "Social media was banned.", "TikTok was invented."] },
+      { q: "What did Australia do in December 2025?", options: ["*It banned under-16s from major social media platforms.", "It banned filters.", "It banned phones in schools."] },
+      { q: "What did critics of the Australian ban say?", options: ["*Teenagers would find ways around it.", "It wasn't strict enough for adults.", "It would make apps more expensive."] },
+      { q: "What kind of use tends to feel better, according to researchers?", options: ["*Chatting actively with friends", "Scrolling through strangers' posts", "Using filters"] },
+      { q: "Which tip is NOT in the text?", options: ["*Post more photos.", "Turn off notifications.", "Keep your phone out of the bedroom."] }
+    ],
+    vocab: [
+      ["feel rubbish", "(informal, British) feel bad"],
+      ["highlight", "the best or most exciting part"],
+      ["edit", "change a photo, text or video"],
+      ["reshape", "change the shape of something"],
+      ["cosmetic surgeon", "a doctor who operates on people to change how they look"],
+      ["platform", "a website or app where people share things"],
+      ["stay in touch", "keep talking to someone"],
+      ["passively", "without taking part actively"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Filters [have become/'ve become](become) very common since 2015.",
+      "By the time I put my phone down, I [had scrolled/'d scrolled](scroll) for two hours.",
+      "If you [deleted](delete) one app tomorrow, which [would it be](it / be)?",
+      "If you turn off notifications, you [will probably feel/'ll probably feel](probably feel) calmer.",
+      "[–](a / the / –) Australia was the first country to ban social media for under-16s.",
+      "Chatting with friends feels [better](good) than scrolling through strangers' posts.",
+      "Many photos are [less natural](natural / less) than they look.",
+      "Some people spend [too much](too much / too many) time online.",
+      "I [have been trying/'ve been trying](try) to use my phone less since January."
+    ],
+    writing: "Should children under sixteen be allowed to use social media? Write a short opinion text (100 to 130 words). Give two reasons and use one 'If … would' sentence."
+  },
+  {
+    id: "socialmedia-b2",
+    audio: "audio/uk/socialmedia-b2.mp3",
+    audioUS: "audio/us/socialmedia-b2.mp3",
+    title: "Life Behind the Filter",
+    level: "B2",
+    topic: "Technology & Life",
+    grammar: ["Past Perfect", "Conditionals", "Present Perfect", "Countability"],
+    intro: "Australia's under-16 ban, one year on: protection, overreaction, or something in between?",
+    text: `On 10 December 2025, Australia did something no country had done before: it made it illegal for major social media platforms to let under-sixteens hold accounts. Companies that failed to take 'reasonable steps' to keep younger users off faced fines of almost fifty million Australian dollars. A year on, the policy remains one of the most hotly debated experiments in the digital world, and it raises a question every teenager has an opinion on: should social media come with an age limit, like driving?
+
+Supporters of the ban point to a growing body of concern. In 2023, the US Surgeon General issued an advisory warning that there was not enough evidence to conclude that social media was sufficiently safe for young people, highlighting risks such as poor sleep, online harassment and unhealthy comparison. Many parents had been arguing for years that they were fighting a losing battle against apps deliberately designed to keep users scrolling. For them, a clear legal line took the pressure off individual families: if nobody's fourteen-year-old is allowed an account, nobody's fourteen-year-old feels left out.
+
+Critics, however, raise several objections. The research linking social media to poor mental health is genuinely mixed, with many studies finding only small average effects and large differences between individuals. For some young people, particularly those who feel isolated at school or belong to minorities, online communities can be a lifeline. Others question whether the rules can be enforced at all, since determined teenagers have always been skilled at getting around restrictions, and age-checking technology raises its own privacy concerns. Had the government focused on making platforms safer by design, critics argue, it might have protected teenagers without shutting them out.
+
+Interestingly, the platforms themselves had already begun to change before the ban. Instagram, for instance, started hiding like counts as a test in 2019 and later let all users choose whether to see them, after concerns that the competition for likes was harming wellbeing. Several platforms have since introduced teen accounts with stricter default settings.
+
+Whatever governments decide, the most important choices are still made one screen at a time. Researchers consistently find that how we use social media matters more than how long: messaging friends and creating things tends to feel better than passively scrolling through the polished lives of strangers. Muting accounts that make you feel inadequate, switching off non-essential notifications and keeping phones out of bedrooms at night are small steps with surprisingly large effects.
+
+If you had been an Australian fifteen-year-old in December 2025, would you have welcomed the ban or resented it? There's no single right answer, but it's worth thinking about, preferably with your phone in another room.`,
+    questions: [
+      { q: "What was new about Australia's law?", options: ["*No country had banned under-16s from major platforms before.", "It banned all phones.", "It applied only to adults."] },
+      { q: "Who could be fined under the law?", options: ["*Social media companies", "Teenagers", "Parents"] },
+      { q: "Why does the writer compare social media to driving?", options: ["*Both could have a minimum age.", "Both are dangerous at night.", "Both need a test."] },
+      { q: "What did the US Surgeon General's advisory say?", options: ["*There wasn't enough evidence that social media was safe enough for young people.", "Social media is completely safe.", "Teenagers should be banned from phones."] },
+      { q: "Why did some parents welcome a legal age limit?", options: ["*It meant their child wouldn't feel left out.", "It made phones cheaper.", "It helped them use social media more."] },
+      { q: "What do critics say about the research?", options: ["*The evidence is mixed and effects vary between individuals.", "It proves social media is very harmful.", "There is no research at all."] },
+      { q: "For whom can online communities be a 'lifeline'?", options: ["*Young people who feel isolated", "Social media companies", "Politicians"] },
+      { q: "Which concern about enforcement is mentioned?", options: ["*Age checks raise privacy concerns.", "Fines are too low.", "Phones are too expensive."] },
+      { q: "What do critics think the government should have done instead?", options: ["*Made platforms safer by design", "Banned the internet", "Done nothing"] },
+      { q: "What does the writer say about Instagram?", options: ["*It had started making changes before the ban.", "It closed in Australia.", "It refused to hide likes."] },
+      { q: "According to researchers, what matters most?", options: ["*How we use social media, not just how long", "Only the number of hours", "Which phone we have"] },
+      { q: "What is the writer's position on the ban?", options: ["*The writer presents both sides and invites readers to decide.", "The writer strongly supports it.", "The writer strongly opposes it."] }
+    ],
+    vocab: [
+      ["fine", "money you must pay as a punishment"],
+      ["hotly debated", "argued about with strong feelings"],
+      ["advisory", "an official warning or piece of advice"],
+      ["harassment", "behaviour that repeatedly upsets or threatens someone"],
+      ["fight a losing battle", "try hard to do something that is very unlikely to succeed"],
+      ["lifeline", "something that helps you in a very difficult situation"],
+      ["enforce", "make people obey a rule or law"],
+      ["default settings", "the settings an app has before you change them"],
+      ["inadequate", "not good enough"],
+      ["resent", "feel angry about something unfair"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "No country [had done/'d done](do) anything like it before.",
+      "Parents [had been arguing/'d been arguing](argue) for years that they were fighting a losing battle.",
+      "If the government [had focused/'d focused](focus) on safer design, it [might have protected/would have protected/'d have protected](might / protect) teenagers without shutting them out.",
+      "If you [had been/'d been](be) fifteen in Australia in 2025, would you [have welcomed](welcome) the ban?",
+      "Several platforms [have introduced/'ve introduced](introduce) teen accounts since then.",
+      "[The](a / the / –) research on social media is genuinely mixed.",
+      "There is [little](little / few) agreement about how big the effects are.",
+      "[Fewer](less / fewer) notifications usually mean [less](less / fewer) stress.",
+      "If I [didn't have/did not have](not have) a phone, I [would read/'d read](read) more."
+    ],
+    writing: "Write a for-and-against essay (150 to 200 words): 'Social media should be banned for under-16s.' Present both sides, give your opinion, and use at least one third or mixed conditional."
   }
 
   /* ← To add a lesson, paste a new block above this line (and put a comma after the } before it). */
