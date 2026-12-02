@@ -208,7 +208,7 @@ function mailFiles(email, shareWith, code, p, name, cls, title, level, text, acc
     DriveApp.getFileById(id).setTrashed(true);
   }
   if (shareWith ? !EMAIL_COLLEAGUES : !SEND_EMAIL) return;
-  MailApp.sendEmail({ to: email, subject: file, name: "English Reading",
+  MailApp.sendEmail({ to: email, subject: file, name: "English Reading – " + (name || "student"), replyTo: account || undefined,
     body: (name || "A student") + " (" + cls + ") sent " + (writing ? "their writing" : "their results") + " for " + title + " " + level + "." +
       (r.max ? "\nScore: " + r.got + "/" + r.max + "." : "") + "\n\nThe same work is attached twice: as a PDF and as a Word file you can write comments in.",
     attachments: [pdf, docx] });
