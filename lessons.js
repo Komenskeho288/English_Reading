@@ -92,21 +92,21 @@ Here are some tips. Put your phone in another room. Go to bed at the same time e
     title: "The Sleepy Teenage Brain",
     level: "A2",
     topic: "Health & Science",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Conditionals"],
+    grammar: ["Present Simple", "Present Continuous", "Past Simple", "Comparatives & Superlatives"],
     intro: "Teenagers aren't lazy. Their body clock is different.",
-    text: `Last Monday, my alarm rang at half past six. I was dreaming about a football match, so I stayed in bed for ten more minutes. In my first lesson, I couldn't stop yawning. Is this you too?
+    text: `Last Monday, my alarm rang at half past six. I had a great dream about a football match, so I stayed in bed for ten more minutes. In my first lesson, I couldn't stop yawning. Is this you too?
 
-Scientists have studied teenage sleep for many years. They say that teenagers are not lazy. Their body clock is different.
+Scientists study teenage sleep, and they say that teenagers are not lazy. Their body clock is different.
 
 Everyone has a body clock. In the evening, it tells you to go to sleep. But when you become a teenager, your body clock changes. You feel sleepy about two hours later than before. So many teenagers aren't tired at ten o'clock. But they still have to get up early for school.
 
 Teenagers need eight to ten hours of sleep. Many get much less. Without enough sleep, it's harder to remember things at school. You also get angry more easily, and you get ill more often.
 
-Some schools have already changed. In 2022, California, in the USA, made a new law. Now most high schools there can't start before half past eight.
+Some schools are changing their times. In 2022, California, in the USA, made a new law. Now most high schools there can't start before half past eight.
 
-So what can you do? If you put your phone away an hour before bed, you will fall asleep faster. Go to bed at the same time every night, even at the weekend. And in the morning, open the curtains. The light will wake up your body clock.`,
+So what can you do? Put your phone away an hour before bed. Then you fall asleep faster. Go to bed at the same time every night, even at the weekend. And in the morning, open the curtains. The light wakes up your body clock.`,
     questions: [
-      { q: "What was the writer doing when the alarm rang?", options: ["*Dreaming about a football match", "Playing football", "Getting dressed"] },
+      { q: "Why did the writer stay in bed for ten more minutes?", options: ["*He had a great dream.", "He was ill.", "It was Sunday."] },
       { q: "What time did the alarm ring?", options: ["*At half past six", "At half past eight", "At ten o'clock"] },
       { q: "What happened in the writer's first lesson?", options: ["*He couldn't stop yawning.", "He fell asleep.", "He was late."] },
       { q: "What do scientists say about teenagers?", options: ["*Their body clock is different.", "They are lazy.", "They need less sleep."] },
@@ -114,7 +114,7 @@ So what can you do? If you put your phone away an hour before bed, you will fall
       { q: "How much sleep do teenagers need?", options: ["*Eight to ten hours", "Six hours", "Twelve hours"] },
       { q: "Which is NOT a problem when you don't sleep enough?", options: ["*You grow faster.", "It's harder to remember things.", "You get ill more often."] },
       { q: "What happened in California in 2022?", options: ["*A new law changed school start times.", "Schools closed.", "Phones were banned."] },
-      { q: "What will help you fall asleep faster?", options: ["*Putting your phone away an hour before bed", "Watching videos in bed", "Going to bed later at the weekend"] },
+      { q: "What helps you fall asleep faster?", options: ["*Putting your phone away an hour before bed", "Watching videos in bed", "Going to bed later at the weekend"] },
       { q: "What does morning light do?", options: ["*It wakes up your body clock.", "It makes you sleepy.", "It helps you remember words."] }
     ],
     vocab: [
@@ -129,17 +129,18 @@ So what can you do? If you put your phone away an hour before bed, you will fall
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "When my alarm rang, I [was dreaming](dream) about football.",
-      "Scientists [have studied/'ve studied](study) teenage sleep for many years.",
+      "Last Monday, my alarm [rang](ring) at half past six.",
+      "I [stayed](stay) in bed for ten more minutes.",
+      "Teenagers [need](need) eight to ten hours of sleep.",
+      "Look! My brother [is sleeping/'s sleeping](sleep) on the sofa.",
       "In 2022, California [made](make) a new law.",
-      "If you put your phone away, you [will fall/'ll fall](fall) asleep faster.",
       "Many teenagers don't get [much](much / many) sleep.",
       "California is in [the](a / the / –) USA.",
       "[Don't take/Do not take](not take) your phone to bed.",
       "Without sleep, it's [harder](hard) to remember things.",
       "Monday morning is [the worst](bad) time of the week."
     ],
-    writing: "Your friend is always tired at school. Write a short message to them (50 to 80 words). Give them three tips. Use 'If you …, you will …' once."
+    writing: "Your friend is always tired at school. Write a short message to them (50 to 80 words). Give them three tips. Use 'Don't …' once."
   },
   {
     id: "sleep-b1",
@@ -313,28 +314,28 @@ You can help, too. Take a bag to the shop. Use a bottle again and again. Don't t
     title: "Cleaning the Ocean",
     level: "A2",
     topic: "Environment",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Future"],
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "How a school project became one of the biggest clean-up projects in the world.",
-    text: `In 2011, a sixteen-year-old Dutch boy called Boyan Slat was swimming in the sea near Greece. Suddenly he noticed something strange. There were more plastic bags in the water than fish! He couldn't forget it.
+    text: `In 2011, a sixteen-year-old Dutch boy called Boyan Slat went swimming in the sea near Greece. Suddenly he noticed something strange. There were more plastic bags in the water than fish! He couldn't forget it.
 
 Back at school, Boyan chose ocean plastic for a science project. The sea moves plastic around the world. A lot of it collects in one big area between Hawaii and California. People call it the Great Pacific Garbage Patch. It isn't an island. It's more like a soup of small pieces of plastic, and it's three times bigger than France.
 
 Boyan had an idea for cleaning it. Many people said it was crazy. But in 2013, when he was eighteen, he started The Ocean Cleanup.
 
-The first machine didn't work. It broke, and the plastic escaped. But the team didn't give up. Their new system is a very long net. Two ships pull it slowly through the water. Since 2021, they have taken tons of plastic out of the Pacific.
+The first machine didn't work. It broke, and the plastic escaped. But the team didn't give up. Their new system is a very long net. Two ships pull it slowly through the water. Every year, they take tons of plastic out of the Pacific.
 
 The team also stops plastic in rivers, before it reaches the sea. Their machines are working in countries like Indonesia and Jamaica.
 
-Boyan wants to clean ninety per cent of the plastic in the oceans by 2040. Will he do it? Nobody knows. But if we all use less plastic, it will be much easier.`,
+Boyan wants to clean ninety per cent of the plastic in the oceans by 2040. Can he do it? Nobody knows. But we can all help. Use less plastic, and take your rubbish home from the beach.`,
     questions: [
-      { q: "What was Boyan doing when he noticed the plastic?", options: ["*Swimming in the sea near Greece", "Doing a school project", "Fishing"] },
+      { q: "Where was Boyan when he noticed the plastic?", options: ["*In the sea near Greece", "At school", "On a ship near Hawaii"] },
       { q: "What did he see in the water?", options: ["*More plastic bags than fish", "More fish than plastic", "A big ship"] },
       { q: "What did Boyan choose for his science project?", options: ["*Ocean plastic", "Fish", "Greece"] },
       { q: "What is the Great Pacific Garbage Patch like?", options: ["*A soup of small pieces of plastic", "A plastic island", "A big ship"] },
       { q: "How big is it?", options: ["*Three times bigger than France", "As big as Hawaii", "Smaller than Greece"] },
       { q: "When did Boyan start The Ocean Cleanup?", options: ["*In 2013", "In 2011", "In 2021"] },
       { q: "What happened to the first machine?", options: ["*It broke.", "It worked very well.", "It went to Hawaii."] },
-      { q: "What has the team done since 2021?", options: ["*Taken tons of plastic out of the Pacific", "Stopped working", "Built a plastic island"] },
+      { q: "What does the team do every year?", options: ["*Takes tons of plastic out of the Pacific", "Stops working", "Builds a plastic island"] },
       { q: "Why does the team put machines in rivers?", options: ["*To stop plastic before it reaches the sea", "To catch fish", "To make electricity"] },
       { q: "What does Boyan want to do by 2040?", options: ["*Clean ninety per cent of ocean plastic", "Build more ships", "Visit Indonesia"] }
     ],
@@ -350,17 +351,17 @@ Boyan wants to clean ninety per cent of the plastic in the oceans by 2040. Will 
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "Boyan [was swimming](swim) in the sea when he noticed the plastic.",
+      "In 2011, Boyan [went](go) swimming near Greece.",
       "In 2013, he [started](start) The Ocean Cleanup.",
       "The first machine [didn't work/did not work](not work).",
-      "Since 2021, the team [has taken/'s taken](take) tons of plastic out of the sea.",
-      "If we all use less plastic, it [will be/'ll be](be) much easier.",
+      "Two ships [pull](pull) the net through the water.",
+      "Right now, their machines [are working/'re working](work) in Indonesia.",
       "The garbage patch is between Hawaii and California, in [the](a / the / –) Pacific Ocean.",
       "There were [more](many) plastic bags than fish!",
       "There isn't [much](much / many) time to clean the oceans.",
-      "[Have you ever seen](you / ever / see) plastic in the sea?"
+      "[Take](take) your rubbish home from the beach."
     ],
-    writing: "Write about plastic in your life (50 to 80 words). What plastic things have you used today? What will you change? Use the present perfect once and 'will' once."
+    writing: "Write about plastic in your life (50 to 80 words). What plastic things did you use yesterday? What are you going to change?"
   },
   {
     id: "ocean-b1",
@@ -536,17 +537,17 @@ June 21 is the longest day of the year. On this day, a lot of people visit Stone
     title: "The Secrets of Stonehenge",
     level: "A2",
     topic: "History",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Comparatives & Superlatives"],
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "How did people move huge stones without machines? New science gives some answers.",
     text: `Imagine you are standing in a field in the south of England. In front of you is a huge circle of stones. Some of them are twice as tall as a person. This is Stonehenge. Parts of it are older than the Great Pyramid in Egypt.
 
-People started building Stonehenge about five thousand years ago. They were still changing it a thousand years later. The biggest stones weigh about twenty-five tonnes each. That's as heavy as four elephants! In 2020, scientists found out that most of them came from a place about twenty-five kilometres away.
+People started building Stonehenge about five thousand years ago. They changed it many times in the next thousand years. The biggest stones weigh about twenty-five tonnes each. That's as heavy as four elephants! In 2020, scientists found out that most of them came from a place about twenty-five kilometres away.
 
 The smaller stones travelled much further. They came from Wales, more than two hundred kilometres away. Nobody knows how people moved them. They had no machines, so it wasn't easy. They probably used wood, ropes and a lot of hard work.
 
-The biggest surprise came in 2024. Scientists studied the big stone in the middle. They found that it came from the north of Scotland, more than seven hundred kilometres away! This shows that people in different parts of Britain were working together.
+The biggest surprise came in 2024. Scientists studied the big stone in the middle. They found that it came from the north of Scotland, more than seven hundred kilometres away! This shows that people in different parts of Britain worked together.
 
-Why did people build Stonehenge? We still don't know. But the sun gives us an idea. On the longest day of the year, the sun comes up in line with the stones. Today, thousands of people visit Stonehenge on that day. If you go, you will see the same sunrise as people five thousand years ago.`,
+Why did people build Stonehenge? We still don't know. But the sun gives us an idea. On the longest day of the year, the sun comes up in line with the stones. Today, thousands of people visit Stonehenge on that day. They see the same sunrise as people five thousand years ago.`,
     questions: [
       { q: "How tall are some of the stones?", options: ["*Twice as tall as a person", "As tall as a house", "As tall as a pyramid"] },
       { q: "What is older than the Great Pyramid?", options: ["*Parts of Stonehenge", "All of Wales", "The sunrise"] },
@@ -572,16 +573,16 @@ Why did people build Stonehenge? We still don't know. But the sun gives us an id
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
       "People [started](start) building Stonehenge five thousand years ago.",
-      "A thousand years later, they [were still changing](still change) it.",
+      "They [changed](change) it many times.",
       "The small stones travelled [further/farther](far) than the big stones.",
-      "Scientists [have studied/'ve studied](study) Stonehenge for many years.",
-      "If you go there in June, you [will see/'ll see](see) the sunrise.",
+      "In 2024, scientists [studied](study) the big stone in the middle.",
+      "Look! The sun [is coming/'s coming](come) up over the stones.",
       "The Great Pyramid is in [–](a / the / –) Egypt.",
       "The stones are [as heavy as](heavy) four elephants.",
-      "[Have you ever visited](you / ever / visit) an old place like this?",
+      "[Did you visit](you / visit) an old place last summer?",
       "There weren't [any](some / any) machines five thousand years ago."
     ],
-    writing: "Write about a famous old place you know (50 to 80 words). Where is it? How old is it? Have you visited it? Use the present perfect once."
+    writing: "Write about a famous old place you know (50 to 80 words). Where is it? How old is it? When did you visit it? What did you see?"
   },
   {
     id: "stonehenge-b1",
@@ -761,9 +762,9 @@ Which Christmas do you like best?`,
     title: "Christmas Around the World",
     level: "A2",
     topic: "Celebrations & Culture",
-    grammar: ["Past Simple", "Present Perfect", "Future", "Articles"],
+    grammar: ["Present Simple", "Past Simple", "Future", "Articles"],
     intro: "Our class project: candles in Mexico, books in Iceland, chicken in Japan and spider webs in Ukraine.",
-    text: `Have you ever thought about Christmas in other countries? Our class has just finished a project about it. Here are our favourite traditions.
+    text: `Do you know how people celebrate Christmas in other countries? Our class did a project about it. Here are our favourite traditions.
 
 In Mexico, the fun starts on 16 December. For nine nights, people walk through the streets with candles and sing songs. Every evening ends with a party. Children break a piñata full of sweets.
 
@@ -771,11 +772,11 @@ In Iceland, many families give each other books on Christmas Eve. Then everyone 
 
 In 1974, KFC started some adverts in Japan: "Kentucky for Christmas!" Today, millions of Japanese families eat fried chicken at Christmas. Some people order it weeks before.
 
-In Ukraine, people put spider webs on their Christmas trees! An old story says that a poor family had no decorations. In the night, a spider covered their tree with webs. In the morning sun, the webs looked like silver. Since 2023, Ukraine has celebrated Christmas on 25 December, not on 7 January.
+In Ukraine, people put spider webs on their Christmas trees! An old story says that a poor family had no decorations. In the night, a spider covered their tree with webs. In the morning sun, the webs looked like silver. Today, most people in Ukraine celebrate Christmas on 25 December, not on 7 January.
 
-Which tradition will you try this year? I think I'll try the book flood. It sounds lovely!`,
+Which tradition are you going to try this year? I'm going to try the book flood. It sounds lovely!`,
     questions: [
-      { q: "What has the writer's class just done?", options: ["*Finished a project about Christmas", "Visited Mexico", "Written a book"] },
+      { q: "What did the writer's class do?", options: ["*A project about Christmas", "A trip to Mexico", "A book"] },
       { q: "How long does the Mexican tradition last?", options: ["*Nine nights", "Sixteen nights", "One night"] },
       { q: "What do Mexican people carry through the streets?", options: ["*Candles", "Books", "Spider webs"] },
       { q: "What do children break at the party?", options: ["*A piñata full of sweets", "A plate", "A Christmas tree"] },
@@ -784,10 +785,10 @@ Which tradition will you try this year? I think I'll try the book flood. It soun
       { q: "When did KFC start its Christmas adverts in Japan?", options: ["*In 1974", "In 2023", "In 1947"] },
       { q: "What did the spider do in the Ukrainian story?", options: ["*It covered the tree with webs.", "It ate the decorations.", "It woke the family up."] },
       { q: "What did the webs look like in the morning?", options: ["*Silver", "Gold", "Snow"] },
-      { q: "When has Ukraine celebrated Christmas since 2023?", options: ["*On 25 December", "On 7 January", "On 16 December"] }
+      { q: "When do most people in Ukraine celebrate Christmas today?", options: ["*On 25 December", "On 7 January", "On 16 December"] }
     ],
     vocab: [
-      ["tradition", "something people have done in the same way for a long time"],
+      ["tradition", "something people do in the same way for many years"],
       ["candle", "a stick of wax that gives light when it burns"],
       ["flood", "a lot of water (or things) that comes suddenly"],
       ["advert", "a short film or picture that tells you to buy something"],
@@ -798,17 +799,17 @@ Which tradition will you try this year? I think I'll try the book flood. It soun
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "Our class [has just finished/'s just finished](just finish) a project.",
-      "[Have you ever eaten](you / ever / eat) fried chicken at Christmas?",
+      "Our class [did](do) a project about Christmas.",
+      "[Do you eat](you / eat) fried chicken at Christmas?",
       "In 1974, KFC [started](start) some adverts in Japan.",
       "In the night, a spider [covered](cover) the tree with webs.",
-      "Since 2023, Ukraine [has celebrated/'s celebrated](celebrate) Christmas on 25 December.",
-      "I think I [will try/'ll try](try) the book flood.",
+      "Every evening, children [break](break) a piñata.",
+      "I [am going to try/'m going to try](try) the book flood.",
       "We are in [–](a / the / –) Mexico, near [the](a / the / –) sea.",
       "Reading in bed is [nicer](nice) than watching TV.",
       "There aren't [many](much / many) decorations on our tree."
     ],
-    writing: "Write a short post for your class blog (50 to 80 words). Which Christmas tradition from the text would you like to try? Why? Use 'I've never …' and 'I'll …'."
+    writing: "Write a short post for your class blog (50 to 80 words). Which Christmas tradition from the text do you like best? Why? Use 'I'm going to …' once."
   },
   {
     id: "xmasworld-b1",
@@ -988,24 +989,24 @@ What are you going to do on New Year's Eve?`,
     title: "New Year Around the World",
     level: "A2",
     topic: "Celebrations & Culture",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Articles"],
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Articles"],
     intro: "Broken plates in Denmark, grapes in Madrid and a song in Edinburgh: one family's New Year adventures.",
-    text: `My family loves travelling. We've celebrated New Year in four different countries. Here are my memories.
+    text: `My family loves travelling, and we often celebrate New Year in a different country. Here are my memories.
 
-Two years ago, we were staying with friends in Denmark. At eleven o'clock, somebody knocked on the door. When we opened it, we found a pile of broken plates! In Denmark, people throw old plates at their friends' doors. Lots of plates means lots of friends. At midnight, everyone jumped off their chairs into the new year.
+Two years ago, we stayed with friends in Denmark. At eleven o'clock, somebody knocked on the door. When we opened it, we found a pile of broken plates! In Denmark, people throw old plates at their friends' doors. Lots of plates means lots of friends. At midnight, everyone jumped off their chairs into the new year.
 
-The next year, we went to Madrid, in Spain. Thousands of people were standing in the main square with bags of grapes. At midnight, the clock rang twelve times. We ate one grape every time. I was laughing so much that I nearly choked!
+The next year, we went to Madrid, in Spain. Thousands of people stood in the main square with bags of grapes. At midnight, the clock rang twelve times. We ate one grape every time. I laughed so much that I nearly choked!
 
-Last year, we were in Edinburgh, in Scotland. There, New Year is called Hogmanay. After midnight, everybody held hands and sang an old song. The next morning, our neighbour visited us with biscuits. In Scotland, the first visitor of the year brings good luck.
+Last year, we were in Edinburgh, in Scotland. People there call New Year Hogmanay. After midnight, everybody held hands and sang an old song. The next morning, our neighbour visited us with biscuits. In Scotland, the first visitor of the year brings good luck.
 
-But the best New Year was at home. We made lentil soup and watched the fireworks. Then I fell asleep on the sofa at half past twelve. Have you ever had a better New Year's Eve? I haven't!`,
+But the best New Year was at home. We made lentil soup and watched the fireworks. Then I fell asleep on the sofa at half past twelve. What did you do last New Year's Eve?`,
     questions: [
-      { q: "In how many countries has the family celebrated New Year?", options: ["*Four", "Three", "Two"] },
-      { q: "What were they doing two years ago?", options: ["*Staying with friends in Denmark", "Living in Madrid", "Visiting Scotland"] },
+      { q: "What does the writer's family love?", options: ["*Travelling", "Fireworks", "Cooking"] },
+      { q: "Where did they stay two years ago?", options: ["*With friends in Denmark", "In a hotel in Spain", "At home"] },
       { q: "What did they find outside the door in Denmark?", options: ["*Broken plates", "Grapes", "Biscuits"] },
       { q: "What do lots of plates mean in Denmark?", options: ["*You have lots of friends.", "Your neighbours are angry.", "You need new plates."] },
-      { q: "What were people holding in Madrid?", options: ["*Bags of grapes", "Plates", "Candles"] },
-      { q: "Why did the writer nearly choke?", options: ["*He was laughing while he was eating grapes.", "The grapes were big.", "He ate too much soup."] },
+      { q: "What did people have in the main square in Madrid?", options: ["*Bags of grapes", "Old plates", "Biscuits"] },
+      { q: "Why did the writer nearly choke?", options: ["*He laughed while he ate the grapes.", "The grapes were big.", "He ate too much soup."] },
       { q: "What is Hogmanay?", options: ["*New Year in Scotland", "An old song", "A Scottish biscuit"] },
       { q: "What did people do after midnight in Edinburgh?", options: ["*They held hands and sang a song.", "They jumped off chairs.", "They ate grapes."] },
       { q: "What does the first visitor of the year bring in Scotland?", options: ["*Good luck", "Broken plates", "Lentil soup"] },
@@ -1023,17 +1024,17 @@ But the best New Year was at home. We made lentil soup and watched the fireworks
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "My family [has celebrated/'s celebrated](celebrate) New Year in four countries.",
-      "Two years ago, we [were staying](stay) with friends in Denmark.",
+      "Two years ago, we [stayed](stay) with friends in Denmark.",
       "When we [opened](open) the door, we found broken plates.",
-      "I [was laughing](laugh) so much that I nearly choked.",
-      "[Have you ever eaten](you / ever / eat) twelve grapes at midnight?",
+      "I [laughed](laugh) so much that I nearly choked.",
+      "Every year, my family [travels](travel) to a new place.",
+      "[Did you eat](you / eat) twelve grapes at midnight?",
       "Edinburgh is in [–](a / the / –) Scotland.",
       "We watched [the](a / the / –) fireworks from our garden.",
       "That was [the best](good) New Year's Eve of my life.",
       "We didn't have [many](much / many) plates after the party."
     ],
-    writing: "Write about your last New Year's Eve (50 to 80 words). Where were you? What were you doing at midnight? Use the past simple and the past continuous."
+    writing: "Write about your last New Year's Eve (50 to 80 words). Where were you? Who was with you? What did you do at midnight?"
   },
   {
     id: "newyear-b1",
@@ -1186,7 +1187,7 @@ What are you going to do this year?`,
       { q: "What can you do when you make a mistake?", options: ["*Start again the next day", "Stop", "Write a new list"] }
     ],
     vocab: [
-      ["promise", "when you say you will really do something"],
+      ["promise", "when you say you are sure to do something"],
       ["list", "words written one under another"],
       ["sweets", "small sugary things, like chocolate"],
       ["learn", "get new knowledge"],
@@ -1212,7 +1213,7 @@ What are you going to do this year?`,
     title: "New Year's Resolutions",
     level: "A2",
     topic: "Life & Goals",
-    grammar: ["Future", "Present Perfect", "Past Simple", "Conditionals"],
+    grammar: ["Future", "Present Simple", "Present Continuous", "Past Simple"],
     intro: "Leo is going to get fit. Jess is going to spend less time on her phone. Will they do it?",
     text: `Did you know that New Year's resolutions are about 4,000 years old? People in ancient Babylon made promises to their gods every new year.
 
@@ -1220,15 +1221,15 @@ It's 31 December. Leo and his friend Jess are talking about next year.
 
 "So, what are your resolutions?" asks Jess.
 
-"I'm going to get fit," says Leo. "I've downloaded a running app. I'm going to run three times a week."
+"I'm going to get fit," says Leo. "I've got a new running app. I'm going to run three times a week."
 
-"In January? It's freezing!" laughs Jess. "I think you'll stop after a week."
+"In January? It's freezing!" laughs Jess. "You're going to stop after a week."
 
-"No, I won't. I promise I'll run every week. What about you?"
+"No, I'm not! What about you?"
 
-"I'm going to spend less time on my phone. I've used it five hours a day this year!"
+"I'm going to spend less time on my phone. I use it five hours a day!"
 
-"OK, I'll help you," says Leo. "If you pick up your phone when we're together, I'll hide it."
+"I can help you," says Leo. "When we're together, give me your phone. I can put it in my bag."
 
 "Deal!" says Jess.
 
@@ -1240,12 +1241,12 @@ Look at the clock! The fireworks are going to start. Happy New Year!`,
     questions: [
       { q: "How old are New Year's resolutions?", options: ["*About 4,000 years old", "About 400 years old", "About 40 years old"] },
       { q: "Who did people in Babylon make promises to?", options: ["*Their gods", "Their friends", "Their teachers"] },
-      { q: "What has Leo already done?", options: ["*Downloaded a running app", "Run three times", "Bought new shoes"] },
+      { q: "What has Leo got?", options: ["*A new running app", "New running shoes", "A new phone"] },
       { q: "How often is Leo going to run?", options: ["*Three times a week", "Every day", "Once a week"] },
-      { q: "What does Jess think?", options: ["*Leo will stop after a week.", "Leo will run a marathon.", "It will snow."] },
+      { q: "What does Jess think?", options: ["*Leo is going to stop after a week.", "Leo is going to run a marathon.", "It's going to snow."] },
       { q: "What is Jess's resolution?", options: ["*To spend less time on her phone", "To run more", "To eat fruit"] },
-      { q: "How long has Jess used her phone every day this year?", options: ["*Five hours", "Three hours", "One hour"] },
-      { q: "What will Leo do if Jess picks up her phone?", options: ["*Hide it", "Call her", "Take a photo"] },
+      { q: "How long does Jess use her phone every day?", options: ["*Five hours", "Three hours", "One hour"] },
+      { q: "How is Leo going to help Jess?", options: ["*He can keep her phone in his bag.", "He can call her every day.", "He can take photos of her."] },
       { q: "When do a lot of people stop their resolutions?", options: ["*In the second week of January", "In December", "In the summer"] },
       { q: "Which resolution is clearer?", options: ["*I'm going to eat fruit for breakfast.", "I'm going to be healthy.", "I'm going to be happy."] }
     ],
@@ -1254,24 +1255,24 @@ Look at the clock! The fireworks are going to start. Happy New Year!`,
       ["get fit", "become strong and healthy by doing sport"],
       ["download", "put an app or file onto your phone or computer"],
       ["freezing", "very cold"],
-      ["promise", "say that you will really do something"],
+      ["promise", "say that you are sure to do something"],
       ["Deal!", "(spoken) OK, I agree!"],
       ["clear", "easy to understand"],
       ["keep going", "not stop"]
     ],
     gapNote: "Plan = going to. Quick decision or promise = will.",
     gaps: [
-      "I've downloaded an app. I [am going to run/'m going to run](run) three times a week.",
-      "\"It's cold in here.\" \"Wait, I [will close/'ll close](close) the window.\"",
+      "I've got an app. I [am going to run/'m going to run](run) three times a week.",
       "Look at those clouds! It [is going to snow/'s going to snow](snow).",
-      "I promise I [won't stop/will not stop](not stop).",
-      "If you pick up your phone, I [will hide/'ll hide](hide) it.",
-      "I [have used/'ve used](use) my phone too much this year.",
-      "I think next year [will be/'ll be](be) great.",
+      "Jess [uses](use) her phone five hours a day.",
+      "Leo and Jess [are talking/'re talking](talk) about next year.",
+      "We [aren't going to stop/are not going to stop](not stop).",
       "People in Babylon [made](make) promises to their gods.",
-      "Small resolutions are [better](good) than big ones."
+      "Small resolutions are [better](good) than big ones.",
+      "Many people [stop](stop) their resolutions in January.",
+      "[Are you going to make](you / make) a resolution this year?"
     ],
-    writing: "Write a message to a friend about your resolutions (50 to 80 words). Use 'going to' for your plans and 'will' for one promise."
+    writing: "Write a message to a friend about your resolutions for next year (50 to 80 words). Use 'I'm going to …' for your plans."
   },
   {
     id: "resolutions-b1",
@@ -1446,32 +1447,32 @@ Now I take the camera everywhere. It's the best present ever!`,
     title: "The Best Christmas Present I Ever Got",
     level: "A2",
     topic: "Stories",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Comparatives & Superlatives"],
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "A heavy little box, a disappointed face and a snowy walk with Grandad.",
-    text: `Last December, I was sure that I was going to get a new phone for Christmas. I talked about it all the time.
+    text: `Last December, I wanted a new phone for Christmas. I talked about it all the time.
 
-On Christmas Eve, my family was singing songs. I was looking at the presents under the tree. There was a small, heavy box with my name on it. Perfect!
+On Christmas Eve, my family sang songs. I looked at the presents under the tree. There was a small, heavy box with my name on it. Perfect!
 
-But inside, there was an old camera. It was Grandad's. He bought it in 1978, and he has taken it on every holiday since then.
+But inside, there was an old camera. It was Grandad's. He bought it in 1978, and he took it on every holiday.
 
 "Thanks," I said, but my face wasn't happy. Grandad just smiled. "Try it," he said.
 
-The next morning, it was snowing. Grandad and I went for a walk by the river. He showed me how the camera works. There's no screen, so you can't check your photos. And you can only take thirty-six pictures with one film. So you stop, look carefully and wait for the right moment.
+The next morning, there was snow everywhere. Grandad and I went for a walk by the river. He showed me how the camera works. There's no screen, so you can't check your photos. And you can only take thirty-six pictures with one film. So you stop, look carefully and wait for the right moment.
 
-Two weeks later, the photos came back from the shop. Half of them were not clear, but a few were amazing. My favourite one shows Grandad. He was laughing, and snow was falling on his hat.
+Two weeks later, the photos came back from the shop. Half of them were not clear, but a few were amazing. My favourite one shows Grandad. He is laughing, and there is snow on his hat.
 
-Since that Christmas, I've used twelve films, and I've joined the photo club at school. Grandad's camera is the best present I've ever had.`,
+Now I take the camera everywhere, and I'm in the photo club at school. Grandad's camera is the best present of my life.`,
     questions: [
-      { q: "What did the writer think he was going to get?", options: ["*A new phone", "A camera", "A book"] },
-      { q: "What was the family doing on Christmas Eve?", options: ["*Singing songs", "Opening presents", "Walking by the river"] },
+      { q: "What did the writer want for Christmas?", options: ["*A new phone", "A camera", "A book"] },
+      { q: "What did the family do on Christmas Eve?", options: ["*They sang songs.", "They watched TV.", "They went for a walk."] },
       { q: "When did Grandad buy the camera?", options: ["*In 1978", "Last December", "Two weeks ago"] },
       { q: "How did the writer feel at first?", options: ["*Not happy", "Excited", "Scared"] },
-      { q: "What was the weather like the next morning?", options: ["*It was snowing.", "It was sunny.", "It was raining."] },
+      { q: "What was the weather like the next morning?", options: ["*There was snow everywhere.", "It was sunny.", "It was rainy."] },
       { q: "Why can't you check your photos?", options: ["*There's no screen.", "The camera is broken.", "It's too dark."] },
       { q: "What were half of the photos like?", options: ["*Not clear", "Amazing", "Black"] },
       { q: "What does the writer's favourite photo show?", options: ["*Grandad laughing in the snow", "The river", "The tree"] },
-      { q: "How many films has the writer used?", options: ["*Twelve", "Thirty-six", "One"] },
-      { q: "What has the writer joined?", options: ["*The photo club at school", "A football team", "A music club"] }
+      { q: "Where does the writer take the camera now?", options: ["*Everywhere", "Only on holiday", "Nowhere"] },
+      { q: "Which club is the writer in?", options: ["*The photo club at school", "A football team", "A music club"] }
     ],
     vocab: [
       ["sure", "certain; with no doubt"],
@@ -1485,17 +1486,17 @@ Since that Christmas, I've used twelve films, and I've joined the photo club at 
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "My family [was singing](sing) when I looked at the presents.",
+      "My family [sang](sing) songs on Christmas Eve.",
       "Grandad [bought](buy) the camera in 1978.",
-      "He [has taken/'s taken](take) it on every holiday since then.",
-      "The next morning, it [was snowing](snow).",
-      "I [have joined/'ve joined](join) the photo club.",
-      "[Have you ever used](you / ever / use) a film camera?",
+      "He [took](take) it on every holiday.",
+      "In my favourite photo, Grandad [is laughing/'s laughing](laugh).",
+      "Now I [take](take) the camera everywhere.",
+      "[Do you take](you / take) a lot of photos?",
       "We went for a walk by [the](a / the / –) river.",
       "A film camera is [slower](slow) than a phone.",
       "Only [a few](a few / a little) photos were amazing."
     ],
-    writing: "Write about a present that surprised you (50 to 80 words). What were you doing when you got it? How did you feel? Have you still got it?"
+    writing: "Write about a present that surprised you (50 to 80 words). Who gave it to you? How did you feel? Do you still use it?"
   },
   {
     id: "bestgift-b1",
@@ -1678,7 +1679,7 @@ What do you eat at Christmas?`,
     title: "Christmas Dinner in Five Countries",
     level: "A2",
     topic: "Food & Culture",
-    grammar: ["Present Simple", "Present Perfect", "Countability", "Articles"],
+    grammar: ["Present Simple", "Countability", "Articles", "Comparatives & Superlatives"],
     intro: "Five teenagers from five countries tell us what's on their table at Christmas.",
     text: `We asked five teenagers from English-speaking countries: "What do you eat at Christmas?"
 
@@ -1718,8 +1719,8 @@ Which dinner would you like to try?`,
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
       "We [always have](always / have) turkey at Christmas.",
-      "My friends [have already eaten/'ve already eaten](already eat) turkey this year.",
-      "[Have you ever tried](you / ever / try) a meat pie?",
+      "We [don't eat/do not eat](not eat) turkey at Christmas.",
+      "[Do you like](you / like) meat pie?",
       "There are [a lot of/lots of](a lot of / much) cookies on the table.",
       "How [much](much / many) cake would you like?",
       "Jack's family goes to [the](a / the / –) beach after lunch.",
@@ -1727,7 +1728,7 @@ Which dinner would you like to try?`,
       "At three o'clock, Grandma [watches](watch) TV.",
       "Australia is much [hotter](hot) than Canada in December."
     ],
-    writing: "Write your own answer for this article (50 to 80 words): your name, age, country and what your family eats at Christmas. Use 'always', 'never' and one sentence in the present perfect."
+    writing: "Write your own answer for this article (50 to 80 words): your name, age, country and what your family eats at Christmas. Use 'always', 'usually' and 'never'."
   },
   {
     id: "xmasdinner-b1",
@@ -1910,34 +1911,34 @@ It was the funniest Christmas ever. Now we eat pancakes every Christmas!`,
     title: "A Christmas Disaster",
     level: "A2",
     topic: "Stories",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Future"],
+    grammar: ["Past Simple", "Present Simple", "Future", "Comparatives & Superlatives"],
     intro: "A frozen turkey, a hungry dog, a smoke alarm and no electricity. Our favourite Christmas story.",
     text: `Every family has a Christmas story that they tell again and again. This is ours.
 
-Two years ago, Dad wanted to cook Christmas dinner for the first time. "It'll be the best turkey ever," he said.
+Two years ago, Dad wanted to cook Christmas dinner for the first time. "This is going to be the best turkey ever," he said.
 
-On Christmas morning, we were opening our presents. Dad was looking at the turkey with a worried face. It was still frozen! He forgot to take it out of the freezer. He tried to warm it with Mum's hairdryer, but that didn't work very well.
+On Christmas morning, we opened our presents. But Dad looked at the turkey with a worried face. It was still frozen! He forgot to take it out of the freezer. He tried to warm it with Mum's hairdryer, but that didn't work very well.
 
-At one o'clock, the turkey finally went into the oven. While Dad was cutting the potatoes, our dog Biscuit jumped up and took the sausages. My sister ran after him in her pyjamas, but he was much faster.
+At one o'clock, the turkey finally went into the oven. Dad cut the potatoes, and our dog Biscuit jumped up and took the sausages. My sister ran after him in her pyjamas, but he was much faster.
 
-Then, when Grandma and Grandpa were arriving, the smoke alarm went off. Dad burned the vegetables! Everyone was opening windows, and Grandpa was laughing.
+Then Grandma and Grandpa arrived, and the smoke alarm went off. Dad burned the vegetables! Everyone opened the windows, and Grandpa laughed and laughed.
 
 At four o'clock, all the lights in our street went off. The oven stopped, and the turkey wasn't ready.
 
 Dad was very sad. But Grandma had an idea. She had a small camping cooker in her car, and she made lots of pancakes. We ate them by candlelight and played games until midnight.
 
-It's the best Christmas we've ever had. We've eaten pancakes every Christmas since then.`,
+It was the best Christmas of my life. Now we eat pancakes every Christmas!`,
     questions: [
       { q: "What did Dad want to do?", options: ["*Cook Christmas dinner for the first time", "Buy a dog", "Visit Grandma"] },
-      { q: "What was Dad doing while the family was opening presents?", options: ["*Looking at the frozen turkey", "Cutting potatoes", "Watching TV"] },
+      { q: "Why did Dad have a worried face?", options: ["*The turkey was still frozen.", "He had no presents.", "The dog was ill."] },
       { q: "What did Dad forget?", options: ["*To take the turkey out of the freezer", "To buy sausages", "To call Grandma"] },
       { q: "What did Dad use to warm the turkey?", options: ["*A hairdryer", "A candle", "The camping cooker"] },
-      { q: "What was Dad doing when Biscuit took the sausages?", options: ["*Cutting the potatoes", "Opening presents", "Sleeping"] },
+      { q: "What did Biscuit take?", options: ["*The sausages", "The turkey", "The potatoes"] },
       { q: "Who ran after the dog?", options: ["*The writer's sister", "Grandpa", "Dad"] },
-      { q: "What happened when the grandparents were arriving?", options: ["*The smoke alarm went off.", "The lights went off.", "The dog ran away."] },
+      { q: "What happened when the grandparents arrived?", options: ["*The smoke alarm went off.", "The lights went off.", "The dog ran away."] },
       { q: "Why did the oven stop?", options: ["*All the lights in the street went off.", "Dad switched it off.", "It was old."] },
       { q: "How did Grandma help?", options: ["*She made pancakes on a camping cooker.", "She cooked the turkey.", "She bought pizza."] },
-      { q: "What has the family eaten every Christmas since then?", options: ["*Pancakes", "Turkey", "Sausages"] }
+      { q: "What does the family eat every Christmas now?", options: ["*Pancakes", "Turkey", "Sausages"] }
     ],
     vocab: [
       ["worried", "feeling that something bad can happen"],
@@ -1951,17 +1952,17 @@ It's the best Christmas we've ever had. We've eaten pancakes every Christmas sin
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "We [were opening](open) our presents when Dad saw the problem.",
-      "While Dad [was cutting](cut) the potatoes, the dog took the sausages.",
-      "Grandpa [was laughing](laugh) at the smoke alarm.",
+      "On Christmas morning, we [opened](open) our presents.",
+      "Dad [cut](cut) the potatoes.",
+      "Grandpa [laughed](laugh) at the smoke alarm.",
       "Dad [forgot](forget) to take the turkey out of the freezer.",
-      "\"It [will be/'ll be](be) the best turkey ever,\" said Dad.",
-      "We [have eaten/'ve eaten](eat) pancakes every Christmas since then.",
+      "\"This [is going to be/'s going to be](be) the best turkey ever,\" said Dad.",
+      "Now we [eat](eat) pancakes every Christmas.",
       "The dog was much [faster](fast) than my sister.",
       "All the lights in [the](a / the / –) street went off.",
       "There wasn't [much](much / many) light, so we used candles."
     ],
-    writing: "Write about a day when everything went wrong (50 to 80 words). What were you doing when it started? How did it end? Use the past continuous twice."
+    writing: "Write about a day when everything went wrong (50 to 80 words). What happened first? What happened next? How did it end?"
   },
   {
     id: "xmasdisaster-b1",
@@ -2140,15 +2141,15 @@ Every year has an animal. 2026 is the Year of the Horse. What is your animal?`,
     title: "Chinese New Year",
     level: "A2",
     topic: "Celebrations & Culture",
-    grammar: ["Past Simple", "Present Perfect", "Conditionals", "Articles"],
+    grammar: ["Present Simple", "Past Simple", "Comparatives & Superlatives", "Articles"],
     intro: "Mei, 14, from Shanghai, tells us about her favourite time of the year.",
     text: `Hi! I'm Mei, I'm fourteen, and I live in Shanghai. My favourite time of the year is Chinese New Year. We also call it the Spring Festival.
 
-This year, it was on 17 February. A week before, my mum and I cleaned the whole flat. We said goodbye to the bad luck of the old year. But on New Year's Day, you mustn't clean. If you clean, you'll lose your good luck too!
+This year, it was on 17 February. A week before, my mum and I cleaned the whole flat. We said goodbye to the bad luck of the old year. But on New Year's Day, you mustn't clean. When you clean, your good luck goes away too!
 
 My grandparents live in a small town six hundred kilometres away. We visit them every year, and so do millions of other people. It's the biggest travel time of the year in China, and the trains are always full!
 
-On New Year's Eve, we made dumplings together. Grandpa put a coin in one of them. The person who finds it will have good luck all year. This time I found it, and I nearly broke a tooth!
+On New Year's Eve, we made dumplings together. Grandpa put a coin in one of them. The person who finds it has good luck all year. This time I found it, and I nearly broke a tooth!
 
 There's an old story about a monster called Nian. It was afraid of the colour red and loud noises. That's why people use red decorations and fireworks.
 
@@ -2159,7 +2160,7 @@ I was born in the Year of the Dragon. What's your animal?`,
       { q: "Where does Mei live?", options: ["*In Shanghai", "In a small town", "In London"] },
       { q: "What is another name for Chinese New Year?", options: ["*The Spring Festival", "The Dragon Festival", "The Winter Festival"] },
       { q: "What did Mei and her mum do a week before?", options: ["*They cleaned the flat.", "They made dumplings.", "They visited Grandma."] },
-      { q: "Why mustn't you clean on New Year's Day?", options: ["*You'll lose your good luck.", "It's too cold.", "Everyone is asleep."] },
+      { q: "Why mustn't you clean on New Year's Day?", options: ["*Your good luck goes away.", "It's too cold.", "Everyone is asleep."] },
       { q: "Why are the trains always full?", options: ["*Millions of people visit their families.", "There are only a few trains.", "Trains are free."] },
       { q: "What did Grandpa put in a dumpling?", options: ["*A coin", "A red envelope", "A fish"] },
       { q: "What happened to Mei?", options: ["*She found the coin and nearly broke a tooth.", "She lost the coin.", "She didn't eat any dumplings."] },
@@ -2181,15 +2182,15 @@ I was born in the Year of the Dragon. What's your animal?`,
     gaps: [
       "This year, Chinese New Year [was](be) on 17 February.",
       "We [cleaned](clean) the whole flat a week before.",
-      "If you clean on New Year's Day, you [will lose/'ll lose](lose) your luck.",
-      "[Have you ever eaten](you / ever / eat) dumplings?",
-      "Grandma [has always given/'s always given](always give) me a red envelope.",
+      "Every year, we [visit](visit) my grandparents.",
+      "[Do you like](you / like) dumplings?",
+      "Grandma always [gives](give) me a red envelope.",
       "Grandpa put a coin in one of [the](a / the / –) dumplings.",
       "Shanghai is a big city in [–](a / the / –) China.",
       "There are always [a lot of/lots of](a lot of / much) people on the trains.",
       "The dragon is [the luckiest](lucky) animal, I think."
     ],
-    writing: "Write an email to Mei (50 to 80 words). Tell her about your favourite holiday. What do you do? What have you eaten? Ask her two questions."
+    writing: "Write an email to Mei (50 to 80 words). Tell her about your favourite holiday. What do you do? What do you eat? Ask her two questions."
   },
   {
     id: "cny-b1",
@@ -2364,24 +2365,24 @@ Who brings presents in your country? In the Czech Republic, Baby Jesus brings th
     title: "The Story Behind Christmas",
     level: "A2",
     topic: "History & Culture",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Articles"],
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Articles"],
     intro: "Where do the Christmas story, the tree, cards, Santa and 'Silent Night' come from?",
     text: `Where do our Christmas traditions come from? Some are very old, and some are quite new.
 
-The story of Christmas is in the Bible. Mary and Joseph were travelling to Bethlehem. There was no room at the hotel, so Jesus was born with the animals. Shepherds were looking after their sheep when angels told them the news. Later, wise men followed a star and brought presents.
+The story of Christmas is in the Bible. Mary and Joseph travelled to Bethlehem. There was no room at the hotel, so Jesus was born with the animals. Some shepherds were in the fields with their sheep. Angels came and told them the news. Later, wise men followed a star and brought presents.
 
 For Christians, Christmas celebrates the birth of Jesus. But the Bible doesn't say the date. The first Christmas on 25 December that we know about was in Rome, in the year 336.
 
 Germans started putting trees in their homes about five hundred years ago. In 1848, a British newspaper showed a picture of Queen Victoria's family with a Christmas tree. After that, everyone in Britain wanted one!
 
-The first Christmas card was made in London in 1843. A man called Henry Cole was too busy to write letters. So he asked an artist to make a card.
+A man called Henry Cole sent the first Christmas card in London in 1843. He was too busy to write letters. So he asked an artist to make a card for him.
 
 Santa Claus comes from Saint Nicholas. He lived in what is now Turkey and gave secret presents. In Dutch, his name was Sinterklaas. In America, it became Santa Claus.
 
-Have you ever sung "Silent Night"? It was first sung in Austria in 1818. Since then, people have sung it in hundreds of languages.`,
+Do you know the song "Silent Night"? People first sang it in Austria in 1818. Today, people sing it in hundreds of languages.`,
     questions: [
-      { q: "Where were Mary and Joseph travelling?", options: ["*To Bethlehem", "To Rome", "To London"] },
-      { q: "What were the shepherds doing when the angels came?", options: ["*Looking after their sheep", "Sleeping", "Following a star"] },
+      { q: "Where did Mary and Joseph travel?", options: ["*To Bethlehem", "To Rome", "To London"] },
+      { q: "Where were the shepherds when the angels came?", options: ["*In the fields with their sheep", "At the hotel", "In Rome"] },
       { q: "What doesn't the Bible tell us?", options: ["*The date when Jesus was born", "Where Jesus was born", "Who visited him"] },
       { q: "Where was the first Christmas on 25 December that we know about?", options: ["*In Rome", "In Bethlehem", "In London"] },
       { q: "When did Germans start putting trees in their homes?", options: ["*About five hundred years ago", "In 1848", "In 336"] },
@@ -2389,7 +2390,7 @@ Have you ever sung "Silent Night"? It was first sung in Austria in 1818. Since t
       { q: "Why did Henry Cole make the first Christmas card?", options: ["*He was too busy to write letters.", "He was an artist.", "The Queen asked him."] },
       { q: "Where did Saint Nicholas live?", options: ["*In what is now Turkey", "In the Netherlands", "In America"] },
       { q: "Where does the name 'Santa Claus' come from?", options: ["*From the Dutch name Sinterklaas", "From Henry Cole", "From a song"] },
-      { q: "Where was 'Silent Night' first sung?", options: ["*In Austria", "In London", "In Rome"] }
+      { q: "Where did people first sing 'Silent Night'?", options: ["*In Austria", "In Germany", "In Britain"] }
     ],
     vocab: [
       ["quite", "a little; not very"],
@@ -2403,17 +2404,17 @@ Have you ever sung "Silent Night"? It was first sung in Austria in 1818. Since t
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "Mary and Joseph [were travelling/were traveling](travel) to Bethlehem.",
-      "The shepherds [were looking](look) after their sheep when the angels came.",
+      "Mary and Joseph [travelled/traveled](travel) to Bethlehem.",
+      "The wise men [followed](follow) a star.",
       "Henry Cole [asked](ask) an artist to make a card.",
-      "[Have you ever sung](you / ever / sing) \"Silent Night\"?",
-      "People [have sent/'ve sent](send) Christmas cards since 1843.",
+      "[Do you sing](you / sing) \"Silent Night\" at Christmas?",
+      "Today, people [send](send) millions of Christmas cards.",
       "Saint Nicholas lived in what is now [–](a / the / –) Turkey.",
       "Santa Claus became famous in [the](a / the / –) USA.",
       "Some traditions are much [older](old) than others.",
       "Henry Cole didn't have [much](much / many) time."
     ],
-    writing: "Write a short text (50 to 80 words) about a Christmas tradition in your family. How long has your family done it? Use the present perfect once."
+    writing: "Write a short text (50 to 80 words) about a Christmas tradition in your family. What do you do? When did it start?"
   },
   {
     id: "xmasstory-b1",
@@ -2590,29 +2591,29 @@ Now they talk every Sunday. The present was free, but it's the best present I ev
     title: "The Best Present I Ever Gave",
     level: "A2",
     topic: "Stories",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Future"],
+    grammar: ["Past Simple", "Present Simple", "Future", "Comparatives & Superlatives"],
     intro: "Grandad says he needs nothing. An old photo gives me an idea.",
-    text: `Two years ago, I was thinking about a Christmas present for Grandad. He isn't easy to buy for. He always says, "I don't need anything. I've got everything!"
+    text: `Two years ago, I wanted a special Christmas present for Grandad. He isn't easy to buy for. He always says, "I don't need anything. I've got everything!"
 
-One evening, we were looking at old photos together. He stopped at a picture of two boys on bikes. "That's me and my brother Frank," he said quietly. Frank moved to Australia in 1990. The brothers haven't seen each other since 2005. Flights are expensive, and they're both over seventy now. They only phone each other on their birthdays.
+One evening, we looked at old photos together. He stopped at a picture of two boys on bikes. "That's me and my brother Frank," he said quietly. Frank moved to Australia in 1990. The brothers last met in 2005. Flights are expensive, and they're both over seventy now. They only phone each other on their birthdays.
 
 That night, I had an idea. I had an old tablet that I didn't use. I cleaned it and put a video call app on it. Then I sent a secret message to Frank's daughter, and she helped him in Australia.
 
-Grandad has never used a smartphone. So I wrote easy instructions in big letters on a card.
+Grandad doesn't use a smartphone. So I wrote easy instructions in big letters on a card.
 
 On Christmas morning, Grandad opened his present and looked confused. "What am I going to do with this?" he asked. I pressed the green button. A few seconds later, Frank was on the screen! He was in his garden in a Santa hat.
 
-I've never seen Grandad so happy. The two brothers talked and laughed for two hours.
+I never saw Grandad so happy. The two brothers talked and laughed for two hours.
 
-Now they call each other every Sunday. The present didn't cost any money, but it's the best present I've ever given. Next year, I'll teach Grandma!`,
+Now they call each other every Sunday. The present didn't cost any money, but it's the best present of my life. Next year, I'm going to teach Grandma!`,
     questions: [
       { q: "Why is Grandad difficult to buy presents for?", options: ["*He says he doesn't need anything.", "He doesn't like presents.", "He lives far away."] },
-      { q: "What were they doing when Grandad talked about Frank?", options: ["*Looking at old photos", "Riding bikes", "Phoning Australia"] },
+      { q: "What did the writer and Grandad look at together?", options: ["*Old photos", "A film", "A map of Australia"] },
       { q: "When did Frank move to Australia?", options: ["*In 1990", "In 2005", "Two years ago"] },
-      { q: "Why haven't the brothers met for a long time?", options: ["*Flights are expensive and they're both over seventy.", "They don't like each other.", "Frank is always busy."] },
+      { q: "Why don't the brothers meet?", options: ["*Flights are expensive and they're both over seventy.", "They don't like each other.", "Frank is always busy."] },
       { q: "What did the writer use for the present?", options: ["*An old tablet", "A new phone", "A camera"] },
       { q: "Who helped in Australia?", options: ["*Frank's daughter", "Grandma", "The writer's mum"] },
-      { q: "Why did the writer write instructions in big letters?", options: ["*Grandad has never used a smartphone.", "Grandad can't read.", "It was a game."] },
+      { q: "Why did the writer write instructions in big letters?", options: ["*Grandad doesn't use a smartphone.", "Grandad can't read.", "It was a game."] },
       { q: "What was Frank wearing?", options: ["*A Santa hat", "A winter coat", "A suit"] },
       { q: "How long did the brothers talk?", options: ["*Two hours", "Ten minutes", "All day"] },
       { q: "What is the writer going to do next year?", options: ["*Teach Grandma", "Buy Grandad a phone", "Visit Frank"] }
@@ -2629,17 +2630,17 @@ Now they call each other every Sunday. The present didn't cost any money, but it
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "I [was thinking](think) about a present for Grandad.",
-      "We [were looking](look) at old photos when he stopped.",
-      "The brothers [haven't seen/have not seen](not see) each other since 2005.",
-      "Grandad [has never used/'s never used](never use) a smartphone.",
+      "Two years ago, I [wanted](want) a special present for Grandad.",
+      "We [looked](look) at old photos together.",
+      "The brothers last [met](meet) in 2005.",
+      "Grandad [doesn't use/does not use](not use) a smartphone.",
       "\"What [am I going to do](I / do) with this?\" he asked.",
-      "Next year, I [will teach/'ll teach](teach) Grandma.",
+      "Next year, I [am going to teach/'m going to teach](teach) Grandma.",
       "Frank lives in [–](a / the / –) Australia.",
-      "It's the [best](good) present I've ever given.",
+      "It's the [best](good) present of my life.",
       "Flights to Australia are [more expensive](expensive) than flights to Spain."
     ],
-    writing: "Write about the best present you've ever given (50 to 80 words). Who was it for? Why was it special? Use the present perfect once and 'I'll …' once."
+    writing: "Write about the best present you gave to someone (50 to 80 words). Who was it for? Why was it special? How did they feel?"
   },
   {
     id: "bestgave-b1",
@@ -2819,7 +2820,7 @@ When you study, put your phone in another room. And go to bed early. Your brain 
     title: "Study Smarter, Not Harder",
     level: "A2",
     topic: "School & Learning",
-    grammar: ["Past Simple", "Present Perfect", "Conditionals", "Comparatives & Superlatives"],
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "Ben studied for hours and got a bad mark. Then he tried a few simple tricks.",
     text: `Last term, Ben had a big history test. The evening before, he sat at his desk for four hours. He read his notes five times and coloured almost every line with a yellow pen. The next morning, he looked at the first question, and he couldn't remember anything. He got a four.
 
@@ -2829,13 +2830,13 @@ Ben's older sister taught him three tricks.
 
 First, test yourself. Close the book, write down everything you remember, and then check. It's harder than reading, but that's why it works.
 
-Second, don't do everything in one evening. If you study for twenty minutes every day, you'll remember much more. Your brain needs time between lessons.
+Second, don't do everything in one evening. Study for twenty minutes every day. Your brain needs time between lessons.
 
 Third, sleep. When you sleep, your brain saves the things you learned in the day.
 
-Ben has tried all three tricks this term. He has also started leaving his phone in the kitchen when he studies. That was the hardest part! Last week, he had another history test, and he got a two.
+This term, Ben is trying all three tricks. He also leaves his phone in the kitchen when he studies. That was the hardest part! Last week, he had another history test, and he got a two.
 
-"I've studied less, but I've learned more," he says.`,
+"I study less, but I learn more," he says.`,
     questions: [
       { q: "How long did Ben study the evening before the test?", options: ["*Four hours", "Twenty minutes", "One hour"] },
       { q: "What happened when he saw the first question?", options: ["*He couldn't remember anything.", "He knew all the answers.", "He fell asleep."] },
@@ -2862,14 +2863,14 @@ Ben has tried all three tricks this term. He has also started leaving his phone 
       "The evening before, Ben [sat](sit) at his desk for four hours.",
       "He [couldn't remember/could not remember](not can remember) anything.",
       "His sister [taught](teach) him three tricks.",
-      "If you study every day, you [will remember/'ll remember](remember) more.",
-      "Ben [has tried/'s tried](try) all three tricks this term.",
-      "[Have you ever tested](you / ever / test) yourself?",
+      "[Study](study) for twenty minutes every day.",
+      "This term, Ben [is trying/'s trying](try) all three tricks.",
+      "Ben [leaves](leave) his phone in the kitchen.",
       "Testing yourself is [harder](hard) than reading.",
       "That was [the hardest](hard) part!",
       "I didn't have [much](much / many) time, so I studied for twenty minutes."
     ],
-    writing: "Write a message to a friend who has a big test next week (50 to 80 words). Give them three tips. Use 'If you …, you will …' once."
+    writing: "Write a message to a friend who has a big test next week (50 to 80 words). Give them three tips. Use 'Don't …' once."
   },
   {
     id: "study-b1",
@@ -3047,13 +3048,13 @@ Tonight, Sam is going to try the five-minute trick. Good luck, Sam!`,
     title: "Beating Procrastination",
     level: "A2",
     topic: "Life & Goals",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Future"],
+    grammar: ["Past Simple", "Present Simple", "Imperatives", "Comparatives & Superlatives"],
     intro: "Three weeks for a project, one night to do it. Sam explains how he finally changed.",
-    text: `My teacher gave us a history project three weeks before the end date. "That's lots of time," I thought. In the first week, I was playing football and watching a new series. In the second week, I said "I'll start tomorrow" every day. On the last evening, my friends were relaxing, and I was sitting at my desk at midnight. I was very worried.
+    text: `My teacher gave us a history project three weeks before the end date. "That's lots of time," I thought. In the first week, I played football and watched a new series. In the second week, I said "I can start tomorrow" every day. On the last evening, my friends relaxed. I sat at my desk until midnight. I was very worried.
 
 Doing things later is very common. It isn't really about being lazy. We don't start because the job makes us feel bad. It's boring, or we don't know where to begin. So we watch a video or eat a snack. We feel better for a few minutes. But the bad feeling comes back later, and it's usually bigger.
 
-Since then, I've tried a few tricks.
+Now I use a few tricks.
 
 The two-minute rule: if a job takes less than two minutes, do it now.
 
@@ -3063,11 +3064,11 @@ The tomato timer: I work for twenty-five minutes, and then I stop for five minut
 
 Last month, I finished my geography project two days early. My mum was very surprised!
 
-When you say "I'll do it tomorrow", stop and ask: what small thing can I do now?`,
+When you say "I can do it tomorrow", stop and ask: what small thing can I do now?`,
     questions: [
       { q: "How long did the class have for the project?", options: ["*Three weeks", "One night", "Two days"] },
-      { q: "What was the writer doing in the first week?", options: ["*Playing football and watching a series", "Working on the project", "Reading books"] },
-      { q: "What was he doing on the last evening at midnight?", options: ["*Sitting at his desk", "Relaxing with friends", "Sleeping"] },
+      { q: "What did the writer do in the first week?", options: ["*He played football and watched a series.", "He worked on the project.", "He read books."] },
+      { q: "Where was he at midnight on the last evening?", options: ["*At his desk", "With his friends", "In bed"] },
       { q: "Why don't people start a job, according to the text?", options: ["*The job makes them feel bad.", "They are lazy.", "They have too much free time."] },
       { q: "What happens to the bad feeling later?", options: ["*It comes back bigger.", "It goes away.", "It becomes a good feeling."] },
       { q: "What is the two-minute rule?", options: ["*If a job takes less than two minutes, do it now.", "Work for two minutes every hour.", "Stop for two minutes."] },
@@ -3087,17 +3088,17 @@ When you say "I'll do it tomorrow", stop and ask: what small thing can I do now?
       ["surprised", "feeling that something is unexpected"]
     ],
     gaps: [
-      "In the first week, I [was playing](play) football.",
-      "My friends [were relaxing](relax) while I was working.",
+      "In the first week, I [played](play) football.",
+      "My friends [relaxed](relax), but I worked.",
       "My teacher [gave](give) us the project three weeks before.",
-      "I [have tried/'ve tried](try) a few tricks since then.",
-      "\"I [will start/'ll start](start) tomorrow,\" I said every day.",
+      "Now I [use](use) a few tricks.",
+      "Every day I [said](say) \"I can start tomorrow.\"",
       "If a job takes less than two minutes, [do](do) it now.",
       "A small step is [easier](easy) than a big one.",
-      "[Have you ever finished](you / ever / finish) a project early?",
+      "[Do you leave](you / leave) your homework until the last minute?",
       "This month I was much [calmer](calm) than last month."
     ],
-    writing: "Write about a time you left something until the last minute (50 to 80 words). What were you doing instead? What happened? What will you do next time?"
+    writing: "Write about a time you left something until the last minute (50 to 80 words). What did you do instead? What happened? What are you going to do next time?"
   },
   {
     id: "procrastination-b1",
@@ -3275,30 +3276,30 @@ Friends can help us, too. Adam's friend Tom runs every morning. Now Adam runs wi
     title: "Peer Pressure",
     level: "A2",
     topic: "Friends & Feelings",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Conditionals"],
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "A class chat, an unkind video and one message that changed everything.",
-    text: `Have you ever done something just because everyone else was doing it? Most of us have. When all the people around us do one thing, it's very hard to do something different. That's peer pressure.
+    text: `Do you sometimes do something just because everyone else does it? Most of us do. When all the people around us do one thing, it's very hard to do something different. That's peer pressure.
 
-Last spring, Ema was chatting with her class online. Then someone posted a video of a new girl, Lucy. Lucy was dancing alone in the school corridor. She didn't know that someone was filming her. Soon everyone was sending laughing faces. Ema wanted to send one too.
+Last spring, Ema and her class chatted online. Then someone posted a video of a new girl, Lucy. In the video, Lucy dances alone in the school corridor. She didn't know about the camera. Soon everyone sent laughing faces. Ema wanted to send one too.
 
-But she stopped. She remembered her first week at a new school, when she didn't know anybody. So she wrote: "She dances better than all of us. Let's delete this." For a few seconds, nobody answered. Then her friend Jakub wrote: "True. I'm deleting it." Soon the video was gone. The next day, Ema sat with Lucy at lunch. They've been friends since then.
+But she stopped. She remembered her first week at a new school, when she didn't know anybody. So she wrote: "She dances better than all of us. Let's delete this." For a few seconds, nobody answered. Then her friend Jakub wrote: "True. I'm deleting it." Soon the video was gone. The next day, Ema sat with Lucy at lunch. Now they are good friends.
 
 One person can make a big difference. When one person says no, it's much easier for other people to say no too.
 
-What can you do if you feel pressure? Ask yourself: "Do I really want to do this?" Say no calmly. If you feel bad, leave the chat or the place. And find a friend like Jakub.
+What can you do when you feel pressure? Ask yourself: "Do I really want to do this?" Say no calmly. When you feel bad, leave the chat or the place. And find a friend like Jakub.
 
-Peer pressure can be good, too. If your friends are kind, you will probably be kind too.`,
+Peer pressure can be good, too. When your friends are kind, you are often kind too.`,
     questions: [
       { q: "What is peer pressure, according to the text?", options: ["*Doing what everyone around you does", "Being a good student", "Chatting online"] },
-      { q: "What was Ema doing when the video appeared?", options: ["*Chatting with her class online", "Dancing", "Having lunch"] },
+      { q: "What did Ema and her class do last spring?", options: ["*They chatted online.", "They danced.", "They had lunch."] },
       { q: "What did the video show?", options: ["*Lucy dancing alone in the corridor", "Ema at her new school", "A concert"] },
-      { q: "What were other students sending?", options: ["*Laughing faces", "Kind messages", "Photos"] },
+      { q: "What did other students send?", options: ["*Laughing faces", "Kind messages", "Photos"] },
       { q: "Why did Ema stop?", options: ["*She remembered being new at a school.", "Her phone broke.", "A teacher saw it."] },
       { q: "What did Ema write?", options: ["*That Lucy dances well and they should delete the video", "A laughing face", "Nothing"] },
       { q: "How did Jakub help?", options: ["*He agreed with Ema.", "He posted another video.", "He told a teacher."] },
       { q: "What happened the next day?", options: ["*Ema sat with Lucy at lunch.", "Lucy left the school.", "Ema left the chat."] },
       { q: "Why can one person make a big difference?", options: ["*It's easier for others to say no too.", "Groups are always right.", "Nobody listens to groups."] },
-      { q: "What does the text say about good friends?", options: ["*If they are kind, you will probably be kind too.", "They are always dangerous.", "They don't exist."] }
+      { q: "What does the text say about good friends?", options: ["*When they are kind, you are often kind too.", "They are always dangerous.", "They don't exist."] }
     ],
     vocab: [
       ["post", "put something on the internet"],
@@ -3311,17 +3312,17 @@ Peer pressure can be good, too. If your friends are kind, you will probably be k
       ["calmly", "in a quiet, relaxed way"]
     ],
     gaps: [
-      "Ema [was chatting](chat) with her class when someone posted a video.",
-      "Lucy [was dancing](dance) alone in the corridor.",
+      "Last spring, Ema [chatted](chat) with her class online.",
+      "In the video, Lucy [dances](dance) alone.",
       "Ema [wrote](write) a kind message.",
-      "Ema and Lucy [have been/'ve been](be) friends since then.",
-      "[Have you ever done](you / ever / do) something just because everyone else did?",
-      "If your friends are kind, you [will probably be/'ll probably be](probably be) kind too.",
-      "If you [feel](feel) bad, leave the chat.",
+      "Now Ema and Lucy [are](be) good friends.",
+      "Look! Jakub [is deleting/'s deleting](delete) the video.",
+      "When you [feel](feel) bad, leave the chat.",
+      "[Don't send/Do not send](not send) unkind messages.",
       "Lucy dances [better](good) than all of us.",
       "It's [easier](easy) to say no when a friend says no too."
     ],
-    writing: "Write a message to a friend who feels pressure from a group (50 to 80 words). Give two pieces of advice. Use 'If you …, you will …' once."
+    writing: "Write a message to a friend who feels pressure from a group (50 to 80 words). Give two pieces of advice. Use 'Don't …' once."
   },
   {
     id: "peerpressure-b1",
@@ -3491,29 +3492,29 @@ Tonight, Nela is reading a book. She feels happier already.`,
     title: "Life Behind the Filter",
     level: "A2",
     topic: "Technology & Life",
-    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Comparatives & Superlatives"],
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "Nela tried a week without social media. Here's what she learned.",
-    text: `Last month, I tried something new. For one week, I deleted all my social media apps. I've used them every day since I was twelve, so it was a big change.
+    text: `Last month, I tried something new. For one week, I deleted all my social media apps. I use them every day, so it was a big change.
 
-Why did I do it? One evening, I was looking at photos of my friends' great weekends. I was eating cold pizza in my pyjamas. Everyone looked happier and more interesting than me. I felt terrible. Then I saw the time. I was on my phone for three hours, and I didn't do my homework!
+Why did I do it? One evening, I looked at photos of my friends' great weekends. I sat on my bed in my pyjamas with some cold pizza. Everyone looked happier and more interesting than me. I felt terrible. Then I saw the time. I was on my phone for three hours, and I didn't do my homework!
 
 The first two days were hard. I picked up my phone about fifty times. On the third day, I felt calmer. I finished a book. I went for a walk with my dog. And I called my best friend. We talked for an hour!
 
 I also learned something important. I told my friend Klára about my bad evening, and she laughed. "My beach photo? It was cold and windy! I took twenty photos and showed the best one." So her perfect weekend wasn't so perfect.
 
-After the week, I put some apps back on my phone. I missed funny videos and chatting with my cousins. But I've changed a few things. I've turned off my notifications. Now I only follow people who make me laugh or teach me something.
+After the week, I put some apps back on my phone. I missed funny videos and chatting with my cousins. But I changed a few things. I turned off my notifications. Now I only follow people who make me laugh or teach me something.
 
 Social media isn't good or bad. It's a tool. Are you using it, or is it using you?`,
     questions: [
       { q: "What did the writer do for one week?", options: ["*She deleted her social media apps.", "She posted a photo every day.", "She stopped eating pizza."] },
-      { q: "What was she doing when she felt terrible?", options: ["*Looking at photos and eating cold pizza", "Doing homework", "Walking the dog"] },
+      { q: "What did she look at that evening?", options: ["*Photos of her friends' weekends", "Her homework", "A film"] },
       { q: "How long was she on her phone that evening?", options: ["*Three hours", "One hour", "Fifty minutes"] },
       { q: "How were the first two days?", options: ["*Hard", "Easy", "Boring"] },
       { q: "How did she feel on the third day?", options: ["*Calmer", "Angrier", "Sadder"] },
       { q: "What did she do instead of using social media?", options: ["*She read, walked the dog and called a friend.", "She watched TV all day.", "She slept."] },
       { q: "What was true about Klára's beach photo?", options: ["*It was cold and windy.", "It was a perfect sunny day.", "It was her only photo."] },
       { q: "Why did the writer put some apps back?", options: ["*She missed funny videos and chatting with her cousins.", "Her friends were angry.", "She needed them for school."] },
-      { q: "What has she changed?", options: ["*She has turned off notifications.", "She has stopped using her phone.", "She has deleted all her friends."] },
+      { q: "What did she change?", options: ["*She turned off notifications.", "She stopped using her phone.", "She deleted all her friends."] },
       { q: "What does the writer think about social media now?", options: ["*It's a tool, not good or bad.", "It's always bad.", "It's always good."] }
     ],
     vocab: [
@@ -3527,17 +3528,17 @@ Social media isn't good or bad. It's a tool. Are you using it, or is it using yo
       ["tool", "something that helps you do a job"]
     ],
     gaps: [
-      "I [have used/'ve used](use) social media every day since I was twelve.",
-      "I [was eating](eat) cold pizza when I saw the time.",
+      "I [use](use) social media every day.",
+      "That evening, I [looked](look) at my friends' photos.",
       "On the third day, I [felt](feel) calmer.",
       "Everyone looked [happier](happy) than me.",
       "Klára [took](take) twenty photos.",
-      "I [have turned/'ve turned](turn) off my notifications.",
-      "[Have you ever deleted](you / ever / delete) an app?",
+      "I [turned](turn) off my notifications.",
+      "[Do you use](you / use) social media every day?",
       "That was [the best](good) week of the year.",
       "I didn't spend [much](much / many) time on my phone that week."
     ],
-    writing: "Could you live without social media for a week? Write 50 to 80 words. What would be easy? What would be hard? Use the present perfect once."
+    writing: "Could you live without social media for a week? Write 50 to 80 words. What is easy for you? What is hard? What do you do instead?"
   },
   {
     id: "socialmedia-b1",
