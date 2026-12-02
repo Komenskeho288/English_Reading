@@ -16,15 +16,17 @@ const TEACHER_CODE = "VAN";
 //   A colleague's folder is shared with them, so they find it under "Shared with me".
 // SEND_EMAIL: the same work also arrives by email, as a PDF and a Word file.
 const SAVE_TO_DRIVE = true;
-const SEND_EMAIL = true;
+const SEND_EMAIL = true;          // emails to you
+const EMAIL_COLLEAGUES = false;   // emails to colleagues (false = their Drive folder only)
 
 // true = one tab per class (7.A, 8.B ...). false = everything in one tab.
 const ONE_TAB_PER_CLASS = true;
 
-// COLLEAGUES WHO GET THEIR STUDENTS' WORK BY EMAIL, as a PDF and a Word file (optional). They need no Sheet and no script of their own.
+// COLLEAGUES (optional): their students' work goes into a Drive folder that is shared with them
+// (they find it under "Shared with me"). They need no Sheet and no script of their own.
 // Add one line per colleague: "CODE": "their school email". Give them a line in teachers.js
 // with the same code and YOUR web app address as sendTo. Their email address stays here,
-// never on the website. Emails are sent from your account.
+// never on the website; it is only used to share the folder with them.
 const EMAIL_TEACHERS = {
   // "NOV": "novakova@komenskeho288.cz",
 };
@@ -204,7 +206,7 @@ function mailFiles(email, shareWith, code, p, name, cls, title, level, text, acc
   } else {
     DriveApp.getFileById(id).setTrashed(true);
   }
-  if (!SEND_EMAIL) return;
+  if (shareWith ? !EMAIL_COLLEAGUES : !SEND_EMAIL) return;
   MailApp.sendEmail({ to: email, subject: file, name: "English Reading",
     body: (name || "A student") + " (" + cls + ") sent " + (writing ? "their writing" : "their results") + " for " + title + " " + level + "." +
       (r.max ? "\nScore: " + r.got + "/" + r.max + "." : "") + "\n\nThe same work is attached twice: as a PDF and as a Word file you can write comments in.",

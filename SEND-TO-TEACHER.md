@@ -65,13 +65,13 @@ The website remembers the name, class and code on the student's device, so they 
 
 ## Colleagues who only want emails (no Sheet, no script)
 
-One teacher's script can serve colleagues too. Their students' work then appears in a Drive folder shared with the colleague (under **Shared with me**, one subfolder per class) and arrives in their inbox as a PDF and a Word file. The colleague doesn't need to set anything up.
+One teacher's script can serve colleagues too. Their students' work then appears in a Drive folder shared with the colleague (under **Shared with me**, one subfolder per class), as a Google Doc and a PDF. To email it to them as well, set `EMAIL_COLLEAGUES` to `true`. The colleague doesn't need to set anything up.
 
 1. In **your** script, find `const EMAIL_TEACHERS = {` and add one line per colleague with a new code and their school email, for example `"NOV": "novakova@komenskeho288.cz",`. Save.
 2. **Deploy** → **Manage deployments** → ✏️ → Version: **New version** → **Deploy**. The URL stays the same.
 3. In **teachers.js**, add a line for the colleague with their code and name, and **your** web app URL as `sendTo`.
 
-Their email addresses stay inside your script and never appear on the website. The emails come from your account, and a copy of everything is kept in your Sheet's "Sent to colleagues" tab (set `KEEP_COPY` to `false` to stop that).
+Their email addresses stay inside your script and never appear on the website. The files are created by your account, and a copy of everything is kept in your Sheet's "Sent to colleagues" tab (set `KEEP_COPY` to `false` to stop that).
 
 To test the emails, choose **testEmail** at the top of the Apps Script editor and click **Run**. A sample appears in your Drive folder and inbox.
 
