@@ -646,9 +646,9 @@ function renderLesson(L) {
       <section class="step" id="s-write" aria-labelledby="h-write">
         ${stepHead(num("write"), "write", "Write")}
         <p class="task">${esc(L.writing)}</p>
-        <textarea class="write" id="write-${esc(L.id)}" aria-label="Your text" placeholder="Start writing here…"></textarea>
-        <div class="row-btns"><span class="wcount" id="w-count">0 words</span><button class="btn" id="w-copy">Copy my text</button><span class="small" id="w-msg" aria-live="polite"></span></div>
-        <p class="small">Your text is kept on this device while you write.${TEACHERS_.length ? " When you finish, send it to your teacher in the last step." : " Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom."}</p>
+        <textarea class="write" id="write-${esc(L.id)}" aria-label="Your text" placeholder="Start writing here…" spellcheck="false" autocorrect="off" autocomplete="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false"></textarea>
+        <div class="row-btns"><span class="wcount" id="w-count">0 words</span>${TEACHERS_.length ? "" : `<button class="btn" id="w-copy">Copy my text</button>`}<span class="small" id="w-msg" aria-live="polite"></span></div>
+        <p class="small">Type your own text: pasting is switched off.${TEACHERS_.length ? " When you finish, send it to your teacher in the last step." : " Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom."}</p>
       </section>` : ""}
 
       ${TEACHERS_.length ? `
@@ -891,12 +891,17 @@ function renderLesson(L) {
   /* ----- 5. Writing ----- */
   const ta = $("textarea.write");
   if (ta) {
-    const key = "draft-" + L.id;
-    ta.value = getPref(key, "");
+    /* The draft is kept in this browser tab only (shared school devices): a reload keeps it, a new tab starts empty. */
+    const key = "rd-draft-" + L.id;
+    try { ta.value = sessionStorage.getItem(key) || ""; } catch (e) {}
     const count = () => { const n = (ta.value.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length; $("#w-count").textContent = `${n} ${n === 1 ? "word" : "words"}`; };
     count();
-    ta.oninput = () => { count(); setPref(key, ta.value); showRes(); };
-    $("#w-copy").onclick = async () => {
+    ta.oninput = () => { count(); try { sessionStorage.setItem(key, ta.value); } catch (e) {} showRes(); };
+    /* No pasting or dropping text in: students type their own work. */
+    const noPaste = e => { e.preventDefault(); $("#w-msg").textContent = "Pasting is switched off. Please type your own text."; };
+    ta.addEventListener("paste", noPaste); ta.addEventListener("drop", noPaste);
+    ta.addEventListener("beforeinput", e => { if (e.inputType === "insertFromPaste" || e.inputType === "insertFromDrop" || e.inputType === "insertFromPasteAsQuotation") noPaste(e); });
+    if ($("#w-copy")) $("#w-copy").onclick = async () => {
       try { await navigator.clipboard.writeText(ta.value); $("#w-msg").textContent = "Copied. Now paste it where your teacher asked."; }
       catch (e) { ta.select(); $("#w-msg").textContent = "Press Ctrl+C (or Copy) to copy the selected text."; }
     };
