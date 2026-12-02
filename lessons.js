@@ -3718,7 +3718,7 @@ Be aware of the problem! Take your rubbish home: from the mountains, from the pa
 
 Climbers carry a lot of things: tents, sleeping bags, oxygen bottles, food and drinks. Near the top, the air is very thin, and climbers are very tired. So some people just leave their things there. Because it's so cold, the rubbish doesn't disappear. People started to call Everest "the highest rubbish dump in the world".
 
-Ken Noguchi, a Japanese climber, wanted to change this. He went up Everest with a team of climbers from Japan and Nepal. They brought down more than five hundred kilos of rubbish. Then Ken showed it to people in Japan and Korea, so everyone could see the problem.
+Ken Noguchi, a Japanese climber, wanted to change this. He went up Everest with a team of climbers from Japan and Nepal. They brought down more than five hundred kilos of rubbish. Then Ken showed some of it to people in Japan, so everyone could see the problem.
 
 Today, the Sherpa people lead the cleaning. Their organisation collects tonnes of rubbish every spring. In 2026, Everest got its first mountain rangers. They check that climbers bring their rubbish down. Some teams also use drones. A drone flies down from the first camp in six minutes. For a person, it's a four-hour walk!
 
@@ -3730,7 +3730,7 @@ Being aware is the first step. What can you do in your town?`,
       { q: "Why doesn't the rubbish disappear?", options: ["*It's very cold.", "It's made of metal.", "Nobody can see it."] },
       { q: "What did people start to call Everest?", options: ["*The highest rubbish dump in the world", "The coldest mountain", "The mountain of tents"] },
       { q: "How much rubbish did Ken's team bring down?", options: ["*More than five hundred kilos", "Five kilos", "Fifty tonnes"] },
-      { q: "Why did Ken show the rubbish in Japan and Korea?", options: ["*So everyone could see the problem", "To sell it", "To win a prize"] },
+      { q: "Why did Ken show the rubbish in Japan?", options: ["*So everyone could see the problem", "To sell it", "To win a prize"] },
       { q: "Who leads the cleaning today?", options: ["*The Sherpa people", "Ken Noguchi", "Tourists"] },
       { q: "What do the mountain rangers do?", options: ["*Check that climbers bring their rubbish down", "Carry climbers to the top", "Fly drones"] },
       { q: "How long does the walk from the first camp take?", options: ["*Four hours", "Six minutes", "Four days"] }
@@ -3767,11 +3767,11 @@ Being aware is the first step. What can you do in your town?`,
     topic: "Environment",
     grammar: ["Present Perfect", "Past Simple", "Passive", "Conditionals"],
     intro: "How a Japanese climber and the Sherpa people have been cleaning up 'the highest rubbish dump in the world'.",
-    text: `When Edmund Hillary and Tenzing Norgay stood on the summit of Mount Everest in May 1953, they were the first people ever to do so. Since then, the world's highest mountain has been climbed thousands of times, and modern equipment has made it much easier. Unfortunately, success has come at a price. For decades, climbers left behind everything they no longer needed: empty oxygen bottles, food packaging, drinks cans, broken tents and even sleeping bags. In the freezing air, almost nothing breaks down, so the rubbish simply stays where it was dropped. By the 1990s, the mountain had earned an embarrassing nickname: 'the highest rubbish dump in the world'.
+    text: `When Edmund Hillary and Tenzing Norgay stood on the summit of Mount Everest in May 1953, they were the first people ever to do so. Since then, the world's highest mountain has been climbed thousands of times, and modern equipment has made it much easier. Unfortunately, success has come at a price. For decades, climbers left behind everything they no longer needed: empty oxygen bottles, food packaging, drinks cans, broken tents and even sleeping bags. In the freezing air, almost nothing breaks down, so the rubbish simply stays where it was dropped. By 2000, the mountain had earned an embarrassing nickname: 'the highest rubbish dump in the world'.
 
-One of the first people to take action was the Japanese climber Ken Noguchi. After climbing Everest himself, he decided to go back, not for adventure, but to collect rubbish. His team of Japanese and Nepalese climbers brought down hundreds of kilos of waste. Then Ken did something clever: he put some of it on display in Japan and Korea, where many climbers came from. He wanted to make people aware of the problem, because he knew that people only change their behaviour when they understand the damage they are causing.
+One of the first people to take action was the Japanese climber Ken Noguchi. After climbing Everest himself, he decided to go back, not for adventure, but to collect rubbish. His team of Japanese climbers and Nepalese Sherpas brought down more than a tonne of waste. Then Ken did something clever: he put some of it on display in Japan, where many climbers came from. He wanted to make people aware of the problem, because he knew that people only change their behaviour when they understand the damage they are causing.
 
-Today, much of the work is done by the Sherpa people, who live in the valleys below Everest. Their own organisation, the Sagarmatha Pollution Control Committee, was founded in 1991. In 2026, it removed a record of more than ninety tonnes of waste and introduced the mountain's first rangers, who check that climbers bring their rubbish down. Every climber must now return with at least eight kilos of rubbish, and in 2025, drones began carrying waste down from the lower camps.
+Today, much of the work is done by the Sherpa people, who live in the valleys below Everest. Their own organisation, the Sagarmatha Pollution Control Committee, was founded in 1991. Every year, it removes around a hundred tonnes of waste, and in 2026 it introduced the mountain's first rangers, who check that climbers bring their rubbish down. Every climber must now return with at least eight kilos of rubbish, and drones now carry waste down from the lower camps.
 
 Things have improved, but the problem hasn't been solved. More people are climbing Everest than ever before, and the highest camps are still the most polluted.
 
@@ -3782,9 +3782,9 @@ Ken Noguchi's message applies to all of us. If everyone took their rubbish home,
       { q: "Why does rubbish stay on Everest for so long?", options: ["*Almost nothing breaks down in the freezing air.", "Nobody is allowed to touch it.", "Animals hide it."] },
       { q: "What nickname did Everest get?", options: ["*The highest rubbish dump in the world", "The roof of the world", "The coldest place on earth"] },
       { q: "Why did Ken Noguchi go back to Everest?", options: ["*To collect rubbish", "To break a record", "To make a film"] },
-      { q: "Why did Ken put rubbish on display in Japan and Korea?", options: ["*To make people aware of the problem", "To sell it to museums", "To show off his climbing"] },
+      { q: "Why did Ken put rubbish on display in Japan?", options: ["*To make people aware of the problem", "To sell it to museums", "To show off his climbing"] },
       { q: "Who does much of the cleaning work today?", options: ["*The Sherpa people", "Japanese tourists", "The army of Japan"] },
-      { q: "What happened in 2026?", options: ["*A record amount of waste was removed.", "Everest was closed to climbers.", "Ken Noguchi climbed Everest again."] },
+      { q: "What happened in 2026?", options: ["*Everest got its first mountain rangers.", "Everest was closed to climbers.", "Ken Noguchi climbed Everest again."] },
       { q: "How much rubbish must every climber bring down?", options: ["*At least eight kilos", "At least ninety kilos", "Nothing"] },
       { q: "What is the writer's final message?", options: ["*Change starts when people are aware.", "Only Sherpas can solve the problem.", "People should stop climbing mountains."] }
     ],
@@ -3800,7 +3800,7 @@ Ken Noguchi's message applies to all of us. If everyone took their rubbish home,
     ],
     gaps: [
       "Everest [has been climbed](climb) thousands of times.",
-      "By the 1990s, the mountain [had earned/'d earned](earn) an embarrassing nickname.",
+      "By 2000, the mountain [had earned/'d earned](earn) an embarrassing nickname.",
       "The committee [was founded](found) in 1991.",
       "Things [have improved/'ve improved](improve), but the problem isn't solved.",
       "If everyone [took](take) their rubbish home, nobody would need to clean up.",
@@ -3820,15 +3820,15 @@ Ken Noguchi's message applies to all of us. If everyone took their rubbish home,
     topic: "Environment",
     grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
     intro: "Rangers, rules and drones: can the world's highest mountain ever be cleaned up?",
-    text: `In 1953, when Edmund Hillary and Tenzing Norgay became the first people to stand on the summit of Mount Everest, reaching the top was an extraordinary achievement. Seventy years later, it has become, for some, a bucket-list holiday. In the 2026 season alone, a record seven hundred or so climbers were active on Everest and its neighbouring peaks. With every expedition comes waste: oxygen cylinders, tents, ropes, food packaging and, less glamorously, human waste, which in the extreme cold can remain frozen for decades.
+    text: `In 1953, when Edmund Hillary and Tenzing Norgay became the first people to stand on the summit of Mount Everest, reaching the top was an extraordinary achievement. Seventy years later, it has become, for some, a bucket-list holiday. In 2026, Nepal issued a record number of climbing permits for Everest. With every expedition comes waste: oxygen cylinders, tents, ropes, food packaging and, less glamorously, human waste, which in the extreme cold can remain frozen for decades.
 
-The mountain's rubbish problem first attracted international attention in the 1990s and 2000s, thanks partly to climbers such as Ken Noguchi. Having reached the summit himself, the Japanese mountaineer led a series of clean-up expeditions, bringing down hundreds of kilograms of litter. Crucially, he didn't just dispose of it: he put it on public display in Japan and Korea, confronting the very countries many climbers came from. Noguchi understood that awareness, not just effort, was the key to lasting change.
+The mountain's rubbish problem first attracted international attention in the 1990s and 2000s, thanks partly to climbers such as Ken Noguchi. Having reached the summit himself, the Japanese mountaineer led a series of clean-up expeditions, bringing down many tonnes of litter. Crucially, he didn't just dispose of it: he put some of it on public display in Japan, confronting his own country, where many climbers came from. Noguchi understood that awareness, not just effort, was the key to lasting change.
 
-Since then, responsibility has increasingly shifted to the people who know the mountain best. The Sagarmatha Pollution Control Committee, founded in 1991 by local Sherpa communities, manages waste and maintains the treacherous route through the Khumbu Icefall. In 2026 it removed over ninety tonnes of waste, a record, and introduced Everest's first mountain rangers. Stationed at Camp II, around 6,400 metres up, they weigh the rubbish that climbers bring down and provide emergency help when needed.
+Since then, responsibility has increasingly shifted to the people who know the mountain best. The Sagarmatha Pollution Control Committee, founded in 1991 by local Sherpa communities, manages waste and maintains the treacherous route through the Khumbu Icefall. It now removes around a hundred tonnes of waste a year, and in 2026 it introduced Everest's first mountain rangers. Stationed at Camp II, above the Khumbu Icefall, they weigh the rubbish that climbers bring down and provide emergency help when needed.
 
-Regulation has had mixed results. For more than a decade, every climber paid a four-thousand-dollar deposit, refunded only if they returned with at least eight kilograms of waste. Critics argued that the scheme was easily gamed: climbers could simply pick up rubbish from the lower camps, which are easier to clean, while the highest camps remained littered. Nepal has since announced plans to replace the deposit with a non-refundable clean-up fee, partly to fund the rangers and support Sherpa workers. Technology is playing a part too. Drones now fly rubbish down from Camp I in minutes, a journey that takes a heavily loaded Sherpa about four hours, although the air higher up is still too thin for them to operate.
+Regulation has had mixed results. For more than a decade, every climber paid a four-thousand-dollar deposit, refunded only if they returned with at least eight kilograms of waste. Critics argued that the scheme was easily gamed: climbers could simply pick up rubbish from the lower camps, which are easier to clean, while the highest camps remained littered. Nepal has since announced plans to replace the deposit with a non-refundable clean-up fee, partly to fund the rangers and support Sherpa workers. Technology is playing a part too. Drones now fly rubbish down from Camp I in about six minutes, a journey that takes a heavily loaded Sherpa about four hours.
 
-Will Everest ever be clean? Probably not completely. The South Col, the last camp before the summit, is still regarded as the most polluted spot on the mountain. Yet the story shows how much can change once people become aware of a problem. Had nobody drawn attention to the rubbish, the mountain might now be buried in it. The challenge is to apply the same lesson closer to home, where most of us leave our footprints.`,
+Will Everest ever be clean? Probably not completely. The South Col, the last camp before the summit, is still described by the Sherpa clean-up organisation as the most polluted spot on the mountain. Yet the story shows how much can change once people become aware of a problem. Had nobody drawn attention to the rubbish, the mountain might now be buried in it. The challenge is to apply the same lesson closer to home, where most of us leave our footprints.`,
     questions: [
       { q: "How has climbing Everest changed since 1953?", options: ["*For some people, it has become a kind of holiday.", "It has become more dangerous.", "It is now forbidden."] },
       { q: "Why is human waste a particular problem on Everest?", options: ["*It stays frozen for a very long time.", "Climbers are not allowed to carry it.", "It attracts animals."] },
@@ -3837,10 +3837,10 @@ Will Everest ever be clean? Probably not completely. The South Col, the last cam
       { q: "What do the mountain rangers do?", options: ["*Weigh climbers' rubbish and give emergency help", "Guide tourists to the summit", "Fly drones"] },
       { q: "Why did critics say the deposit scheme was 'easily gamed'?", options: ["*Climbers collected easy rubbish from lower camps.", "Climbers never paid the deposit.", "The rules changed every year."] },
       { q: "What will the new clean-up fee pay for?", options: ["*Rangers and support for Sherpa workers", "New hotels at Base Camp", "Climbers' oxygen"] },
-      { q: "What is the limit of using drones?", options: ["*The air higher up is too thin for them.", "They are too slow.", "They can only carry food."] },
+      { q: "How long does a drone take to fly rubbish down from Camp I?", options: ["*About six minutes", "About four hours", "About two days"] },
       { q: "Where is the most polluted spot on Everest?", options: ["*The South Col", "Base Camp", "Camp I"] },
       { q: "What does 'regulation has had mixed results' mean?", options: ["*The rules have worked in some ways but not in others.", "The rules have been a complete success.", "Nobody follows the rules."] },
-      { q: "How many climbers were active in the 2026 season?", options: ["*About seven hundred", "About seventy", "About seven thousand"] },
+      { q: "What happened in the 2026 season?", options: ["*Nepal issued a record number of climbing permits.", "Everest was closed to climbers.", "Nobody reached the summit."] },
       { q: "What does the writer suggest in the last sentence?", options: ["*We should apply the same awareness in our own lives.", "Everyone should visit Everest.", "Mountains are more important than towns."] }
     ],
     vocab: [
@@ -3988,13 +3988,13 @@ Do you want to wear a pink shirt on Pink Shirt Day?`,
     topic: "Friends & Feelings",
     grammar: ["Present Perfect", "Conditionals", "Past Simple", "Imperatives"],
     intro: "A 13-year-old girl had an idea: what if your phone asked you to think twice?",
-    text: `In 2013, a thirteen-year-old girl from Chicago called Trisha Prabhu read a news story that shocked her. It was about a young girl who had been bullied online for a long time. Trisha couldn't stop thinking about it. 'Why do people post things they would never say to someone's face?' she wondered.
+    text: `In 2013, a thirteen-year-old girl from Illinois, in the USA, called Trisha Prabhu read a news story that shocked her. It was about a young girl who had been bullied online for a long time. Trisha couldn't stop thinking about it. 'Why do people post things they would never say to someone's face?' she wondered.
 
 She had a theory. The part of the brain that helps us control our behaviour isn't fully developed until our mid-twenties. Teenagers often act quickly, without thinking about how their words might hurt. So what would happen if they were given a moment to stop and think?
 
 For a school science project, Trisha designed an experiment. When students were about to post an unkind message, a simple question appeared on the screen: 'Are you sure you want to post this?' The results amazed her. Most of the time, the teenagers changed their minds and deleted the message.
 
-Trisha turned her idea into an app called ReThink, which notices hurtful words as people type and gives them a chance to reconsider. Since then, it has been downloaded by people all over the world, and Trisha has become a well-known speaker on online kindness. Her story shows that young people aren't just part of the problem; they can also be part of the solution.
+Trisha turned her idea into an app called ReThink, which spots hurtful messages before they are sent and gives people a chance to reconsider. Since then, it has been downloaded by many thousands of people, and Trisha has become a well-known speaker on online kindness. Her story shows that young people aren't just part of the problem; they can also be part of the solution.
 
 Of course, no app can solve everything. If you ever become a victim of cyberbullying, experts give clear advice. Don't reply, because bullies usually want a reaction. Save the evidence by taking screenshots. Block and report the person on the platform. Most importantly, tell an adult you trust. You haven't done anything wrong, and you don't have to deal with it alone.
 
@@ -4027,7 +4027,7 @@ Before you post your next comment, try Trisha's question: are you sure you want 
       "In 2013, Trisha [read](read) a news story that shocked her.",
       "The girl [had been bullied](bully) online for a long time.",
       "What would happen if teenagers [were given](give) a moment to think?",
-      "The app [has been downloaded](download) by people all over the world.",
+      "The app [has been downloaded](download) by many thousands of people.",
       "Trisha [has become/'s become](become) a well-known speaker.",
       "If you [become](become) a victim, tell an adult you trust.",
       "If I [saw](see) a cruel post, I wouldn't share it.",
@@ -4045,7 +4045,7 @@ Before you post your next comment, try Trisha's question: are you sure you want 
     topic: "Friends & Feelings",
     grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
     intro: "Why do so many people watch and do nothing, and what turns a bystander into an upstander?",
-    text: `In 2007, on the first day of term at a secondary school in Nova Scotia, Canada, a younger student arrived wearing a pink shirt and was mocked for it. Two older pupils, David Shepherd and Travis Price, decided they had seen enough. That evening, they bought dozens of pink shirts from a discount store and spread the word online. The next morning, hundreds of students turned up in pink, and the harassment stopped. Their response grew into Pink Shirt Day, now marked in many countries every year.
+    text: `In 2007, on the first day of term at a secondary school in Nova Scotia, Canada, a younger student arrived wearing a pink shirt and was mocked for it. Two older pupils, David Shepherd and Travis Price, decided they had seen enough. That evening, they bought dozens of pink tank tops and spread the word online. The next morning, hundreds of students turned up in pink, and the harassment stopped. Their response grew into Pink Shirt Day, now marked in many countries every year.
 
 What makes the story so powerful is not its scale but its rarity. Research on bullying, both offline and online, consistently shows that most incidents have witnesses, and that in the majority of cases those witnesses do nothing. Psychologists have long studied this 'bystander effect'. When many people see a problem, each individual feels less personally responsible, assuming that someone else will act. Online, the effect can be magnified: a cruel post may be seen by hundreds of classmates, each scrolling past in the belief that it isn't their business.
 
@@ -4224,7 +4224,7 @@ The rabbit, or more exactly the hare, came from Germany. German texts from the 1
 
 Chocolate eggs arrived much later. The first ones were made in France and Germany in the early 1800s, but they were small and solid. In 1873, the British company Fry's produced the first hollow chocolate egg in Britain, and Cadbury followed two years later. Today, people in the UK buy about 80 million chocolate eggs every Easter.
 
-Have you ever wondered why Easter moves around the calendar? In the year 325, church leaders decided that it should fall on the first Sunday after the first full moon of spring. That's why it can be as early as 22 March or as late as 25 April.
+Have you ever wondered why Easter moves around the calendar? Since the early centuries of Christianity, it has fallen on the first Sunday after the first full moon of spring. That's why it can be as early as 22 March or as late as 25 April.
 
 So next time you unwrap a chocolate egg, remember: you're holding about two thousand years of history.`,
     questions: [
@@ -4273,11 +4273,11 @@ So next time you unwrap a chocolate egg, remember: you're holding about two thou
     intro: "Crime novels, flying pots and a giant omelette: Easter's most surprising traditions.",
     text: `Ask most people what they associate with Easter and they'll probably mention chocolate eggs, bunnies and perhaps a big family lunch. Look a little further, though, and you'll find that communities around the world have come up with some gloriously strange ways of marking the festival.
 
-Take Norway, for instance. Every Easter, thousands of Norwegians head to mountain cabins, where they ski during the day and, curiously, read crime novels in the evenings. Bookshops set up special 'Easter crime' displays, and TV channels show detective series. The tradition is thought to date back to 1923, when a publisher advertised a new crime novel on the front page of a national newspaper. The advert looked so much like a real news story that many readers believed a robbery had actually taken place. The book sold out, and a habit was born.
+Take Norway, for instance. Every Easter, thousands of Norwegians head to mountain cabins, where they ski during the day and, curiously, read crime novels in the evenings. Bookshops set up special 'Easter crime' displays, and TV channels show detective series. The tradition is thought to date back to 1923, when a publisher advertised a new crime novel on the front page of a national newspaper. The advert looked so much like a real news story that many readers were shocked. Slowly, a new habit was born.
 
 On the Greek island of Corfu, the morning of Holy Saturday is surprisingly noisy. At eleven o'clock, people throw large clay pots full of water from their balconies, and they smash on the streets below. Some say the custom welcomes spring and the new crops; others believe it chases away bad luck. Either way, the crowds love it.
 
-In Florence, Italy, a tall wooden cart packed with fireworks is pulled through the city by white oxen. During the Easter service, a rocket shaped like a dove shoots along a wire from inside the cathedral and sets the cart alight. If everything goes smoothly, the city can look forward to a good harvest, or so the legend says. The ritual has been performed for hundreds of years.
+In Florence, Italy, a tall wooden cart packed with fireworks is pulled through the city by oxen decorated with flowers. During the Easter service, a rocket shaped like a dove shoots along a wire from inside the cathedral and sets the cart alight. If everything goes smoothly, the city can look forward to a year of good luck, or so the legend says. The ritual has been performed for hundreds of years.
 
 Meanwhile, in the small French town of Bessières, volunteers crack around fifteen thousand eggs every Easter Monday to cook a giant omelette in a pan four metres wide. It is then shared free with anyone who turns up.
 
@@ -4287,11 +4287,11 @@ What all these customs have in common is that they bring people together at the 
     questions: [
       { q: "What do many Norwegians do in the evenings at Easter?", options: ["*They read crime novels.", "They paint eggs.", "They fly kites."] },
       { q: "Why did readers in 1923 think a crime had happened?", options: ["*An advert looked like a real news story.", "The police announced it on the radio.", "A famous bank had been robbed."] },
-      { q: "According to the legend, what does a successful cart explosion in Florence mean?", options: ["*A good harvest", "A cold summer", "A new cathedral"] },
+      { q: "According to the legend, what does a successful cart explosion in Florence mean?", options: ["*A year of good luck", "A cold summer", "A new cathedral"] },
       { q: "What do people in Corfu throw from their balconies?", options: ["*Clay pots full of water", "Chocolate eggs", "Flowers"] },
       { q: "Why do people in Corfu throw the pots?", options: ["*Opinions differ: to welcome spring or to chase away bad luck.", "To clean the streets.", "Because the pots are old and broken."] },
-      { q: "What happened to the crime novel advertised in 1923?", options: ["*It sold out.", "It was banned.", "Nobody bought it."] },
-      { q: "What pulls the cart through Florence?", options: ["*White oxen", "Horses", "A tractor"] },
+      { q: "Why were many readers shocked in 1923?", options: ["*The advert looked like a real news story.", "The book was very expensive.", "The newspaper was late."] },
+      { q: "What pulls the cart through Florence?", options: ["*Oxen decorated with flowers", "Horses", "A tractor"] },
       { q: "How is the cart set alight?", options: ["*A dove-shaped rocket flies to it from the cathedral.", "The mayor lights it with a candle.", "Children throw fireworks at it."] },
       { q: "Who can eat the omelette in Bessières?", options: ["*Anyone who comes", "Only the volunteers", "People who buy a ticket"] },
       { q: "How many eggs go into the omelette?", options: ["*About fifteen thousand", "About fifteen hundred", "About fifty thousand"] },
@@ -4316,7 +4316,7 @@ What all these customs have in common is that they bring people together at the 
       "Many readers believed a robbery [had taken/'d taken](take) place.",
       "The ritual [has been performed](perform) for hundreds of years.",
       "[Had](have) the publisher not come up with the advert, Easter in Norway might be very different.",
-      "If the cart [hadn't exploded/had not exploded](not explode), people [would have worried/'d have worried](worry) about the harvest.",
+      "If the cart [hadn't exploded/had not exploded](not explode), people [would have worried/'d have worried](worry) about bad luck.",
       "The omelette [is cooked](cook) in a pan four metres wide.",
       "By the time the fireworks started, we [had been waiting/'d been waiting](wait) for two hours.",
       "[The](a / the / –) Greek island of Corfu is famous for [–](a / the / –) flying pots.",
@@ -4388,7 +4388,7 @@ Right now, Jakub isn't playing. He is doing his homework. Then he is going to pl
 
 E-sports is a real business today. The best players earn a lot of money, and big companies pay teams to wear their logos. At the Asian Games in 2022, e-sports players even won medals, like athletes.
 
-But it isn't an easy career. Top players practise for eight hours or more every day. They need very fast reactions, and many of them stop playing at about twenty-five. Too much screen time can also hurt your eyes, your back and your wrists.
+But it isn't an easy career. Top players practise for many hours every day. They need very fast reactions, and they must stay focused for a long time. Too much screen time can also hurt your eyes, your back and your wrists.
 
 There are other jobs in e-sports too. Some people are coaches. Some are commentators, and they describe the games for fans. Others organise big events or make videos.
 
@@ -4400,7 +4400,7 @@ So what is Filip's plan? He is going to study computer science. He still plays g
       { q: "What did Filip say about the final?", options: ["*It was louder than a football match.", "It was boring.", "It was very quiet."] },
       { q: "Why do companies pay teams?", options: ["*To wear their logos", "To lose games", "To sell tickets"] },
       { q: "What happened at the Asian Games in 2022?", options: ["*E-sports players won medals.", "E-sports was banned.", "Filip played in a team."] },
-      { q: "At what age do many top players stop?", options: ["*About twenty-five", "About forty", "About fifteen"] },
+      { q: "What do top players need?", options: ["*Very fast reactions", "A big car", "Lots of sleep in the day"] },
       { q: "Which is NOT a problem from too much screen time?", options: ["*Stronger legs", "Hurt eyes", "Back problems"] },
       { q: "What do commentators do?", options: ["*They describe the games for fans.", "They train the players.", "They build computers."] },
       { q: "What is Filip going to study?", options: ["*Computer science", "Sport", "Music"] }
@@ -4419,8 +4419,8 @@ So what is Filip's plan? He is going to study computer science. He still plays g
       "Last summer, Filip [went](go) to an e-sports final.",
       "Ten thousand fans [watched](watch) the game in the stadium.",
       "The final was [louder](loud) than a football match.",
-      "Top players [practise](practise) for eight hours every day.",
-      "Many players [stop](stop) at about twenty-five.",
+      "Top players [practise](practise) for many hours every day.",
+      "Top players [need](need) very fast reactions.",
       "Filip [is going to study/'s going to study](study) computer science.",
       "He [doesn't play/does not play](not play) before his homework.",
       "It was [the most exciting](exciting) day of his life.",
@@ -4437,11 +4437,11 @@ So what is Filip's plan? He is going to study computer science. He still plays g
     topic: "Technology & Life",
     grammar: ["Present Perfect", "Conditionals", "Future", "Passive"],
     intro: "Huge prizes, packed stadiums and very short careers: is professional gaming a real option?",
-    text: `If someone had told your grandparents that one day people would fill stadiums to watch other people play video games, they probably would have laughed. Today, e-sports is a global industry. The biggest tournaments are watched by millions of fans online, top teams are sponsored by major brands, and some prize pools have reached tens of millions of dollars. In 2022, e-sports was even included as a medal event at the Asian Games in China.
+    text: `If someone had told your grandparents that one day people would fill stadiums to watch other people play video games, they probably would have laughed. Today, e-sports is a global industry. The biggest tournaments are watched by millions of fans online, top teams are sponsored by major brands, and some prize pools are worth millions of dollars. In 2022, e-sports was even included as a medal event at the Asian Games in China.
 
 So could gaming be your future job? For a tiny number of players, the answer is yes. The best professionals become celebrities, with huge numbers of followers and salaries that most people can only dream of. Some universities, especially in the United States, now offer scholarships to talented gamers.
 
-But behind the glamour, the reality is tough. Professional players often train for eight to ten hours a day, six days a week, analysing their own mistakes and studying their opponents. Many live together in 'gaming houses', where the schedule is strict. Because reaction times start to slow down in the mid-twenties, careers are short: many players have already retired by the age they would finish university. Long hours in front of a screen can also lead to back pain, wrist injuries, eye strain and poor sleep, which is why top teams now employ fitness coaches and psychologists.
+But behind the glamour, the reality is tough. Professional players often train for many hours a day, analysing their own mistakes and studying their opponents. Many live together in 'gaming houses', where the schedule is strict. Careers can also be short, so it's important to have a plan for later. Long hours in front of a screen can also lead to back pain, wrist injuries, eye strain and poor sleep, which is why top teams now employ fitness coaches and psychologists.
 
 The good news is that you don't have to be a world-class player to work in e-sports. The industry needs coaches, analysts, commentators, event organisers, video editors, marketing experts and software developers. Many of these jobs require skills that you can learn at school: communication, maths, languages and teamwork.
 
@@ -4452,7 +4452,7 @@ If you're thinking about a career in gaming, experts suggest keeping your option
       { q: "What do some American universities offer gamers?", options: ["*Scholarships", "Free consoles", "Jobs as teachers"] },
       { q: "How long do professional players often train?", options: ["*Eight to ten hours a day", "Two hours a day", "Only at weekends"] },
       { q: "What do players do in training, apart from playing?", options: ["*Analyse mistakes and study opponents", "Sell games", "Teach children"] },
-      { q: "Why are e-sports careers short?", options: ["*Reaction times start to slow down in the mid-twenties.", "Players get bored.", "Games change every year."] },
+      { q: "What do professional players often do?", options: ["*Train for many hours a day", "Play only at weekends", "Avoid working with coaches"] },
       { q: "Why do top teams employ fitness coaches and psychologists?", options: ["*Long screen time can harm players' health.", "Players need to learn new games.", "The law says they must."] },
       { q: "Which job in e-sports is NOT mentioned?", options: ["*Doctor", "Commentator", "Video editor"] },
       { q: "Which school skills are useful in e-sports jobs?", options: ["*Communication, maths, languages and teamwork", "Only computer science", "Only art"] },
@@ -4472,7 +4472,7 @@ If you're thinking about a career in gaming, experts suggest keeping your option
       "The biggest tournaments [are watched](watch) by millions of fans.",
       "Some prize pools [have reached/'ve reached](reach) tens of millions of dollars.",
       "In 2022, e-sports [was included](include) at the Asian Games.",
-      "Many players [have already retired/'ve already retired](already retire) by their mid-twenties.",
+      "Many top teams [have started/'ve started](start) to employ fitness coaches.",
       "If someone [had told/'d told](tell) my grandparents about e-sports, they would have laughed.",
       "If the dream doesn't come true, you [will still have/'ll still have](still have) other options.",
       "If I [were/was](be) a pro player, I would train every day.",
@@ -4492,17 +4492,17 @@ If you're thinking about a career in gaming, experts suggest keeping your option
     intro: "Is competitive gaming a real sport? The arguments on both sides.",
     text: `When e-sports was included as a medal event at the 2022 Asian Games in Hangzhou, it marked a remarkable shift. Only two decades earlier, competitive gaming had been a niche hobby, played in bedrooms and internet cafés. Now it was sharing a stage with athletics and swimming. The decision reignited an argument that has divided fans, athletes and officials for years: is e-sports really a sport?
 
-Those who say yes point to the extraordinary demands placed on players. Top professionals can make several hundred precise actions per minute, often with split-second timing, while constantly reading the strategy of their opponents. Studies of players during matches have recorded heart rates comparable to those of some traditional athletes under pressure. Like footballers, e-sports teams train for many hours a day, work with coaches and analysts, and travel the world for tournaments watched by audiences that rival major sporting events. If chess, which involves almost no physical effort, can be recognised as a sport by the International Olympic Committee, why not e-sports?
+Those who say yes point to the extraordinary demands placed on players. Top professionals need split-second timing while constantly reading the strategy of their opponents. Like footballers, e-sports teams train for many hours a day, work with coaches and analysts, and travel the world for tournaments watched by audiences that rival major sporting events. If chess, which involves almost no physical effort, can be recognised as a sport by the International Olympic Committee, why not e-sports?
 
 Sceptics are unconvinced. For them, sport requires significant physical exertion, and sitting in a chair, however intensely, doesn't qualify. They also raise a practical objection: unlike football or tennis, every major e-sport is owned by a private company, which can change the rules, update the game or simply shut it down. A sport whose very existence depends on a business decision, they argue, is fundamentally different from one that belongs to everyone. Others worry about the message it sends to young people at a time when many already spend too long in front of screens.
 
-Interestingly, the players themselves often care less about the label than about the conditions. Careers are short, with many professionals retiring in their mid-twenties as their reaction times begin to slow. Burnout, repetitive strain injuries and poor sleep are common, which is why leading teams have started employing physiotherapists, nutritionists and sports psychologists, exactly as football clubs do. Had the industry taken these risks seriously earlier, some talented players might have enjoyed longer careers.
+Interestingly, the players themselves often care less about the label than about the conditions. Careers can be short, and players report problems such as burnout, wrist pain and poor sleep, which is why leading teams have started employing physiotherapists, nutritionists and sports psychologists, exactly as football clubs do. Had the industry taken these risks seriously earlier, some talented players might have enjoyed longer careers.
 
 Perhaps the question 'Is it a sport?' matters less than 'Is it worth doing well?' For the millions who watch and play, the answer is clearly yes. For anyone considering it as a career, the wisest approach may be to treat it like any other competitive field: train hard, protect your health, build skills that will be valuable outside the game, and have a plan for the day the final match ends.`,
     questions: [
       { q: "Why was the 2022 Asian Games significant for e-sports?", options: ["*E-sports was a medal event for the first time at such a major event.", "E-sports was banned there.", "It was the first e-sports tournament ever."] },
       { q: "What did competitive gaming look like two decades earlier?", options: ["*A niche hobby played in bedrooms and cafés", "A major Olympic sport", "A professional career for millions"] },
-      { q: "What evidence do supporters give about players' heart rates?", options: ["*They can be similar to traditional athletes' under pressure.", "They are lower than normal.", "They are never measured."] },
+      { q: "What skill do top professionals need, according to supporters?", options: ["*Split-second timing while reading their opponents", "Great physical strength", "The ability to run fast"] },
       { q: "Why do supporters mention chess?", options: ["*It is recognised as a sport despite little physical effort.", "Many e-sports players also play chess.", "Chess is a video game."] },
       { q: "What is the sceptics' main definition of sport?", options: ["*It requires significant physical exertion.", "It must be played outside.", "It must be watched on TV."] },
       { q: "What practical objection do sceptics raise?", options: ["*Each e-sport is owned by a private company.", "E-sports are too expensive to watch.", "Players are too young."] },
@@ -4551,7 +4551,7 @@ Perhaps the question 'Is it a sport?' matters less than 'Is it worth doing well?
     intro: "Where does your old T-shirt go?",
     text: `Lena buys a new T-shirt. It's only five euros. She wears it two times. Then she doesn't like it any more. She puts it in a clothes bin.
 
-Where does the T-shirt go? It goes on a big ship to Ghana, in Africa. In a big market there, people sell old clothes from Europe. But there are too many clothes. Every week, about fifteen million old clothes arrive in Ghana! Nobody wants a lot of them.
+Where does the T-shirt go? It goes on a big ship to Ghana, in Africa. In a big market there, people sell old clothes from Europe. But there are too many clothes. Every week, millions of old clothes arrive in Ghana! Nobody wants a lot of them.
 
 Some old clothes go into the sea. On some beaches, there are mountains of clothes in the sand. Volunteers clean the beaches, but it's very hard work.
 
@@ -4561,7 +4561,7 @@ What can we do? Buy fewer clothes. Buy good clothes and wear them a lot. Swap cl
       { q: "How many times does Lena wear it?", options: ["*Two times", "Ten times", "Every day"] },
       { q: "Where does Lena put the T-shirt?", options: ["*In a clothes bin", "In the sea", "In her bag"] },
       { q: "Where does the T-shirt go?", options: ["*To Ghana", "To a shop in Europe", "To Lena's friend"] },
-      { q: "How many old clothes arrive in Ghana every week?", options: ["*About fifteen million", "About fifteen thousand", "About fifty"] },
+      { q: "How many old clothes arrive in Ghana every week?", options: ["*Millions", "About fifty", "None"] },
       { q: "What is on some beaches?", options: ["*Mountains of clothes", "Big ships", "Clothes shops"] },
       { q: "Who cleans the beaches?", options: ["*Volunteers", "Lena", "Tourists"] },
       { q: "Which is slow fashion?", options: ["*Swapping clothes with friends", "Buying a new T-shirt every week", "Wearing clothes two times"] }
@@ -4599,9 +4599,9 @@ What can we do? Buy fewer clothes. Buy good clothes and wear them a lot. Swap cl
 
 Fast fashion has a big problem. Today, the world makes about twice as many clothes as in the year 2000. Many of them contain plastic. People wear them a few times, and then they throw them away or give them away.
 
-A lot of old clothes from Europe and the USA go to Ghana, in West Africa. About fifteen million pieces arrive there every week. Traders at the huge Kantamanto market in Accra sell many of them. But about forty per cent are rubbish. Some end up in the sea, and the waves bring them back to the beaches. In the sand, the old clothes look like long tentacles.
+A lot of old clothes from Europe and the USA go to Ghana, in West Africa. Millions of pieces arrive there every week. Traders at the huge Kantamanto market in Accra sell many of them. But up to forty per cent are rubbish. Some end up in the sea, and the waves bring them back to the beaches. On some beaches, old clothes are tangled together in the sand.
 
-In 2024, a group of volunteers spent four hours on a beach in Accra. They collected twenty tonnes of rubbish!
+Volunteers clean the beaches, but the clothes keep coming back.
 
 Last month, our class decided to try slow fashion. We organised a clothes swap at school. Everybody brought clothes they didn't wear any more. I took home a great jacket, and it was free!
 
@@ -4614,7 +4614,7 @@ How many clothes do you really need?`,
       { q: "Where is Kantamanto market?", options: ["*In Accra, Ghana", "In London", "In the USA"] },
       { q: "How much of the clothing in Ghana is rubbish?", options: ["*About forty per cent", "About four per cent", "All of it"] },
       { q: "How do old clothes come back to the beaches?", options: ["*The waves bring them back.", "Tourists leave them there.", "Ships bring them."] },
-      { q: "What did the volunteers collect in four hours?", options: ["*Twenty tonnes of rubbish", "Twenty old jackets", "Two tonnes of fish"] },
+      { q: "What happens after volunteers clean the beaches?", options: ["*The clothes keep coming back.", "The beaches stay clean for ever.", "The clothes go back to Europe."] },
       { q: "What did the writer's class organise?", options: ["*A clothes swap", "A fashion show", "A beach clean"] },
       { q: "How much did the writer's new jacket cost?", options: ["*Nothing", "Five euros", "Twenty euros"] }
     ],
@@ -4625,14 +4625,14 @@ How many clothes do you really need?`,
       ["trader", "a person who buys and sells things"],
       ["huge", "very big"],
       ["end up", "finally be in a place"],
-      ["tentacle", "a long, thin arm of an animal like an octopus"],
+      ["tangled", "twisted together in an untidy way"],
       ["organise", "plan and prepare something"]
     ],
     gaps: [
       "New styles [come](come) into the shops every week.",
       "People [throw](throw) clothes away after a few weeks.",
       "Traders [sell](sell) many of the old clothes.",
-      "In 2024, the volunteers [collected](collect) twenty tonnes of rubbish.",
+      "Volunteers [clean](clean) the beaches.",
       "Our class [organised](organise) a clothes swap.",
       "Everybody [brought](bring) old clothes.",
       "Slow fashion clothes are often [better](good) than fast fashion clothes.",
@@ -4650,26 +4650,26 @@ How many clothes do you really need?`,
     topic: "Environment",
     grammar: ["Present Perfect", "Passive", "Conditionals", "Countability"],
     intro: "Your old T-shirt may travel further than you have. Where do unwanted clothes really go?",
-    text: `Have you ever bought a T-shirt, worn it twice and then forgotten about it? You're not alone. Over the last twenty-five years, the amount of clothing produced around the world has roughly doubled, while the time we keep each item has fallen. This is the world of fast fashion: cheap clothes, new collections every few weeks and a constant feeling that we need something new.
+    text: `Have you ever bought a T-shirt, worn it twice and then forgotten about it? You're not alone. Since 2000, the amount of clothing produced around the world has roughly doubled, while the time we keep each item has fallen. This is the world of fast fashion: cheap clothes, new collections every few weeks and a constant feeling that we need something new.
 
-But what happens to the clothes we no longer want? Many people put them in donation bins, believing they'll go to someone in need. Some of them do, but huge numbers are sold abroad. One of the biggest destinations is Ghana, in West Africa. According to the Or Foundation, a charity in Accra, around fifteen million second-hand garments arrive there every week.
+But what happens to the clothes we no longer want? Many people put them in donation bins, believing they'll go to someone in need. Some of them do, but huge numbers are sold abroad. One of the biggest destinations is Ghana, in West Africa. Millions of second-hand garments arrive there every week.
 
-Most of them end up at Kantamanto, one of the largest second-hand clothing markets in the world, where about thirty thousand people buy, repair and resell clothes. Traders buy large bales without knowing exactly what's inside. Unfortunately, about forty per cent of what arrives is too damaged or too poor in quality to sell. It's thrown away, and much of it ends up on open dumps or in the ocean.
+Most of them end up at Kantamanto, one of the largest second-hand clothing markets in the world, where about thirty thousand people buy, repair and resell clothes. Traders buy large bales without knowing exactly what's inside. Unfortunately, up to forty per cent of what arrives is too damaged or too poor in quality to sell. It's thrown away, and much of it ends up on open dumps or in the ocean.
 
-The result can be seen on Accra's beaches, where long 'tentacles' of tangled clothes are buried in the sand. Volunteers have organised beach cleans to tackle the problem. During one recent clean, a group collected twenty tonnes of waste in just four hours. Fish and turtles are affected too: local fishermen say they have to go further out to sea to find fish.
+The result can be seen on Accra's beaches, where tangled clothes are buried in the sand. Volunteers have organised beach cleans to tackle the problem, but the clothes keep coming back. Fishermen are affected too: they say their nets now catch old clothes as well as fish.
 
 So what's the alternative? Slow fashion means buying less, choosing better quality and making clothes last. If everyone wore their clothes for twice as long, the waste would be dramatically reduced. Before you buy something, try the '30 wears test': ask yourself whether you'll really wear it at least thirty times. Repair what you can, swap with friends and shop second-hand.
 
 Next time you're tempted by a bargain, remember that cheap clothes often have a very expensive journey.`,
     questions: [
-      { q: "What has happened to clothing production over the last twenty-five years?", options: ["*It has roughly doubled.", "It has fallen.", "It has stayed the same."] },
+      { q: "What has happened to clothing production since 2000?", options: ["*It has roughly doubled.", "It has fallen.", "It has stayed the same."] },
       { q: "What do many people believe about donation bins?", options: ["*The clothes will go to people in need.", "The clothes will be burned.", "The clothes will be sold in fashion shops."] },
-      { q: "What is the Or Foundation?", options: ["*A charity in Accra", "A fashion company", "A clothes shop in Europe"] },
+      { q: "Where do most of the clothes sent to Ghana end up?", options: ["*At Kantamanto market", "In shops in Europe", "In museums"] },
       { q: "What happens at Kantamanto?", options: ["*People buy, repair and resell second-hand clothes.", "New clothes are made.", "Clothes are burned."] },
       { q: "Why is buying a bale risky for traders?", options: ["*They don't know exactly what's inside.", "Bales are very heavy.", "Bales are only sold at night."] },
       { q: "What happens to the forty per cent of clothes that can't be sold?", options: ["*They are thrown away.", "They are sent back to Europe.", "They are given to schools."] },
-      { q: "What can be seen on Accra's beaches?", options: ["*Long tentacles of clothes in the sand", "New clothes shops", "Fashion shows"] },
-      { q: "How have local fishermen been affected?", options: ["*They have to go further out to sea.", "They catch more fish.", "They have stopped fishing."] },
+      { q: "What can be seen on Accra's beaches?", options: ["*Tangled clothes buried in the sand", "New clothes shops", "Fashion shows"] },
+      { q: "How have local fishermen been affected?", options: ["*Their nets catch old clothes as well as fish.", "They catch more fish.", "They have stopped fishing."] },
       { q: "What is the '30 wears test'?", options: ["*Asking if you'll wear something at least thirty times", "Wearing new clothes thirty times a month", "Washing clothes thirty times"] },
       { q: "What does the last sentence mean?", options: ["*Cheap clothes can have a high cost for the environment.", "Cheap clothes are expensive to post.", "You should travel to buy clothes."] }
     ],
@@ -4686,7 +4686,7 @@ Next time you're tempted by a bargain, remember that cheap clothes often have a 
     gaps: [
       "[Have you ever bought](you / ever / buy) a T-shirt and forgotten about it?",
       "The amount of clothing [has roughly doubled](roughly / double).",
-      "Fifteen million garments [are sent](send) to Ghana every week.",
+      "Millions of garments [are sent](send) to Ghana every week.",
       "About forty per cent of the clothes [are thrown](throw) away.",
       "Volunteers [have organised/'ve organised](organise) beach cleans.",
       "If everyone [wore](wear) their clothes for longer, there would be less waste.",
@@ -4705,15 +4705,15 @@ Next time you're tempted by a bargain, remember that cheap clothes often have a 
     topic: "Environment",
     grammar: ["Passive", "Present Perfect", "Conditionals", "Articles"],
     intro: "Who is responsible for the mountains of clothing on West Africa's beaches?",
-    text: `Walk along certain stretches of beach in Accra, Ghana's capital, and you may find yourself stepping over what look like enormous grey ropes half buried in the sand. Look closer and you'll realise they are clothes: jeans, jumpers and sports shirts, twisted together by the tide into tangled 'tentacles' metres long. Many still carry the labels of well-known European and American high-street brands.
+    text: `Walk along certain stretches of beach in Accra, Ghana's capital, and you may find yourself stepping over what look like enormous grey ropes half buried in the sand. Look closer and you'll realise they are clothes: jeans, jumpers and sports shirts, twisted together by the tide into long, tangled ropes. Many still carry the labels of well-known European and American high-street brands.
 
-How did they get there? The story begins in our wardrobes. Over the past two decades, global clothing production has roughly doubled, driven by brands that release new styles every few weeks at prices so low that clothes have almost become disposable. When we tire of them, many of us drop them into donation bins with a clear conscience. A fraction are resold locally, but a large proportion are compressed into bales and shipped abroad.
+How did they get there? The story begins in our wardrobes. Since 2000, global clothing production has roughly doubled, driven by brands that release new styles every few weeks at prices so low that clothes have almost become disposable. When we tire of them, many of us drop them into donation bins with a clear conscience. A fraction are resold locally, but a large proportion are compressed into bales and shipped abroad.
 
-Ghana is one of the world's biggest importers of second-hand clothing. Around fifteen million garments arrive every week, most of them destined for Kantamanto market in Accra, where some thirty thousand people make a living by sorting, repairing, restyling and reselling them. It is, in many ways, a remarkable example of a circular economy. The problem is volume. Because traders buy bales unseen, they have no control over quality, and roughly forty per cent of what they receive cannot be sold. Much of it is dumped, burned or washed by heavy rain into gutters and out to sea, only to be washed back onto the shore.
+Ghana imports huge quantities of second-hand clothing. Millions of garments arrive every week, most of them destined for Kantamanto market in Accra, where some thirty thousand people make a living by sorting, repairing, restyling and reselling them. It is, in many ways, a remarkable example of a circular economy. The problem is volume. Because traders buy bales unseen, they have no control over quality, and up to forty per cent of what they receive cannot be sold. Much of it is dumped, burned or washed by heavy rain into gutters and out to sea, only to be washed back onto the shore.
 
-Environmental groups have also raised concerns about what the clothes are made of. A 2024 Greenpeace investigation found that the vast majority of garments it sampled at dumpsites contained synthetic fibres, essentially plastic, which can take centuries to break down.
+Environmental groups have also raised concerns about what the clothes are made of. A 2024 Greenpeace investigation found that almost nine in ten of the garments it tested at dumpsites contained synthetic fibres, essentially plastic, which can take centuries to break down.
 
-Beach cleans by local volunteers have removed tonnes of textiles, but campaigners point out that cleaning up only treats the symptoms. The Or Foundation, a charity based in Accra, argues that brands should take financial responsibility for what happens to their products at the end of their life, a principle known as extended producer responsibility. Had such rules been introduced twenty years ago, the beaches of Accra might look very different today.
+Beach cleans by local volunteers have removed tonnes of textiles, but campaigners point out that cleaning up only treats the symptoms. Campaigners argue that brands should take financial responsibility for what happens to their products at the end of their life, a principle known as extended producer responsibility. Had such rules been introduced twenty years ago, the beaches of Accra might look very different today.
 
 None of this means that donating clothes is wrong, or that second-hand trade should stop. But it does suggest that the most effective solution starts long before the donation bin, at the moment we decide whether to buy something at all. Slow fashion is less about what you wear than about how long you wear it.`,
     questions: [
@@ -4883,7 +4883,7 @@ So which new jobs might appear? Here are a few ideas. Some already exist; others
 
 An AI trainer teaches computer programs to give better, fairer answers. A drone traffic controller makes sure that thousands of delivery drones don't crash into each other above our cities. A digital detox coach helps people who can't put their phones down. And a climate adapter might help towns get ready for floods and heatwaves by planting trees and redesigning streets.
 
-What skills will you need? Interestingly, the most useful ones aren't technical. Employers say they will be looking for creative thinking, curiosity, flexibility and the ability to work well with others: things that machines still find hard.
+What skills will you need? Interestingly, the most useful ones aren't technical. Employers say they will be looking for creative thinking, resilience, flexibility and the ability to work well with others: things that machines still find hard.
 
 If you could design your dream job of the future, what would it be? Whatever you choose, remember that many of the jobs you'll do one day haven't been invented yet.`,
     questions: [
@@ -5095,11 +5095,11 @@ At home in the Czech Republic, Tereza's family doesn't celebrate Halloween in th
     intro: "From Celtic fires to carved turnips and American pumpkins: the long story of 31 October.",
     text: `Every year on 31 October, millions of children around the world put on scary costumes and go out in the dark to collect sweets. But have you ever wondered where Halloween comes from? Its story is much older than you might think.
 
-About two thousand years ago, the Celts, who lived in what is now Ireland, Scotland and parts of France, celebrated a festival called Samhain. It marked the end of the harvest and the start of the dark, cold half of the year. The Celts believed that on this one night, the wall between the world of the living and the world of the dead became thin, and ghosts could walk the earth. To protect themselves, they lit huge fires and wore masks, so that the spirits wouldn't recognise them.
+Long ago, the Celts, who lived in what is now Ireland and Britain, celebrated a festival called Samhain. It marked the end of the harvest and the start of the dark, cold half of the year. The Celts believed that on this one night, the wall between the world of the living and the world of the dead became thin, and ghosts could walk the earth. To protect themselves, they lit huge fires and wore masks, so that the spirits wouldn't recognise them.
 
 Centuries later, the Christian church made 1 November All Saints' Day, also called All Hallows' Day. The evening before became All Hallows' Eve, which was later shortened to Halloween.
 
-In Ireland and Scotland, children went 'guising'. They dressed up and visited their neighbours, but they had to sing a song or tell a joke before they got any food. They also carved scary faces into turnips and put candles inside. When large numbers of Irish and Scottish people moved to America in the 19th century, they took these traditions with them. There, they discovered pumpkins, which were bigger and much easier to carve. By the 1950s, 'trick or treat' had become a normal part of American childhood.
+In Ireland and Scotland, children went 'guising'. They dressed up and visited their neighbours, but they had to sing a song or tell a joke before they got any food. They also carved scary faces into turnips and put candles inside. When large numbers of Irish people moved to America in the 19th century, they took these traditions with them. Later, people started to use pumpkins, which are bigger and much easier to carve. In the 20th century, Halloween became one of the biggest holidays in the USA, especially for children.
 
 Thanks to films and TV, Halloween has now spread to many other countries, including the Czech Republic, where it is especially popular with young people. Not everyone is a fan, though. Some people say it has become just another way for shops to make money. Others prefer the quieter Czech tradition of Dušičky on 2 November, when families visit cemeteries and light candles for their relatives.
 
@@ -5131,7 +5131,7 @@ If you could choose, which would you prefer: a spooky party or a calm evening of
       "The Celts [believed](believe) that ghosts could walk the earth.",
       "They wore masks so that the spirits [wouldn't recognise/would not recognise](not recognise) them.",
       "All Hallows' Eve [was shortened](shorten) to Halloween.",
-      "By the 1950s, trick or treat [had become/'d become](become) a normal part of childhood.",
+      "In the 20th century, Halloween [became](become) one of the biggest holidays in the USA.",
       "Halloween [has spread/'s spread](spread) to many other countries.",
       "Pumpkins are much [easier](easy) to carve than turnips.",
       "If you [could](can) choose, which would you prefer?",
@@ -5154,14 +5154,14 @@ Part of the answer lies in what happens inside our bodies. When we sense a threa
 
 Researchers at the Recreational Fear Lab at Aarhus University in Denmark have spent years studying this effect, partly by wiring up visitors to a haunted house. They discovered that there is a 'sweet spot': if an experience isn't scary enough, it's boring, but if it's too frightening, people stop enjoying it. The most fun comes from being scared just enough.
 
-There may be benefits beyond the thrill. Some psychologists believe that safe fear works like a rehearsal, letting us practise staying calm under pressure. One study carried out during the coronavirus pandemic even suggested that fans of horror films had coped with the stress slightly better than other people, perhaps because they had had plenty of practice at facing their fears from the safety of the sofa.
+There may be benefits beyond the thrill. Some psychologists believe that safe fear works like a rehearsal, letting us practise staying calm under pressure. One study carried out during the coronavirus pandemic even suggested that fans of horror films felt less stressed than other people, perhaps because they had had plenty of practice at facing their fears from the safety of the sofa.
 
-Being scared together also seems to bring people closer. Anyone who has screamed and then laughed with friends on a ghost train knows the feeling. The American sociologist Margee Kerr, who has studied visitors to haunted attractions, found that many of them left feeling more confident and in a better mood than when they had arrived.
+Being scared together also seems to bring people closer. Anyone who has screamed and then laughed with friends on a ghost train knows the feeling. The American sociologist Margee Kerr, who has studied visitors to haunted attractions, found that about half of them left in a better mood than when they had arrived.
 
 Of course, not everyone enjoys fear, and that's perfectly normal. Our sweet spot depends on personality, age and past experience. But if you find yourself hiding behind a cushion this Halloween, unable to look away from the screen, you can reassure yourself that your brain knows exactly what it's doing.`,
     questions: [
       { q: "Why does the writer say that the popularity of horror 'makes no sense' at first?", options: ["*Fear developed to help us avoid danger.", "Horror films are usually badly made.", "Haunted houses are too expensive."] },
-      { q: "According to Kerr's research, how did many visitors feel after a haunted attraction?", options: ["*More confident and in a better mood", "Exhausted and anxious", "Bored and disappointed"] },
+      { q: "According to Kerr's research, how did about half of the visitors feel after a haunted attraction?", options: ["*In a better mood", "Exhausted and anxious", "Bored and disappointed"] },
       { q: "What is the role of the amygdala?", options: ["*It detects danger and starts the body's reaction.", "It helps us remember films.", "It controls our breathing all the time."] },
       { q: "What happens when the thinking part of the brain realises the danger isn't real?", options: ["*The fear changes into excitement and relief.", "The fear becomes stronger.", "We immediately fall asleep."] },
       { q: "How did the Aarhus researchers study visitors?", options: ["*They connected them to equipment inside a haunted house.", "They interviewed them years later.", "They showed them photos in a lab."] },
@@ -5263,7 +5263,7 @@ K-pop started in South Korea in the 1990s. Music companies looked for talented t
 
 In 2012, a funny song called "Gangnam Style" by the singer PSY became a big hit. It was the first video on YouTube with one billion views! Suddenly, people everywhere knew K-pop.
 
-Then came BTS. This boy band started in 2013. In 2018, they gave a speech at the United Nations in New York. They told young people, "Love yourself." In 2020, their song "Dynamite" was number one in the USA. They were the first Korean group with a number one song there.
+Then came BTS. This boy band started in 2013. In 2020, their song "Dynamite" was number one in the USA. They were the first Korean group with a number one song there.
 
 In 2025, the animated film "KPop Demon Hunters" was a huge hit on Netflix. It's about a K-pop girl group. Its songs went to the top of the charts too.
 
@@ -5273,8 +5273,8 @@ Today, millions of fans learn Korean, eat Korean food and copy K-pop dances. My 
       { q: "What did music companies teach the teenagers?", options: ["*Singing, dancing and languages", "Maths and science", "Cooking"] },
       { q: "What was special about 'Gangnam Style'?", options: ["*It was the first YouTube video with one billion views.", "It was the first Korean song.", "It was a sad song."] },
       { q: "When did BTS start?", options: ["*In 2013", "In 2018", "In 2020"] },
-      { q: "Where did BTS give a speech?", options: ["*At the United Nations", "At a school in Seoul", "On Netflix"] },
-      { q: "What did BTS tell young people?", options: ["*Love yourself.", "Learn Korean.", "Dance every day."] },
+      { q: "What happened in 2020?", options: ["*BTS had a number one song in the USA.", "BTS started.", "Gangnam Style came out."] },
+      { q: "What did 'Gangnam Style' do first?", options: ["*It got one billion views on YouTube.", "It won a film prize.", "It was number one in Korea only."] },
       { q: "What happened with 'Dynamite' in 2020?", options: ["*It was number one in the USA.", "It was a film.", "It was BTS's first song."] },
       { q: "What is 'KPop Demon Hunters'?", options: ["*An animated film", "A boy band", "A dance school"] },
       { q: "Which is NOT something fans do?", options: ["*Move to Korea", "Learn Korean", "Copy K-pop dances"] },
@@ -5286,7 +5286,7 @@ Today, millions of fans learn Korean, eat Korean food and copy K-pop dances. My 
       ["hit", "a very successful song or film"],
       ["view", "one time that someone watches a video"],
       ["band", "a music group"],
-      ["speech", "a talk to a group of people"],
+      ["chart", "a list of the most popular songs"],
       ["charts", "lists of the most popular songs every week"],
       ["copy", "do the same thing as someone else"]
     ],
@@ -5294,7 +5294,7 @@ Today, millions of fans learn Korean, eat Korean food and copy K-pop dances. My 
       "K-pop [started](start) in the 1990s.",
       "Music companies [trained](train) teenagers for years.",
       "In 2012, \"Gangnam Style\" [became](become) a big hit.",
-      "In 2018, BTS [gave](give) a speech at the United Nations.",
+      "In 2020, \"Dynamite\" [was](be) number one in the USA.",
       "K-pop is one of [the most popular](popular) kinds of music in the world.",
       "Millions of fans [learn](learn) Korean.",
       "My sister [watches](watch) dance videos every day.",
@@ -5314,11 +5314,11 @@ Today, millions of fans learn Korean, eat Korean food and copy K-pop dances. My 
     intro: "Years of training, perfect dances and a worldwide army of fans: how K-pop conquered the world.",
     text: `If you had told someone in Europe in the 1990s that Korean pop songs would one day top the charts in London and Los Angeles, they would probably have laughed. Yet K-pop has become one of the most successful cultural exports of the twenty-first century.
 
-The secret lies partly in the way K-pop stars are made. Big entertainment companies hold auditions for talented children and teenagers, some as young as eleven or twelve. Those who are chosen become 'trainees'. For several years, often while they're still at school, they take daily lessons in singing, dancing, acting and foreign languages. Only a small number of trainees ever make their debut in a group. When they do, they've usually been preparing for years, which explains the extraordinary precision of their dance routines.
+The secret lies partly in the way K-pop stars are made. Big entertainment companies hold auditions for talented children and teenagers. Those who are chosen become 'trainees'. For several years, often while they're still at school, they take daily lessons in singing, dancing, acting and foreign languages. Only a small number of trainees ever make their debut in a group. When they do, they've usually been preparing for years, which explains the extraordinary precision of their dance routines.
 
-The internet has also played a huge role. In 2012, PSY's 'Gangnam Style' became the first video on YouTube to be watched a billion times. A few years later, BTS used social media to talk directly to fans around the world, sharing behind-the-scenes videos and messages. Their fans, known as ARMY, have organised charity campaigns and translated lyrics into dozens of languages. In 2018, BTS were invited to speak at the United Nations, and in 2020, their song 'Dynamite' became the first by a Korean group to reach number one in the US charts.
+The internet has also played a huge role. In 2012, PSY's 'Gangnam Style' became the first video on YouTube to be watched a billion times. A few years later, BTS used social media to talk directly to fans around the world, sharing behind-the-scenes videos and messages. Their fans are known as ARMY. In 2020, their song 'Dynamite' became the first by a Korean group to reach number one in the US charts.
 
-The 'Korean wave', as it's sometimes called, has spread far beyond music. Korean TV dramas, films, food and beauty products have become hugely popular, and Korean is now one of the fastest-growing languages on learning apps. In 2025, the animated film 'KPop Demon Hunters' became one of the most-watched films ever on Netflix.
+The 'Korean wave', as it's sometimes called, has spread far beyond music. Korean TV dramas, films, food and beauty products have become hugely popular. In 2025, the animated film 'KPop Demon Hunters' became one of the most-watched films ever on Netflix.
 
 Not everything about the industry is glamorous, though. Trainees often work extremely long hours, and stars face pressure to look perfect and behave perfectly in public. Some have spoken openly about stress and exhaustion, and fans increasingly ask companies to treat young performers better.
 
@@ -5330,7 +5330,7 @@ Whether you love it or not, K-pop has shown that global pop culture no longer ha
       { q: "Why are K-pop dance routines so precise?", options: ["*Performers have prepared for years.", "Computers control the dancers.", "The dances are very easy."] },
       { q: "What record did 'Gangnam Style' set?", options: ["*The first YouTube video watched a billion times", "The best-selling album ever", "The longest music video"] },
       { q: "How did BTS use social media?", options: ["*To talk directly to fans around the world", "To sell tickets only", "To advertise phones"] },
-      { q: "What have ARMY fans done?", options: ["*Organised charity campaigns and translated lyrics", "Started their own band", "Built a theatre"] },
+      { q: "What are BTS fans called?", options: ["*ARMY", "The Wave", "Demon Hunters"] },
       { q: "What is the 'Korean wave'?", options: ["*The spread of Korean culture around the world", "A dance move", "A type of weather in Korea"] },
       { q: "What problem in the industry does the text mention?", options: ["*Pressure, stress and long working hours", "Low ticket prices", "Too few fans"] },
       { q: "What has K-pop shown, according to the writer?", options: ["*Global pop culture can come from outside the English-speaking world.", "Only Korean music is good.", "English songs are no longer popular."] }
@@ -5349,11 +5349,11 @@ Whether you love it or not, K-pop has shown that global pop culture no longer ha
       "K-pop [has become/'s become](become) one of the most successful cultural exports.",
       "Those who [are chosen](choose) become trainees.",
       "When they debut, they [have usually been preparing/'ve usually been preparing](usually / prepare) for years.",
-      "In 2018, BTS [were invited](invite) to speak at the United Nations.",
+      "Korean TV dramas [have become/'ve become](become) hugely popular.",
       "If you [had told/'d told](tell) someone in the 1990s, they would have laughed.",
       "If I [could](can) meet any K-pop star, I'd ask about their training.",
       "Some stars [have spoken/'ve spoken](speak) openly about stress.",
-      "Korean is one of [the fastest-growing](fast-growing) languages on learning apps.",
+      "Trainees often [work](work) extremely long hours.",
       "Only a [few](few / little) trainees ever make their debut."
     ],
     writing: "Write a review (100 to 130 words) of a song or music video you like. Describe it, say what makes it special and who you would recommend it to."
@@ -5371,7 +5371,7 @@ Whether you love it or not, K-pop has shown that global pop culture no longer ha
 
 K-pop's success rests on a highly organised system. Entertainment companies scout talented young people, sometimes barely into their teens, and put them through years of intensive training in singing, dancing, languages and media skills. Only a fraction of these trainees ever debut. Those who do are launched as carefully designed groups, each with distinct roles, a recognisable visual style and choreography rehearsed until it is flawless. The result is a product of remarkable consistency and polish.
 
-Technology did the rest. K-pop arrived just as YouTube and social media were dissolving the old barriers of geography and language. PSY's 'Gangnam Style' became, in 2012, the first video to pass a billion views, but it was BTS who demonstrated the industry's long-term potential. By sharing seemingly unfiltered glimpses of their lives and engaging directly with fans, they built an intensely loyal global following known as ARMY. Fans translate lyrics within hours of a release, organise mass streaming campaigns and raise money for charity in their idols' names. In 2020, 'Dynamite' became the first song by a Korean act to top the US Billboard Hot 100, and in 2025 the animated Netflix film 'KPop Demon Hunters' carried the genre's sound to an even wider audience.
+Technology did the rest. K-pop arrived just as YouTube and social media were dissolving the old barriers of geography and language. PSY's 'Gangnam Style' became, in 2012, the first video to pass a billion views, but it was BTS who demonstrated the industry's long-term potential. By sharing seemingly unfiltered glimpses of their lives and engaging directly with fans, they built an intensely loyal global following known as ARMY. In 2020, 'Dynamite' became the first song by a Korean act to top the US Billboard Hot 100, and in 2025 the animated Netflix film 'KPop Demon Hunters' carried the genre's sound to an even wider audience.
 
 Yet the industry has faced growing criticism. Former trainees have described punishing schedules, strict diets and contracts that once lasted more than a decade. Performers are expected to maintain a flawless public image, and online abuse can be relentless. After many public debates, regulations have been tightened, and contracts are now limited in length. Many fans argue that had these protections been introduced earlier, much suffering might have been avoided.
 
@@ -5384,7 +5384,7 @@ What K-pop ultimately reveals is that cultural influence no longer flows in only
       { q: "What qualities does the writer say K-pop groups have?", options: ["*Consistency and polish", "Spontaneity and chaos", "Simplicity and silence"] },
       { q: "How did technology help K-pop?", options: ["*It removed barriers of geography and language.", "It made music cheaper to record.", "It replaced the singers."] },
       { q: "How did BTS build their following?", options: ["*By sharing their lives and engaging directly with fans", "By refusing interviews", "By singing only in English"] },
-      { q: "Which is NOT mentioned as something ARMY fans do?", options: ["*Write songs for BTS", "Translate lyrics", "Raise money for charity"] },
+      { q: "When did 'Dynamite' top the US Billboard Hot 100?", options: ["*In 2020", "In 2012", "In 2025"] },
       { q: "What criticism have former trainees made?", options: ["*Punishing schedules, strict diets and long contracts", "Not enough training", "Too much free time"] },
       { q: "What has changed in the industry recently?", options: ["*Regulations have been tightened and contracts limited.", "Trainees no longer exist.", "All groups have been closed."] },
       { q: "What does K-pop reveal about cultural influence?", options: ["*It no longer flows in only one direction.", "It only comes from the USA.", "It is controlled by governments."] },
@@ -5757,7 +5757,7 @@ What makes you happy?`,
     intro: "Lottery winners, new trainers and five-dollar experiments: what science says about money and happiness.",
     text: `If you won a million euros tomorrow, would you be happier? Most people say yes without thinking. But psychologists who have studied the question have found that the answer is more complicated.
 
-In a famous study from 1978, researchers interviewed people who had won large sums in the lottery and compared them with people who hadn't. A year or so later, the winners weren't much happier than anyone else. Even more surprisingly, they took less pleasure in everyday things, like chatting with friends or eating breakfast.
+In a famous study from 1978, researchers interviewed people who had won large sums in the lottery and compared them with people who hadn't. The winners weren't much happier than anyone else. Even more surprisingly, they took less pleasure in everyday things, like chatting with friends or eating breakfast.
 
 The reason is something psychologists call 'hedonic adaptation'. We get used to good things very quickly. When you buy new trainers, you feel great for a few days. Then they simply become your trainers, and you start wanting the next thing.
 
@@ -5812,15 +5812,14 @@ So next time you have some money to spend, ask yourself: will this still make me
     topic: "Life & Goals",
     grammar: ["Present Perfect", "Conditionals", "Passive", "Articles"],
     intro: "Does happiness stop rising at a certain income? How two rival studies found common ground.",
-    text: `For years, one of the most quoted findings in the science of happiness was a precise figure: seventy-five thousand dollars. In 2010, the Nobel Prize-winning psychologist Daniel Kahneman and the economist Angus Deaton analysed hundreds of thousands of responses from American adults and concluded that, while people's overall satisfaction with life kept rising with income, their day-to-day emotional well-being levelled off at around that annual income. Beyond it, extra money seemed to buy little extra joy.
+    text: `For years, one of the most quoted findings in the science of happiness was a precise figure: seventy-five thousand dollars. In 2010, the Nobel Prize-winning psychologist Daniel Kahneman and the economist Angus Deaton analysed survey answers from a very large number of American adults and concluded that, while people's overall satisfaction with life kept rising with income, their day-to-day emotional well-being levelled off at around that annual income. Beyond it, extra money seemed to buy little extra joy.
 
-The idea was immensely appealing. It suggested that once our basic needs were met, chasing a higher salary was largely pointless. Then, in 2021, a young researcher named Matthew Killingsworth challenged it. Using a smartphone app that asked tens of thousands of people how they felt at random moments of the day, he found no plateau at all: happiness continued to rise steadily with income, well beyond seventy-five thousand dollars.
+The idea was immensely appealing. It suggested that once our basic needs were met, chasing a higher salary was largely pointless. Then, in 2021, a young researcher named Matthew Killingsworth challenged it. Using a smartphone app that asked people how they felt at random moments of the day, he found no plateau at all: happiness continued to rise steadily with income, well beyond seventy-five thousand dollars.
 
-Rather than fighting it out in academic journals, the rivals did something unusual. Together with a third psychologist, Barbara Mellers, acting as a neutral referee, they reanalysed Killingsworth's data and published a joint paper in 2023. Their conclusion reconciled both positions. For most people, happiness does keep increasing with income. But for the least happy fifth of the population, it rises up to about a hundred thousand dollars and then stops, presumably because their unhappiness stems from problems, such as illness or loss, that money cannot fix.
+Rather than fighting it out in academic journals, the rivals did something unusual. Together with a third psychologist, Barbara Mellers, acting as a neutral referee, they reanalysed Killingsworth's data and published a joint paper in 2023. Their conclusion reconciled both positions. For most people, happiness does keep increasing with income. But for the least happy people, it rises up to about a hundred thousand dollars and then stops. Once they are well-off, more money no longer seems to help them.
 
-Other research has focused less on how much we earn than on how we spend it. Experiments have found that people who spend money on others report greater happiness than those who spend the same amount on themselves. Experiences tend to provide longer-lasting satisfaction than possessions, partly because they are shared and partly because they resist comparison: your holiday cannot easily be measured against your neighbour's in the way a car can. And there is growing evidence that using money to buy time, by paying to avoid tasks we hate, is linked with greater life satisfaction.
+Other research has focused less on how much we earn than on how we spend it. Experiments have found that people who spend money on others report greater happiness than those who spend the same amount on themselves. Experiences tend to make people happier than possessions. And there is growing evidence that using money to buy time, by paying to avoid tasks we hate, is linked with greater life satisfaction.
 
-Relative wealth matters too. Studies suggest that people often judge their income less by what it can buy than by how it compares with those around them, which may explain why rising national wealth does not always produce happier citizens.
 
 So can money buy happiness? Up to a point, and for most people, beyond it. But had Kahneman and Killingsworth simply dismissed each other's work, we might still believe in a magic number. Their collaboration offers a lesson of its own: sometimes the most satisfying answers come from people who are willing to admit they might be wrong.`,
     questions: [
@@ -5830,9 +5829,9 @@ So can money buy happiness? Up to a point, and for most people, beyond it. But h
       { q: "What did Killingsworth find in 2021?", options: ["*Happiness kept rising with income.", "Happiness stopped at $75,000.", "Happiness fell as income rose."] },
       { q: "What was unusual about how the rivals dealt with their disagreement?", options: ["*They worked together with a neutral referee.", "They took each other to court.", "They refused to discuss it."] },
       { q: "What did the 2023 joint paper conclude about most people?", options: ["*Their happiness keeps increasing with income.", "Their happiness stops at $100,000.", "Their happiness depends only on health."] },
-      { q: "What happens for the least happy fifth of people?", options: ["*Happiness stops rising at about $100,000.", "Happiness never rises.", "Happiness rises without limit."] },
+      { q: "What happens for the least happy people?", options: ["*Happiness stops rising at about $100,000.", "Happiness never rises.", "Happiness rises without limit."] },
       { q: "Why might money not help the least happy group beyond a point?", options: ["*Their unhappiness comes from problems money can't solve.", "They spend money badly.", "They don't earn enough."] },
-      { q: "Why do experiences 'resist comparison'?", options: ["*They are hard to measure against other people's.", "They are always more expensive.", "Nobody talks about them."] },
+      { q: "What tends to make people happier than possessions?", options: ["*Experiences", "Bigger cars", "Higher taxes"] },
       { q: "What does research say about 'buying time'?", options: ["*It is linked with greater life satisfaction.", "It makes people lazy.", "It has no effect."] },
       { q: "Why might richer countries not always have happier citizens?", options: ["*People compare their income with others around them.", "Rich countries have worse weather.", "Money loses value over time."] },
       { q: "What lesson does the writer draw from the collaboration?", options: ["*Good answers can come from admitting you might be wrong.", "Scientists should never work together.", "The magic number is still correct."] }
@@ -5923,7 +5922,7 @@ What about you? Do you want a school uniform?`,
     intro: "Yellow socks, sailor collars and a class vote: school uniforms around the world.",
     text: `In many countries, students wear school uniforms. In the UK, Ireland, Australia, Japan and India, most schools have one. In other countries, like the Czech Republic, Germany and France, students usually wear their own clothes.
 
-Uniforms are not new. Christ's Hospital, a school near London, opened in 1552. Its students still wear the same uniform today: a long blue coat, a white collar and bright yellow socks! A few years ago, the students voted about it. Most of them wanted to keep it.
+Uniforms are not new. Christ's Hospital, a school near London, opened in 1552. Its students still wear the same uniform today: a long blue coat, a white collar and bright yellow socks!
 
 In Japan, some girls wear sailor uniforms with a big collar. A navy uniform was the idea for this style about a hundred years ago. In India, uniforms are often bright colours, and every school has its own colour.
 
@@ -5934,7 +5933,7 @@ Last month, our English class had a debate about it. At the end, we voted. Twelv
       { q: "In which country do students usually NOT wear uniforms?", options: ["*Germany", "Japan", "Australia"] },
       { q: "When did Christ's Hospital open?", options: ["*In 1552", "In 1952", "In 1855"] },
       { q: "What colour are the socks at Christ's Hospital?", options: ["*Yellow", "Blue", "White"] },
-      { q: "What did the students at Christ's Hospital vote for?", options: ["*To keep the old uniform", "To stop wearing uniforms", "New red socks"] },
+      { q: "What do students at Christ's Hospital wear?", options: ["*A long blue coat and yellow socks", "A red jumper", "Their own clothes"] },
       { q: "Where did the idea for Japanese sailor uniforms come from?", options: ["*A navy uniform", "A football team", "A film"] },
       { q: "What is special about uniforms in India?", options: ["*They are often bright colours.", "They are always black.", "Students make them."] },
       { q: "Why do some people think uniforms are fair?", options: ["*Rich and poor students look the same.", "They are free.", "Teachers wear them too."] },
@@ -5955,7 +5954,7 @@ Last month, our English class had a debate about it. At the end, we voted. Twelv
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
       "Christ's Hospital [opened](open) in 1552.",
-      "The students [voted](vote) to keep their uniform.",
+      "The students still [wear](wear) the old uniform.",
       "Students in [the](a / the / –) UK usually wear uniforms.",
       "Students in [–](a / the / –) Germany usually wear their own clothes.",
       "Uniforms can be [more expensive](expensive) than normal clothes.",
@@ -6030,13 +6029,13 @@ If your school introduced a uniform tomorrow, how would you feel? And if you cou
     topic: "School & Learning",
     grammar: ["Passive", "Present Perfect", "Conditionals", "Articles"],
     intro: "Equality, identity and the price of a blazer: what the evidence says about uniforms.",
-    text: `At Christ's Hospital, a boarding school in the south of England, pupils still wear essentially the same outfit as they did in the sixteenth century: a long blue coat, knee breeches and bright yellow socks. When students were asked a few years ago whether they wanted to keep it, an overwhelming majority voted yes. It is an extreme example, but it illustrates something important: uniforms are rarely just about clothes. They are bound up with tradition, identity and ideas about what school is for.
+    text: `At Christ's Hospital, a boarding school in the south of England, pupils still wear a uniform whose story goes back to 1552: a long blue coat, knee breeches and bright yellow socks. It is an extreme example, but it illustrates something important: uniforms are rarely just about clothes. They are bound up with tradition, identity and ideas about what school is for.
 
 The case in favour rests largely on equality. In a uniform, the argument goes, the child whose family can afford designer trainers and the child whose family cannot are indistinguishable, which protects the latter from teasing and relieves everyone of the pressure to keep up with fashion. Head teachers also argue that uniforms set a purposeful tone, signalling that school is a place of work, much as a suit might in an office.
 
-Yet the evidence that uniforms actually change behaviour or results is surprisingly thin. A large study published in 2021, which followed thousands of American pupils, found no significant effect on behaviour, attendance or a range of social skills. If anything, pupils in uniform schools reported a slightly weaker sense of belonging. Researchers have suggested that any improvement seen after a school introduces a uniform is often the result of other changes introduced at the same time, such as new leadership or stricter rules.
+Yet the evidence that uniforms actually change behaviour or results is surprisingly thin. A large study published in 2021, which followed thousands of American pupils, found no significant effect on behaviour, attendance or a range of social skills. If anything, pupils in uniform schools reported a slightly weaker sense of belonging.
 
-Cost has become a particularly heated issue in Britain. Uniforms carrying a school logo, which can typically be bought from only one supplier, have been criticised for pushing up prices, and charities have warned that the expense places a real burden on low-income families. In response, legislation was passed in 2021 requiring schools in England to keep uniforms affordable, and limits on the number of branded items have since been introduced. Ironically, a measure designed to hide inequality had in some cases made it worse.
+Cost has become a particularly heated issue in Britain. Uniforms carrying a school logo, which can typically be bought from only one supplier, have been criticised for pushing up prices. In response, legislation was passed in 2021 requiring schools in England to keep uniforms affordable, and limits on the number of branded items have since been introduced. Ironically, a measure designed to hide inequality had in some cases made it worse.
 
 Meanwhile, debates about gender have prompted many schools to rethink rules that once required girls to wear skirts. Increasingly, uniform policies allow all pupils to choose between trousers and skirts, a change that would have been unthinkable a generation ago.
 
@@ -6047,7 +6046,7 @@ Perhaps the most sensible conclusion is that uniforms are neither the miracle th
       { q: "Why do head teachers compare uniforms to office suits?", options: ["*Both signal a serious place of work.", "Both are expensive.", "Both are uncomfortable."] },
       { q: "How does the writer describe the evidence for uniforms improving behaviour?", options: ["*Surprisingly weak", "Very strong", "Completely unknown"] },
       { q: "What did the 2021 study find about belonging?", options: ["*Pupils in uniform schools felt slightly less belonging.", "Uniforms greatly increased belonging.", "Belonging was not studied."] },
-      { q: "Why might schools seem to improve after introducing uniforms?", options: ["*Other changes are often made at the same time.", "Uniforms make students cleverer.", "Teachers give higher marks."] },
+      { q: "What did the 2021 study find about belonging?", options: ["*Pupils in uniform schools reported a slightly weaker sense of belonging.", "Uniforms made pupils feel much happier.", "Belonging was not measured."] },
       { q: "Why have logo uniforms been criticised in Britain?", options: ["*They push up prices because there is only one supplier.", "The logos are offensive.", "They wear out quickly."] },
       { q: "What did the 2021 legislation require?", options: ["*Schools must keep uniforms affordable.", "All schools must have uniforms.", "Uniforms must be blue."] },
       { q: "What is 'ironic' about expensive uniforms?", options: ["*A measure meant to hide inequality sometimes increased it.", "Rich families prefer cheap uniforms.", "Uniforms were invented by fashion designers."] },
@@ -6069,7 +6068,7 @@ Perhaps the most sensible conclusion is that uniforms are neither the miracle th
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "When students [were asked](ask) whether they wanted to keep it, most voted yes.",
+      "The uniform [was introduced](introduce) in 1552.",
       "Logo uniforms [have been criticised](criticise) for pushing up prices.",
       "Legislation [was passed](pass) in 2021.",
       "Limits on branded items [have since been introduced](since / introduce).",
@@ -6141,13 +6140,13 @@ Which job do you like?`,
     intro: "A day with a golf ball diver, and a few more jobs you never knew about.",
     text: `Last summer, I spent a day with Jake. Jake is a golf ball diver in Florida, in the USA.
 
-Golf players often hit their balls into lakes. They don't go in and get them. But Jake does! He puts on his diving clothes and goes into the dark water. He can't see anything, so he finds the balls with his hands. On a good day, he finds about three thousand balls. Then he cleans them and sells them again.
+Golf players often hit their balls into lakes. They don't go in and get them. But Jake does! He puts on his diving clothes and goes into the dark water. He can't see anything, so he finds the balls with his hands. Then he cleans the balls and sells them again.
 
-"It isn't an easy job," Jake told me. "The water is cold and dirty. And in Florida, there are sometimes alligators in the lakes!"
+"It isn't an easy job," Jake told me. "The water is cold and dirty, and I can't see anything!"
 
 Was he scared? "Sometimes," he laughed. "But I love my job. Every day is different, and I'm my own boss."
 
-There are many other unusual jobs. In Tokyo, train pushers help people get into very full trains in the morning. In China, panda nannies look after baby pandas. They feed them, play with them and clean their homes. And some holiday companies pay people to test water slides. They go down the slides all day and write reports!
+There are many other unusual jobs. In Tokyo, train pushers help people get into very full trains in the morning. In China, panda nannies look after baby pandas. And some holiday companies pay people to test water slides. They go down the slides all day and write reports!
 
 Right now, I'm writing a report too. It's about my day with Jake. My hands are still cold!
 
@@ -6156,9 +6155,9 @@ Which job is the best for you?`,
       { q: "Where does Jake work?", options: ["*In Florida", "In Tokyo", "In China"] },
       { q: "What does Jake look for?", options: ["*Golf balls", "Fish", "Old coins"] },
       { q: "How does Jake find the balls?", options: ["*With his hands", "With his eyes", "With a dog"] },
-      { q: "How many balls does he find on a good day?", options: ["*About three thousand", "About three hundred", "About thirty"] },
+      { q: "How does Jake feel about his job?", options: ["*He loves it.", "He hates it.", "He is bored."] },
       { q: "What does Jake do with the balls?", options: ["*He cleans them and sells them.", "He throws them away.", "He gives them to children."] },
-      { q: "Which is NOT a problem in Jake's job?", options: ["*The water is too hot.", "The water is cold.", "There are sometimes alligators."] },
+      { q: "Which is NOT a problem in Jake's job?", options: ["*The water is too hot.", "The water is cold.", "He can't see anything."] },
       { q: "Why does Jake love his job?", options: ["*Every day is different and he's his own boss.", "It's very easy.", "He works with his friends."] },
       { q: "What do train pushers do?", options: ["*They help people get into full trains.", "They drive trains.", "They clean trains."] },
       { q: "What do panda nannies do?", options: ["*They look after baby pandas.", "They sell toy pandas.", "They take photos for tourists."] },
@@ -6167,7 +6166,7 @@ Which job is the best for you?`,
     vocab: [
       ["diver", "a person who swims under water"],
       ["lake", "a big area of water with land all around it"],
-      ["alligator", "a big animal like a crocodile"],
+      ["dive", "go under water"],
       ["scared", "afraid"],
       ["boss", "the person who tells you what to do at work"],
       ["nanny", "a person who looks after children"],
@@ -6200,11 +6199,11 @@ Which job is the best for you?`,
 
 In London, for example, a few people earn money by standing in queues for others. Customers pay them to wait for concert tickets, limited-edition trainers or a table at a popular restaurant. Some professional queuers have earned around twenty pounds an hour, and they have learned to bring a folding chair, snacks and plenty of patience.
 
-Some unusual jobs are more serious than they sound. Snake milkers carefully hold venomous snakes and collect their venom, which is then used to make medicine for people who have been bitten. It's dangerous work, and many snake milkers have been bitten themselves at least once.
+Some unusual jobs are more serious than they sound. Snake milkers carefully hold venomous snakes and collect their venom, which is then used to make medicine for people who have been bitten. It's dangerous work.
 
 Other jobs need an excellent sense of taste or smell. Pet food tasters check that dog and cat food has the right smell and texture, although they usually spit it out rather than swallow it. Ice cream tasters protect their tongues so carefully that one American taster's taste buds were insured for a million dollars.
 
-Then there are the dream jobs. In 2014, a panda centre in China advertised for 'panda nannies' to look after the animals for a year: feeding them, playing with them and taking photos for the public. Thousands of people applied. Similarly, some hotels and mattress companies have paid people to test beds by sleeping in them.
+Then there are the dream jobs. In 2014, a panda centre in China advertised for a 'panda nanny' to look after young pandas for a year. More than a hundred thousand people applied. Similarly, some hotels and mattress companies have paid people to test beds by sleeping in them.
 
 So what do all these workers have in common? Most of them didn't plan their careers. They noticed an opportunity, tried something new and discovered that they were good at it.
 
@@ -6214,7 +6213,7 @@ If you had the chance, which of these jobs would you choose? And which would you
       { q: "What do professional queuers do?", options: ["*They wait in queues for other people.", "They organise concerts.", "They work in restaurants."] },
       { q: "What have queuers learned to bring?", options: ["*A folding chair, snacks and patience", "A tent and a sleeping bag", "Tickets and money"] },
       { q: "Why is snake venom collected?", options: ["*To make medicine for people who have been bitten", "To sell to zoos", "To feed other snakes"] },
-      { q: "What is true about many snake milkers?", options: ["*They have been bitten at least once.", "They are afraid of snakes.", "They work only at night."] },
+      { q: "What is true about snake milking?", options: ["*It is dangerous work.", "It is very easy.", "It is done only by children."] },
       { q: "What do pet food tasters check?", options: ["*The smell and texture of the food", "The price of the food", "How much animals eat"] },
       { q: "What do pet food tasters usually do with the food?", options: ["*They spit it out.", "They swallow it.", "They give it to their pets."] },
       { q: "What was insured for a million dollars?", options: ["*An ice cream taster's taste buds", "A panda", "A golden spoon"] },
@@ -6234,7 +6233,7 @@ If you had the chance, which of these jobs would you choose? And which would you
     gaps: [
       "Some queuers [have earned/'ve earned](earn) twenty pounds an hour.",
       "The venom [is used](use) to make medicine.",
-      "Many snake milkers [have been bitten/'ve been bitten](bite) at least once.",
+      "Snake venom [is used](use) to make medicine.",
       "In 2014, a panda centre [advertised](advertise) for panda nannies.",
       "If I [had](have) the chance, I would test water slides.",
       "I [wouldn't milk/would not milk](not milk) a snake, even if you paid me a fortune.",
@@ -6259,7 +6258,7 @@ Consider the films you watch. Many of the sounds in them weren't recorded on set
 
 Or think about the morning rush hour in Tokyo, where trains can be so crowded that railway staff, known as oshiya or 'pushers', have traditionally helped squeeze the last passengers inside so that the doors can close. Although they are less common today, the job reveals how a city of millions keeps moving.
 
-Some unusual jobs are surprisingly well paid. Golf ball divers, who search the muddy bottoms of golf-course lakes for lost balls, can collect thousands in a single day. The balls are cleaned and resold, and experienced divers can earn more than many office workers. The downside? Almost zero visibility, cold water and, in Florida, the occasional alligator.
+Some unusual jobs are surprisingly well paid. Golf ball divers search the muddy bottoms of golf-course lakes for lost balls, which are then cleaned and resold. The downside? You can hardly see anything in the muddy water.
 
 Meanwhile, off the coast of Newfoundland in Canada, iceberg wranglers use ships and enormous ropes to tow icebergs away from oil platforms. Others harvest chunks of ancient ice, which are melted and sold as some of the purest water in the world.
 
@@ -6268,13 +6267,13 @@ What lessons can we draw from these careers? First, jobs follow needs: wherever 
 So when someone asks what you want to be, it's fine not to know yet. The perfect job for you might be one you haven't even heard of.`,
     questions: [
       { q: "What point does the writer make in the first paragraph?", options: ["*There are many more kinds of jobs than most teenagers know about.", "Most teenagers want to be doctors.", "Careers advisers give bad advice on purpose."] },
-      { q: "Why might golf ball divers earn more than office workers?", options: ["*They can collect and resell thousands of balls a day.", "Golf clubs pay them a high salary.", "The job is dangerous, so the government pays extra."] },
+      { q: "What happens to the balls that golf ball divers find?", options: ["*They are cleaned and resold.", "They are thrown away.", "They are given to museums."] },
       { q: "When are many film sounds created?", options: ["*After the film has been shot", "Before the actors arrive", "During rehearsals"] },
       { q: "Who was Jack Foley?", options: ["*A pioneer of creating sound effects for films", "A famous Hollywood actor", "The inventor of the microphone"] },
       { q: "How do Foley artists imitate snow?", options: ["*By squeezing bags of cornflour", "By walking on gravel", "By freezing water in the studio"] },
       { q: "What does the writer say about a Foley artist's good work?", options: ["*The audience doesn't notice it.", "It wins prizes every year.", "It is always very loud."] },
       { q: "What is the job of the oshiya in Tokyo?", options: ["*Helping to push passengers into crowded trains", "Selling tickets at stations", "Driving trains in the rush hour"] },
-      { q: "Which is NOT mentioned as a difficulty for golf ball divers?", options: ["*Strong currents", "Poor visibility", "Alligators"] },
+      { q: "What is the main difficulty for golf ball divers?", options: ["*They can hardly see in the muddy water.", "Strong currents", "Hot water"] },
       { q: "Why do iceberg wranglers tow icebergs?", options: ["*To keep oil platforms safe", "To bring them to warmer countries", "To make films"] },
       { q: "What happens to the ancient ice that some people harvest?", options: ["*It is melted and sold as very pure water.", "It is sent to museums.", "It is used to cool oil platforms."] },
       { q: "What does 'stumbled into it' suggest about these workers?", options: ["*They found their job by chance.", "They had an accident at work.", "They planned their career carefully."] },
@@ -6306,6 +6305,2697 @@ So when someone asks what you want to be, it's fine not to know yet. The perfect
       "Iceberg water is one of [the purest](pure) waters in the world."
     ],
     writing: "Write an essay (150 to 200 words): 'The best job is not always the best-paid one.' Do you agree? Use examples from the text and include at least one third or mixed conditional."
+  },
+
+  {
+    id: "cinderella-a1",
+    audio: "audio/uk/cinderella-a1.mp3",
+    audioUS: "audio/us/cinderella-a1.mp3",
+    title: "Cinderella",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "A kind girl, a magic night and a glass shoe.",
+    text: `Once upon a time, there was a kind girl called Cinderella. She lived with her stepmother and two stepsisters. They were not nice to her. Cinderella cleaned the house and cooked every day.
+
+One day, there was a big party at the palace. The prince wanted to find a wife. The stepsisters went to the party, but Cinderella stayed at home. She was very sad.
+
+Then her fairy godmother came. "You can go to the party!" she said. With her magic, she made a beautiful dress, glass shoes and a golden coach. "Come home before midnight!"
+
+At the party, the prince danced with Cinderella all night. At midnight, she ran home. She lost one glass shoe.
+
+The prince looked for the girl with the shoe. The shoe was too small for the stepsisters, but it was perfect for Cinderella! The prince and Cinderella got married, and they lived happily ever after.`,
+    questions: [
+      { q: "Who did Cinderella live with?", options: ["*Her stepmother and two stepsisters", "Her grandma", "The prince"] },
+      { q: "What did Cinderella do every day?", options: ["*She cleaned and cooked.", "She danced.", "She went to school."] },
+      { q: "Why was there a party at the palace?", options: ["*The prince wanted to find a wife.", "It was the king's birthday.", "It was Christmas."] },
+      { q: "Who helped Cinderella?", options: ["*Her fairy godmother", "Her stepsisters", "The prince"] },
+      { q: "What did the fairy godmother make?", options: ["*A dress, glass shoes and a coach", "A cake", "A new house"] },
+      { q: "When did Cinderella have to come home?", options: ["*Before midnight", "In the morning", "At ten o'clock"] },
+      { q: "What did Cinderella lose?", options: ["*A glass shoe", "Her dress", "Her coach"] },
+      { q: "Who did the shoe fit?", options: ["*Cinderella", "The older stepsister", "The stepmother"] }
+    ],
+    vocab: [
+      ["stepmother", "the new wife of your father"],
+      ["palace", "a very big house where a king or queen lives"],
+      ["prince", "the son of a king or queen"],
+      ["fairy godmother", "a magic woman who helps a child in stories"],
+      ["coach", "a big carriage that horses pull"],
+      ["midnight", "twelve o'clock at night"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Cinderella [lived](live) with her stepmother.",
+      "She [cleaned](clean) the house every day.",
+      "[There was](there / be) a big party at the palace.",
+      "The fairy godmother [came](come) to help.",
+      "The prince [danced](dance) with Cinderella.",
+      "At midnight, Cinderella [ran](run) home.",
+      "The shoe [was](be) perfect for Cinderella."
+    ],
+    writing: "Write 4 to 6 sentences. You have a fairy godmother for one day. What do you ask for? Where do you go?"
+  },
+  {
+    id: "cinderella-a2",
+    audio: "audio/uk/cinderella-a2.mp3",
+    audioUS: "audio/us/cinderella-a2.mp3",
+    title: "Cinderella",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives", "Imperatives"],
+    intro: "Ashes, magic and a lost glass slipper: the classic story with a kind ending.",
+    text: `Once upon a time, a rich man lived with his kind daughter. One day, the man married again. His new wife had two daughters, and all three of them were proud and unkind. They gave the girl the hardest jobs in the house. She slept in the kitchen near the fire, and her clothes were always grey with ashes. So her stepsisters called her Cinderella.
+
+One day, a letter came from the palace. The king invited everybody to a ball, because the prince wanted to choose a wife. The stepsisters bought new dresses and talked about the prince all day. Cinderella helped them get ready. Then she sat alone by the fire and cried.
+
+Suddenly, a woman with a magic wand appeared. "I'm your fairy godmother," she said. "Bring me a pumpkin and six mice." She touched them with her wand, and the pumpkin became a golden coach. The mice became six white horses. Cinderella's old clothes became the most beautiful dress in the world, and on her feet there were two glass slippers. "Go and enjoy the ball," said the fairy. "But come back before midnight. After that, the magic stops!"
+
+At the palace, everybody looked at the beautiful girl. The prince danced only with her. But when the clock started to strike twelve, Cinderella ran out. On the stairs, she lost a glass slipper.
+
+The next day, the prince went from house to house with the slipper. The stepsisters tried it, but their feet were too big. Then Cinderella tried it, and it fitted perfectly.
+
+Cinderella married the prince. She was kind, so she forgave her stepsisters, and they all lived happily ever after.`,
+    questions: [
+      { q: "How did the stepmother and stepsisters treat Cinderella?", options: ["*They gave her the hardest jobs.", "They gave her presents.", "They took her to parties."] },
+      { q: "Why did they call her Cinderella?", options: ["*Her clothes were grey with ashes.", "It was her mother's name.", "She liked fire."] },
+      { q: "Why did the king invite everybody to a ball?", options: ["*The prince wanted to choose a wife.", "It was his birthday.", "He wanted to sell the palace."] },
+      { q: "What did Cinderella do before the ball?", options: ["*She helped her stepsisters get ready.", "She bought a new dress.", "She went to the palace."] },
+      { q: "What did the pumpkin become?", options: ["*A golden coach", "A horse", "A dress"] },
+      { q: "What did the mice become?", options: ["*Six white horses", "Six servants", "Six glass slippers"] },
+      { q: "What did the fairy say about midnight?", options: ["*The magic stops then.", "The ball starts then.", "The prince arrives then."] },
+      { q: "What happened when the clock started to strike twelve?", options: ["*Cinderella ran out and lost a slipper.", "The prince fell asleep.", "Cinderella danced with the king."] },
+      { q: "Why didn't the slipper fit the stepsisters?", options: ["*Their feet were too big.", "Their feet were too small.", "They didn't try it."] },
+      { q: "How did the story end for the stepsisters?", options: ["*Cinderella forgave them.", "They went to prison.", "They married the prince."] }
+    ],
+    vocab: [
+      ["proud", "thinking that you are better than other people"],
+      ["ashes", "the grey powder that is left after a fire"],
+      ["ball", "a big formal party with dancing"],
+      ["wand", "a small stick for doing magic"],
+      ["mice", "more than one mouse"],
+      ["slipper", "a light, soft shoe"],
+      ["strike", "(about a clock) ring to show the time"],
+      ["forgive", "stop being angry with someone"]
+    ],
+    gaps: [
+      "Cinderella [slept](sleep) in the kitchen near the fire.",
+      "Her stepsisters gave her [the hardest](hard) jobs.",
+      "The king [invited](invite) everybody to a ball.",
+      "\"[Bring](bring) me a pumpkin and six mice.\"",
+      "It was [the most beautiful](beautiful) dress in the world.",
+      "The prince [danced](dance) only with her.",
+      "On the stairs, she [lost](lose) a glass slipper.",
+      "Their feet were too [big](big / bigger).",
+      "Cinderella [forgave](forgive) her stepsisters."
+    ],
+    writing: "Imagine you are the prince. Write a short diary entry about the ball (50 to 80 words). What did you see? How did you feel? What did you find on the stairs?"
+  },
+  {
+    id: "cinderella-b1",
+    audio: "audio/uk/cinderella-b1.mp3",
+    audioUS: "audio/us/cinderella-b1.mp3",
+    title: "Cinderella",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
+    intro: "The famous story of a girl in the ashes, retold with all its magic.",
+    text: `There was once a gentleman who lived alone with his gentle, good-hearted daughter. After some years, he married again, but he had chosen badly. His new wife was proud and bad-tempered, and she had two daughters who were exactly like her. They couldn't bear the girl's kindness, which made their own faults more obvious, so they dressed her in rags and made her do all the work. At night, she sat in the corner among the cinders by the fire, and that is how she got her name: Cinderella.
+
+One day, the king's son announced a grand ball. The stepsisters spent weeks choosing dresses and practising their smiles in the mirror. Cinderella, who had excellent taste, gave them good advice and even did their hair. When the carriage left for the palace, she watched it disappear and burst into tears.
+
+She was still crying when her fairy godmother appeared. 'You would like to go to the ball, wouldn't you?' she asked. 'Then do exactly as I say.' She sent Cinderella into the garden for a pumpkin, and with a touch of her wand, it turned into a golden coach. Six mice from the mousetrap became six fine horses, and a fat rat became a coachman with a magnificent moustache. Finally, Cinderella's rags were transformed into a dress of silver and gold, and she was given a pair of glass slippers. 'Remember,' said her godmother, 'if you stay after midnight, everything will turn back into what it was.'
+
+At the palace, no one recognised her. The prince couldn't take his eyes off her, and they danced all evening. Cinderella was having such a wonderful time that she forgot to watch the clock. When it began to strike twelve, she ran, and in her hurry, one of her slippers fell off on the stairs.
+
+The prince announced that he would marry the girl whose foot fitted the slipper. Every young woman in the kingdom tried it on, including both stepsisters, who pushed and squeezed with all their strength. Then Cinderella asked quietly if she could try. The slipper slid on easily, and she took the other one out of her pocket.
+
+The stepsisters threw themselves at her feet and begged her to forgive them. Cinderella lifted them up, kissed them and said she forgave them with all her heart. She even invited them to live at the palace, where both of them eventually married kind lords.`,
+    questions: [
+      { q: "Why did the stepsisters dislike Cinderella?", options: ["*Her kindness made their faults more obvious.", "She was richer than them.", "She was rude to them."] },
+      { q: "How did Cinderella get her name?", options: ["*She sat among the cinders by the fire.", "Her father chose it.", "The prince gave it to her."] },
+      { q: "How did Cinderella help her stepsisters before the ball?", options: ["*She gave them advice and did their hair.", "She made their dresses.", "She drove their carriage."] },
+      { q: "What was Cinderella doing when her fairy godmother appeared?", options: ["*Crying", "Cooking", "Sleeping"] },
+      { q: "What did the rat become?", options: ["*A coachman", "A horse", "A footman"] },
+      { q: "What warning did the godmother give?", options: ["*Everything would change back after midnight.", "The prince was dangerous.", "The slippers would break."] },
+      { q: "Why did Cinderella forget the time?", options: ["*She was having a wonderful time.", "The clock was broken.", "The prince hid the clock."] },
+      { q: "What did the prince announce?", options: ["*He would marry the girl whose foot fitted the slipper.", "He would hold another ball.", "He would find the fairy godmother."] },
+      { q: "What did Cinderella take out of her pocket?", options: ["*The other slipper", "A pumpkin", "Her wand"] },
+      { q: "How did Cinderella treat her stepsisters at the end?", options: ["*She forgave them and invited them to the palace.", "She sent them away.", "She made them work in the kitchen."] }
+    ],
+    vocab: [
+      ["bad-tempered", "often angry"],
+      ["can't bear", "dislike something very much"],
+      ["rags", "old, torn clothes"],
+      ["cinders", "small pieces of burnt wood or coal"],
+      ["burst into tears", "suddenly start crying"],
+      ["magnificent", "extremely beautiful or impressive"],
+      ["transform", "change completely"],
+      ["beg", "ask for something in a very serious, emotional way"]
+    ],
+    gaps: [
+      "The gentleman [had lived/'d lived](live) alone with his daughter for years before he married again.",
+      "Cinderella [was still crying](still cry) when her godmother appeared.",
+      "Her rags [were transformed](transform) into a dress of silver and gold.",
+      "If you [stay](stay) after midnight, everything will change back.",
+      "She [was having](have) such a good time that she forgot the clock.",
+      "While she [was running](run) down the stairs, a slipper fell off.",
+      "If the slipper [hadn't fallen/had not fallen](not fall) off, the prince wouldn't have found her.",
+      "The stepsisters pushed with all [their](they / their) strength.",
+      "Cinderella was [kinder](kind) than her stepsisters."
+    ],
+    writing: "Retell the story from the point of view of one of the stepsisters (100 to 130 words). How did she feel at the end? Use the past simple and the past continuous."
+  },
+  {
+    id: "cinderella-b2",
+    audio: "audio/uk/cinderella-b2.mp3",
+    audioUS: "audio/us/cinderella-b2.mp3",
+    title: "Cinderella",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "One of the oldest stories in the world, with hundreds of versions from Egypt to China.",
+    text: `Long ago, in a house at the edge of a prosperous town, there lived a young woman and her father. Her father, hoping to give her a bigger family, had married a widow with two daughters of her own. It was not a happy choice. The stepmother resented the girl's gentleness, and her daughters, encouraged by their mother, treated her as a servant. She scrubbed floors, carried water and slept beside the kitchen hearth, where the ashes clung to her clothes. Her stepsisters mockingly named her Cinderella, and before long, nobody remembered her real name.
+
+When the king announced a three-day festival at which his son would choose a bride, the household was thrown into chaos. Cinderella was ordered to sew, iron and curl hair until her fingers ached. When she timidly asked whether she might go too, her stepmother laughed and pointed at her rags.
+
+That night, alone in the kitchen, Cinderella heard a soft voice behind her. An old woman stood there, leaning on a wand that glimmered faintly in the dark. She introduced herself as Cinderella's godmother and promised that, if Cinderella trusted her, she would go to the ball after all. A pumpkin was hollowed out and transformed into a gilded coach; mice became horses, a rat became a coachman, and lizards became footmen in green uniforms. Cinderella's rags were turned into a gown so fine that it seemed to be woven from moonlight, and on her feet appeared a pair of slippers made of glass. The only condition was that she must leave before the clock struck twelve, when the spell would be broken.
+
+The rest is familiar: the dazzled prince, the forgotten hour, the desperate flight down the palace steps and the single slipper left behind. When the prince's servants eventually reached Cinderella's house, the stepsisters had already tried in vain to squeeze into it. Cinderella stepped forward, the slipper slid on effortlessly, and the matching one appeared from her apron pocket. Rather than seeking revenge, she forgave her stepsisters and found them a place at court.
+
+What many readers don't realise is how old and widespread this story is. Folklorists have recorded hundreds of versions. In a tale written down in China in the ninth century, a girl named Ye Xian is helped by a magical fish and loses a shoe. An even older story, told by the Greek writer Strabo, describes an Egyptian woman named Rhodopis, whose sandal is carried off by an eagle and taken to a king. The version most of us know today was published by Charles Perrault in France in 1697, and it was the first to give Cinderella a glass slipper. Had Perrault not written it down, the world's most famous shoe might never have been made of glass.`,
+    questions: [
+      { q: "Why had Cinderella's father married again?", options: ["*He hoped to give her a new family.", "He wanted to become rich.", "The king ordered him to."] },
+      { q: "Why did the stepmother resent Cinderella?", options: ["*Because of her gentleness", "Because she was lazy", "Because she was rude"] },
+      { q: "What effect did the king's announcement have on the household?", options: ["*It caused chaos.", "It made everyone calm.", "Nobody was interested."] },
+      { q: "How did the stepmother react when Cinderella asked to go?", options: ["*She laughed and pointed at her rags.", "She agreed immediately.", "She cried."] },
+      { q: "What did the lizards become?", options: ["*Footmen", "Horses", "A coachman"] },
+      { q: "What was the condition of the magic?", options: ["*She had to leave before midnight.", "She mustn't dance with the prince.", "She had to return the slippers."] },
+      { q: "What does 'tried in vain' mean?", options: ["*Tried without success", "Tried very carefully", "Tried for the first time"] },
+      { q: "How did Cinderella treat her stepsisters in the end?", options: ["*She forgave them and helped them.", "She punished them.", "She ignored them."] },
+      { q: "Who helps Ye Xian in the Chinese version?", options: ["*A magical fish", "A fairy godmother", "An eagle"] },
+      { q: "What happens to Rhodopis's sandal?", options: ["*An eagle carries it to a king.", "She loses it on palace steps.", "It turns into glass."] },
+      { q: "What was new in Perrault's version?", options: ["*A glass slipper", "A prince", "Two stepsisters"] },
+      { q: "What point does the final sentence make?", options: ["*Details we think are essential depend on one writer's choices.", "Perrault invented the story.", "Glass shoes are uncomfortable."] }
+    ],
+    vocab: [
+      ["prosperous", "rich and successful"],
+      ["resent", "feel angry about something you think is unfair"],
+      ["hearth", "the floor of a fireplace"],
+      ["timidly", "in a shy, nervous way"],
+      ["glimmer", "shine with a weak light"],
+      ["gilded", "covered with a thin layer of gold"],
+      ["dazzled", "amazed by something very impressive"],
+      ["in vain", "without success"],
+      ["revenge", "hurting someone because they hurt you"],
+      ["folklorist", "a person who studies traditional stories"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Her father [had married/'d married](marry) a woman with two daughters.",
+      "A pumpkin [was hollowed out](hollow out) and transformed into a coach.",
+      "The spell would [be broken](break) when the clock struck twelve.",
+      "By the time the servants arrived, the stepsisters [had already tried/'d already tried](already try) the slipper.",
+      "Had Perrault not written it down, the slipper [might have been made](might / make) of fur.",
+      "If Cinderella [had wanted/'d wanted](want) revenge, she could have punished them.",
+      "Hundreds of versions [have been recorded](record) by folklorists.",
+      "[The](a / the / –) version most of us know was published in [–](a / the / –) France.",
+      "Cinderella was used to [working](work) from morning till night.",
+      "The more the stepsisters pushed, the [tighter](tight) the slipper felt."
+    ],
+    writing: "Write a modern version of Cinderella set in your town today (150 to 200 words). What replaces the ball, the fairy godmother and the glass slipper?"
+  },
+  {
+    id: "sleepingbeauty-a1",
+    audio: "audio/uk/sleepingbeauty-a1.mp3",
+    audioUS: "audio/us/sleepingbeauty-a1.mp3",
+    title: "Sleeping Beauty",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "A princess falls asleep for a hundred years.",
+    text: `Once upon a time, a king and a queen had a baby girl. They were very happy. They had a big party, and they invited twelve good fairies. Each fairy gave the baby a present: beauty, kindness, music and more.
+
+But there was a thirteenth fairy. She was angry, because she didn't get an invitation. She came to the party. "When the princess is fifteen, she is going to touch a spinning wheel," she said. "And she is going to die!"
+
+The last good fairy said, "No! She isn't going to die. She is going to sleep for a hundred years."
+
+On her fifteenth birthday, the princess found an old spinning wheel. She touched it, and she fell asleep. Everybody in the castle fell asleep too.
+
+A hundred years later, a prince came to the castle. He saw the beautiful princess and kissed her. She opened her eyes. Everybody woke up, and there was a big wedding!`,
+    questions: [
+      { q: "How many good fairies came to the party?", options: ["*Twelve", "Thirteen", "Three"] },
+      { q: "What did the fairies give the baby?", options: ["*Presents like beauty and kindness", "Toys", "Money"] },
+      { q: "Why was the thirteenth fairy angry?", options: ["*She didn't get an invitation.", "She didn't like the baby.", "The party was boring."] },
+      { q: "What did the last good fairy change?", options: ["*The princess sleeps, she doesn't die.", "The princess never sees a spinning wheel.", "The princess becomes a fairy."] },
+      { q: "How long does the princess sleep?", options: ["*A hundred years", "Fifteen years", "One night"] },
+      { q: "When did the princess touch the spinning wheel?", options: ["*On her fifteenth birthday", "At the party", "A hundred years later"] },
+      { q: "Who else fell asleep?", options: ["*Everybody in the castle", "Only the king", "Nobody"] },
+      { q: "What did the prince do?", options: ["*He kissed the princess.", "He built a new castle.", "He found the fairy."] }
+    ],
+    vocab: [
+      ["fairy", "a small magic person in stories"],
+      ["invite", "ask someone to come to a party"],
+      ["spinning wheel", "an old machine for making thread"],
+      ["fall asleep", "start to sleep"],
+      ["castle", "a big, strong building where kings lived"],
+      ["wedding", "a party when two people get married"]
+    ],
+    gapBank: true,
+    gaps: [
+      "The king and queen [had](have) a baby girl.",
+      "They [invited](invite) twelve good fairies.",
+      "The thirteenth fairy [was](be) angry.",
+      "The princess [found](find) an old spinning wheel.",
+      "She [fell](fall) asleep.",
+      "A prince [came](come) to the castle.",
+      "[There was](there / be) a big wedding."
+    ],
+    writing: "Write 4 to 6 sentences. You are a good fairy. What present do you give a new baby? Why?"
+  },
+  {
+    id: "sleepingbeauty-a2",
+    audio: "audio/uk/sleepingbeauty-a2.mp3",
+    audioUS: "audio/us/sleepingbeauty-a2.mp3",
+    title: "Sleeping Beauty",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Future", "Comparatives & Superlatives"],
+    intro: "An angry fairy, a spinning wheel and a castle hidden by roses.",
+    text: `A long time ago, a king and queen waited for many years for a child. When their daughter finally arrived, they had the biggest party in the kingdom. They invited twelve wise women, the good fairies of the land. But there were thirteen fairies, and the king had only twelve gold plates. So he didn't invite the thirteenth.
+
+At the party, the fairies gave the baby magic presents. The first gave her beauty, the second kindness, and the third a lovely voice. Suddenly, the doors opened, and the thirteenth fairy came in. Her face was dark with anger. "When she is fifteen, the princess is going to prick her finger on a spinning wheel and die!" she shouted, and she left.
+
+Everybody was silent. But the twelfth fairy still had her present. She couldn't stop the bad magic, but she could change it. "The princess isn't going to die," she said. "She is going to sleep for a hundred years."
+
+The king burned every spinning wheel in the kingdom. But on her fifteenth birthday, the princess found a small room at the top of an old tower. An old woman sat there with a spinning wheel. The princess touched it, pricked her finger and fell into a deep sleep. At the same moment, everybody in the castle fell asleep too: the king, the queen, the cooks, the horses and even the flies on the wall.
+
+Around the castle, a wall of roses grew higher and higher. Many princes tried to get through, but the thorns stopped them.
+
+After a hundred years, a young prince arrived. This time, the roses opened for him. He found the princess and kissed her. She opened her eyes and smiled. The whole castle woke up, the cook finished his cooking, and the king and queen planned a happy wedding.`,
+    questions: [
+      { q: "Why didn't the king invite the thirteenth fairy?", options: ["*He had only twelve gold plates.", "She was his enemy.", "She lived too far away."] },
+      { q: "What did the third fairy give the baby?", options: ["*A lovely voice", "Beauty", "Kindness"] },
+      { q: "What did the thirteenth fairy say?", options: ["*The princess is going to die at fifteen.", "The princess is going to be a queen.", "The princess is going to be ugly."] },
+      { q: "Why couldn't the twelfth fairy stop the bad magic?", options: ["*Bad magic can't be stopped, only changed.", "She forgot her wand.", "She was asleep."] },
+      { q: "What did the king do with the spinning wheels?", options: ["*He burned them.", "He sold them.", "He hid them in the tower."] },
+      { q: "Where did the princess find the spinning wheel?", options: ["*In a small room at the top of a tower", "In the kitchen", "In the garden"] },
+      { q: "Who fell asleep at the same moment?", options: ["*Everybody in the castle", "Only the king and queen", "Only the princess"] },
+      { q: "What grew around the castle?", options: ["*A wall of roses", "A forest of trees", "A river"] },
+      { q: "Why did the other princes fail?", options: ["*The thorns stopped them.", "The castle was too far.", "They fell asleep."] },
+      { q: "What happened when the prince kissed the princess?", options: ["*She woke up, and so did the castle.", "The roses died.", "The thirteenth fairy came back."] }
+    ],
+    vocab: [
+      ["kingdom", "a country with a king or queen"],
+      ["wise", "knowing a lot and making good decisions"],
+      ["anger", "the feeling of being angry"],
+      ["prick", "make a very small hole in something with a sharp point"],
+      ["silent", "with no sound"],
+      ["tower", "a tall, narrow building or part of a castle"],
+      ["deep", "(about sleep) very strong; hard to wake from"],
+      ["thorn", "a sharp point on a plant, for example a rose"]
+    ],
+    gaps: [
+      "They [had](have) the biggest party in the kingdom.",
+      "The king [didn't invite/did not invite](not invite) the thirteenth fairy.",
+      "\"The princess [is going to sleep/'s going to sleep](sleep) for a hundred years.\"",
+      "The king [burned/burnt](burn) every spinning wheel.",
+      "The princess [pricked](prick) her finger.",
+      "The wall of roses grew [higher](high) and higher.",
+      "It was [the deepest](deep) sleep in the world.",
+      "The prince [found](find) the princess in the tower.",
+      "The cook [finished](finish) his cooking."
+    ],
+    writing: "Imagine you sleep for a hundred years and wake up in a new world (50 to 80 words). What is different? What do you see? How do you feel?"
+  },
+  {
+    id: "sleepingbeauty-b1",
+    audio: "audio/uk/sleepingbeauty-b1.mp3",
+    audioUS: "audio/us/sleepingbeauty-b1.mp3",
+    title: "Sleeping Beauty",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Passive"],
+    intro: "A curse, a forgotten tower and a hundred years of silence.",
+    text: `Once there lived a king and queen who longed for a child. Year after year passed, and their wish was not granted, until one day, while the queen was bathing in a stream, a frog climbed out of the water and told her that within a year she would have a daughter. Everything happened as the frog had said, and the king was so delighted that he ordered a great feast.
+
+He invited his family, his friends and the wise women of the kingdom, hoping they would bless his daughter. There were thirteen of them, but he had only twelve golden plates, so one had to stay at home. During the feast, the wise women gave the child their magical gifts: virtue, beauty, wealth and everything else a person could wish for.
+
+Eleven of them had spoken when the doors were flung open and the thirteenth wise woman marched in. She was furious at being left out. Without greeting anyone, she cried, 'In her fifteenth year, the princess will prick herself on a spindle and fall down dead!' Then she turned and left. Fortunately, the twelfth wise woman had not yet given her gift. She couldn't undo the curse, but she could soften it. 'It will not be death,' she said, 'but a deep sleep of a hundred years.'
+
+The king, desperate to protect his daughter, had every spindle in the kingdom burned. The princess grew up kind, clever and loved by everyone. On the day she turned fifteen, her parents were out, and she was wandering through the castle when she discovered a narrow staircase she had never seen before. At the top, an old woman was sitting at a spinning wheel. Curious, the princess reached out to touch the spindle, and the moment she pricked her finger, she sank onto a bed and fell asleep.
+
+The sleep spread through the whole castle. The king and queen, who had just come home, fell asleep in the hall. The horses slept in the stables, the pigeons on the roof, and even the fire in the kitchen stopped flickering. Around the castle, a hedge of thorns began to grow, until it covered everything, even the flags on the towers.
+
+Many princes tried to get through the hedge over the years, but none succeeded. Then, exactly a hundred years later, a prince arrived on the very day the curse was due to end. The thorns turned into flowers and parted to let him through. When he found the princess and kissed her, she opened her eyes, and the whole castle woke up as if nothing had happened.`,
+    questions: [
+      { q: "How did the queen learn that she would have a daughter?", options: ["*A frog told her.", "A wise woman told her.", "She dreamed about it."] },
+      { q: "Why was one wise woman not invited?", options: ["*There were only twelve golden plates.", "She was ill.", "She lived abroad."] },
+      { q: "Which gift is NOT mentioned?", options: ["*Strength", "Beauty", "Wealth"] },
+      { q: "Why was the thirteenth wise woman furious?", options: ["*She had been left out.", "She didn't like children.", "The food was bad."] },
+      { q: "What could the twelfth wise woman do?", options: ["*Soften the curse", "Undo the curse", "Make the curse stronger"] },
+      { q: "What did the king order?", options: ["*Every spindle in the kingdom was burned.", "The princess was locked in a tower.", "The thirteenth woman was arrested."] },
+      { q: "What was the princess doing when she found the staircase?", options: ["*Wandering through the castle", "Looking for her parents", "Playing in the garden"] },
+      { q: "What happened to the fire in the kitchen?", options: ["*It stopped flickering.", "It went out forever.", "It burned the castle."] },
+      { q: "What grew around the castle?", options: ["*A hedge of thorns", "A tall wall", "A forest of oaks"] },
+      { q: "Why did the last prince succeed?", options: ["*He arrived on the day the curse was due to end.", "He was the strongest.", "He had a magic sword."] }
+    ],
+    vocab: [
+      ["long for", "want something very much"],
+      ["grant", "give someone what they ask for"],
+      ["feast", "a large, special meal"],
+      ["virtue", "a good quality in a person"],
+      ["fling open", "open suddenly and with force"],
+      ["curse", "magic words that make something bad happen"],
+      ["spindle", "a thin stick on a spinning wheel"],
+      ["flicker", "burn with a light that moves and changes"]
+    ],
+    gaps: [
+      "Everything happened as the frog [had said/'d said](say).",
+      "While the queen [was bathing](bathe), a frog climbed out of the water.",
+      "Eleven wise women [had spoken/'d spoken](speak) when the doors opened.",
+      "Every spindle in the kingdom [was burned/was burnt](burn).",
+      "She discovered a staircase she [had never seen/'d never seen](never see) before.",
+      "An old woman [was sitting](sit) at a spinning wheel.",
+      "If the king [had had/'d had](have) thirteen plates, there would have been no curse.",
+      "The princess [was loved](love) by everyone.",
+      "None of the princes [succeeded](succeed) until the hundredth year."
+    ],
+    writing: "Write the thirteenth wise woman's side of the story (100 to 130 words). Why was she so angry? Does she regret her curse?"
+  },
+  {
+    id: "sleepingbeauty-b2",
+    audio: "audio/uk/sleepingbeauty-b2.mp3",
+    audioUS: "audio/us/sleepingbeauty-b2.mp3",
+    title: "Sleeping Beauty",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "The story of the sleeping princess, and how it changed over five centuries.",
+    text: `In a kingdom whose name nobody now remembers, a king and queen had waited so long for a child that they had almost given up hope. When at last a daughter was born, the king declared a feast of unprecedented splendour and summoned the wise women of the realm to bless her. There were thirteen of them, but the palace possessed only twelve plates of pure gold, and so, after much anxious discussion, one was quietly left off the guest list.
+
+It proved a costly economy. As the twelfth guest was about to speak, the excluded woman swept into the hall, pale with fury, and pronounced a curse: in her fifteenth year, the princess would pierce her finger on a spindle and die. Before the stunned guests could recover, she was gone. The last wise woman, whose gift had not yet been given, could not undo the curse, but she was able to transform it. The princess would not die, she declared, but would fall into a sleep lasting a hundred years.
+
+The king did what any frightened parent might have done: he ordered every spindle in the kingdom to be destroyed. Yet curses in fairy tales have a way of finding their target. On her fifteenth birthday, left alone in the castle, the princess climbed a winding staircase she had never noticed before and found an old woman spinning flax. Fascinated by the dancing spindle, she reached for it, and the prophecy was fulfilled.
+
+What follows is one of the most haunting images in European storytelling. Sleep spreads through the castle like a tide: the king and queen doze off on their thrones, the cook freezes in the act of scolding a kitchen boy, and the very flies on the wall stop moving. Outside, a hedge of briar roses rises until the castle disappears from view. Over the decades, princes who have heard the legend attempt to cut their way through, but the thorns hold them fast, and they are forced to turn back. Only when the hundred years are over does the hedge burst into blossom and open of its own accord for a young prince, whose kiss awakens the princess and, with her, the entire court.
+
+The version above follows the Brothers Grimm, who published it in 1812 as Briar Rose. It is gentler than its ancestors. In an Italian version from the seventeenth century, the story was considerably darker, and even Charles Perrault's French version of 1697 continues long after the wedding, adding a mother-in-law who is an ogress. Had the Grimms not trimmed the tale, the story children know today might end very differently. Later still, Tchaikovsky turned it into a ballet in 1890, and Disney made it an animated film in 1959, each adding new layers. Like the princess herself, the story has survived the centuries by waking up, again and again, in a new form.`,
+    questions: [
+      { q: "Why was one wise woman left off the guest list?", options: ["*The palace had only twelve gold plates.", "She had insulted the king.", "She refused to come."] },
+      { q: "What does 'It proved a costly economy' mean?", options: ["*Saving one plate had serious consequences.", "The feast was too expensive.", "The kingdom became poor."] },
+      { q: "What could the last wise woman do?", options: ["*Change the curse into a long sleep", "Remove the curse completely", "Punish the thirteenth woman"] },
+      { q: "How does the writer describe the king's reaction?", options: ["*As what any frightened parent might do", "As cruel and unfair", "As foolish and lazy"] },
+      { q: "What does 'the prophecy was fulfilled' mean?", options: ["*What had been predicted happened.", "The curse was broken.", "The old woman disappeared."] },
+      { q: "How does sleep spread through the castle?", options: ["*Like a tide", "Like a fire", "Like a storm"] },
+      { q: "What happens to the princes who try to get through the hedge?", options: ["*The thorns stop them and they turn back.", "They fall asleep too.", "They find another way in."] },
+      { q: "What does 'of its own accord' mean?", options: ["*Without anyone forcing it", "Very slowly", "With great noise"] },
+      { q: "What did the Brothers Grimm call their version?", options: ["*Briar Rose", "The Sleeping Princess", "The Thirteenth Fairy"] },
+      { q: "How does the Grimm version compare with older versions?", options: ["*It is gentler.", "It is much darker.", "It is longer."] },
+      { q: "What does Perrault's version add after the wedding?", options: ["*A jealous mother-in-law", "A second curse", "A dragon"] },
+      { q: "What comparison does the writer make in the last sentence?", options: ["*The story, like the princess, keeps waking up in new forms.", "The story is too old to be relevant.", "Disney's version is the best."] }
+    ],
+    vocab: [
+      ["unprecedented", "never having happened before"],
+      ["splendour", "great and impressive beauty"],
+      ["summon", "officially ask someone to come"],
+      ["realm", "a kingdom"],
+      ["pronounce", "state something officially"],
+      ["pierce", "make a hole in something with a sharp point"],
+      ["prophecy", "a statement that something will happen in the future"],
+      ["haunting", "beautiful and sad in a way that stays in your mind"],
+      ["doze off", "start to sleep, especially during the day"],
+      ["briar", "a wild plant with thorns, like a wild rose"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The king and queen [had waited/'d waited](wait) so long that they had almost given up hope.",
+      "One wise woman [was quietly left](quietly / leave) off the guest list.",
+      "The king ordered every spindle [to be destroyed](destroy).",
+      "She climbed a staircase she [had never noticed/'d never noticed](never notice) before.",
+      "Had the Grimms not trimmed the tale, the story [might end](might / end) very differently today.",
+      "If the king [had owned/'d owned](own) thirteen plates, the princess would never have been cursed.",
+      "The tale [was published](publish) in 1812.",
+      "[The](a / the / –) Brothers Grimm collected stories in [–](a / the / –) Germany.",
+      "The guards were used to [standing](stand) still for hours.",
+      "The higher the hedge grew, the [harder](hard) it became to see the castle."
+    ],
+    writing: "Write an essay (150 to 200 words): 'Why do old fairy tales keep being retold?' Use examples from Sleeping Beauty and another story you know. Include at least one third or mixed conditional."
+  },
+  {
+    id: "beautybeast-a1",
+    audio: "audio/uk/beautybeast-a1.mp3",
+    audioUS: "audio/us/beautybeast-a1.mp3",
+    title: "Beauty and the Beast",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "A girl, a beast and a magic rose.",
+    text: `Once upon a time, a man had three daughters. The youngest daughter was kind and clever. Her name was Beauty.
+
+One day, the man got lost in a forest. He found a big castle and went inside. There was hot food on the table, but there was nobody there. In the garden, he picked a red rose for Beauty.
+
+Suddenly, a terrible Beast came. "You took my rose!" he shouted. "Now you must stay here!" The man was very scared.
+
+Beauty went to the castle, and her father went home. At first, Beauty was afraid of the Beast. But the Beast was kind to her. They talked, read books and walked in the garden every day.
+
+One day, the Beast was very ill. Beauty cried, "Please don't die! I love you!" Then there was a bright light. The Beast was not a Beast any more. He was a handsome prince! Beauty and the prince got married and lived happily ever after.`,
+    questions: [
+      { q: "How many daughters did the man have?", options: ["*Three", "Two", "One"] },
+      { q: "What was the youngest daughter like?", options: ["*Kind and clever", "Proud and lazy", "Angry and sad"] },
+      { q: "Where did the man find a castle?", options: ["*In a forest", "In a town", "Near the sea"] },
+      { q: "What did he pick in the garden?", options: ["*A red rose", "An apple", "A white flower"] },
+      { q: "Why was the Beast angry?", options: ["*The man took his rose.", "The man ate his food.", "The man broke a window."] },
+      { q: "Who stayed at the castle?", options: ["*Beauty", "The father", "Beauty's sisters"] },
+      { q: "What did Beauty and the Beast do every day?", options: ["*They talked, read and walked in the garden.", "They cooked and cleaned.", "They went to town."] },
+      { q: "What was the Beast at the end?", options: ["*A handsome prince", "A king", "A rose"] }
+    ],
+    vocab: [
+      ["youngest", "the one with the smallest age"],
+      ["get lost", "not know where you are"],
+      ["pick", "take a flower or fruit from a plant"],
+      ["beast", "a big, wild, scary animal"],
+      ["scared", "afraid"],
+      ["handsome", "good-looking (usually for men)"]
+    ],
+    gapBank: true,
+    gaps: [
+      "The man [had](have) three daughters.",
+      "He [got](get) lost in a forest.",
+      "[There was](there / be) hot food on the table.",
+      "He [picked](pick) a red rose.",
+      "Beauty [went](go) to the castle.",
+      "The Beast [was](be) kind to her.",
+      "They [walked](walk) in the garden every day."
+    ],
+    writing: "Write 4 to 6 sentences about a good friend. What is he or she like? Why is this person special?"
+  },
+  {
+    id: "beautybeast-a2",
+    audio: "audio/uk/beautybeast-a2.mp3",
+    audioUS: "audio/us/beautybeast-a2.mp3",
+    title: "Beauty and the Beast",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives", "Imperatives"],
+    intro: "A stolen rose, a lonely castle and a love that changes everything.",
+    text: `Once upon a time, a rich merchant had three daughters. The two older sisters loved parties and expensive clothes. The youngest was different. She loved books and music, and she was kind to everyone. People called her Beauty.
+
+One day, the merchant lost all his money, and the family moved to a small house in the country. Beauty worked hard and never complained.
+
+Later, the merchant went on a long journey. "What can I bring you?" he asked his daughters. The older sisters wanted dresses and jewellery. Beauty only wanted a rose.
+
+On the way home, the merchant got lost in a snowstorm. He found a castle and went in. A fire was warm, and dinner was on the table, but there was nobody there. The next morning, he saw a beautiful rose garden. He remembered Beauty and picked a rose. At that moment, a terrible Beast appeared. "I gave you food and a warm bed, and you steal my roses!" he roared. "Send me one of your daughters, or you must stay here forever!"
+
+Beauty didn't want her father to suffer, so she went to the castle. The Beast was ugly and loud, but he was also polite and lonely. Every evening, they ate dinner together and talked. Every evening, the Beast asked, "Do you want to marry me?" And every evening, Beauty said, "No, but I'm your friend."
+
+One day, Beauty saw in a magic mirror that her father was ill. The Beast let her go home. "Come back in a week," he said, "or I can't live without you." But Beauty stayed longer. When she finally returned, she found the Beast in the garden. He was very weak. Beauty cried, "Please live! I want to marry you!"
+
+Suddenly, the castle filled with light. In front of her stood a handsome prince. An evil fairy changed him into a Beast long ago, and only true love could break the magic. Beauty's kind heart saved him.`,
+    questions: [
+      { q: "What did the older sisters love?", options: ["*Parties and expensive clothes", "Books and music", "Gardens and roses"] },
+      { q: "Why did the family move to the country?", options: ["*The merchant lost all his money.", "Beauty wanted to live there.", "The Beast told them to."] },
+      { q: "What did Beauty ask her father for?", options: ["*A rose", "A dress", "Jewellery"] },
+      { q: "Why did the merchant go into the castle?", options: ["*He got lost in a snowstorm.", "He wanted to steal something.", "He knew the Beast."] },
+      { q: "Why was the Beast angry?", options: ["*The merchant picked one of his roses.", "The merchant ate his dinner.", "The merchant was rude."] },
+      { q: "Why did Beauty go to the castle?", options: ["*She didn't want her father to suffer.", "She wanted to be rich.", "She wanted to marry a prince."] },
+      { q: "What was the Beast really like?", options: ["*Polite and lonely", "Cruel and dangerous", "Happy and busy"] },
+      { q: "What did Beauty answer every evening?", options: ["*No, but I'm your friend.", "Yes, I will.", "I don't know."] },
+      { q: "Why did Beauty go home?", options: ["*Her father was ill.", "She was angry with the Beast.", "Her sisters were getting married."] },
+      { q: "What broke the magic?", options: ["*True love", "A kiss from a fairy", "A magic mirror"] }
+    ],
+    vocab: [
+      ["merchant", "a person who buys and sells things"],
+      ["complain", "say that you are not happy about something"],
+      ["journey", "a long trip"],
+      ["jewellery", "rings, necklaces and similar things"],
+      ["snowstorm", "a storm with a lot of snow and wind"],
+      ["roar", "shout with a very loud, deep voice"],
+      ["suffer", "feel pain or have a very difficult time"],
+      ["evil", "very bad"]
+    ],
+    gaps: [
+      "The two older sisters [loved](love) expensive clothes.",
+      "Beauty [never complained](never / complain).",
+      "The merchant [got](get) lost in a snowstorm.",
+      "\"[Send](send) me one of your daughters!\" roared the Beast.",
+      "The Beast was [lonelier](lonely) than anyone in the world.",
+      "Every evening, they [ate](eat) dinner together.",
+      "Beauty [saw](see) her father in a magic mirror.",
+      "\"[Come](come) back in a week,\" said the Beast.",
+      "Beauty was [the kindest](kind) of the three sisters."
+    ],
+    writing: "Write Beauty's letter to her father from the castle (50 to 80 words). What is the castle like? What is the Beast really like? How does she feel?"
+  },
+  {
+    id: "beautybeast-b1",
+    audio: "audio/uk/beautybeast-b1.mp3",
+    audioUS: "audio/us/beautybeast-b1.mp3",
+    title: "Beauty and the Beast",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Perfect", "Conditionals", "Passive"],
+    intro: "A rose taken without permission, a promise kept and a lesson about appearances.",
+    text: `There was once a merchant who had lost his whole fortune in a single year when his ships sank in a storm. With his three daughters, he moved to a cottage in the country. The two elder girls complained endlessly about their new life, but the youngest, whom everyone called Beauty, got up at dawn, cleaned the house and sang while she worked.
+
+One winter, the merchant heard that one of his ships had arrived safely after all, and he set off for the port. His elder daughters asked him to bring back silk dresses. Beauty only asked for a rose, as none grew near their cottage. Sadly, by the time the merchant reached the port, his goods had already been taken to pay his debts, and he started home as poor as before.
+
+On the way back, he was caught in a terrible snowstorm and lost his way in a forest. Just when he thought he would freeze, he saw lights shining through the trees. They came from a magnificent palace. The gates were open, a fire was burning and a delicious meal was waiting on the table, but there was no sign of anyone. In the morning, as he was leaving, he passed a hedge of roses and remembered Beauty's request. He had just picked one when a hideous Beast appeared. 'Is this how you thank me for my hospitality?' it roared. 'For this, you will die, unless one of your daughters agrees to come here in your place.'
+
+When Beauty heard the story, she insisted on going. The palace was full of wonders: a library with every book she could wish for and a mirror in which she could see her family. Every evening, the Beast joined her for dinner, and to her surprise, she began to look forward to their conversations. He was gentle, generous and funny. Yet every night, he asked her to marry him, and every night she refused as kindly as she could.
+
+When Beauty learned from the mirror that her father was ill, the Beast allowed her to visit him, on condition that she came back within a week. Her jealous sisters persuaded her to stay longer, and on the tenth night, Beauty dreamed that the Beast was dying of grief. She returned immediately and found him lying in the garden. Weeping, she told him that she couldn't live without him and would gladly be his wife.
+
+At once, the palace blazed with light, and the Beast was gone. In his place stood a prince, who explained that he had been enchanted until someone loved him for his heart rather than his appearance. Beauty had broken the spell.`,
+    questions: [
+      { q: "How had the merchant lost his fortune?", options: ["*His ships sank in a storm.", "He spent it on his daughters.", "Thieves stole it."] },
+      { q: "How did Beauty react to their new life?", options: ["*She worked hard and sang.", "She complained endlessly.", "She left home."] },
+      { q: "Why did the merchant go to the port?", options: ["*He heard one of his ships had arrived.", "He wanted to buy roses.", "He wanted to find a new job."] },
+      { q: "What happened to his goods at the port?", options: ["*They had been taken to pay his debts.", "They were stolen on the way home.", "He sold them for a good price."] },
+      { q: "What did the merchant find in the palace?", options: ["*A fire, a meal and no people", "A crowd of servants", "His lost ships"] },
+      { q: "Why was the Beast so angry?", options: ["*The merchant took a rose after enjoying his hospitality.", "The merchant broke the gate.", "The merchant was rude to him."] },
+      { q: "What surprised Beauty at the palace?", options: ["*She enjoyed talking to the Beast.", "The Beast never spoke.", "The palace was empty of books."] },
+      { q: "On what condition could Beauty visit her father?", options: ["*She had to return within a week.", "She had to marry the Beast first.", "She had to bring her sisters."] },
+      { q: "Why did Beauty return to the palace?", options: ["*She dreamed that the Beast was dying.", "Her sisters sent her back.", "Her father told her to."] },
+      { q: "What was needed to break the spell?", options: ["*Someone had to love him for his heart, not his looks.", "A kiss from a princess.", "A magic rose."] }
+    ],
+    vocab: [
+      ["fortune", "a very large amount of money"],
+      ["debt", "money that you owe someone"],
+      ["hideous", "extremely ugly"],
+      ["hospitality", "being friendly and generous to guests"],
+      ["insist", "say firmly that you will do something"],
+      ["persuade", "make someone agree to do something"],
+      ["grief", "great sadness, especially when someone dies or leaves"],
+      ["enchant", "put a magic spell on someone"]
+    ],
+    gaps: [
+      "The merchant [had lost/'d lost](lose) his whole fortune.",
+      "By the time he reached the port, his goods [had already been taken](already / take).",
+      "He [had just picked/'d just picked](just pick) a rose when the Beast appeared.",
+      "\"You will die unless one of your daughters [agrees](agree) to come here.\"",
+      "The prince [had been enchanted](enchant) for many years.",
+      "If Beauty [hadn't returned/had not returned](not return), the Beast would have died of grief.",
+      "If you [take](take) my roses, you will be punished.",
+      "Beauty was allowed to visit her father [on](in / on) condition that she came back.",
+      "The palace was [more magnificent](magnificent) than anything she had seen."
+    ],
+    writing: "What does this story teach us about appearances? Write a short article (100 to 130 words) and give an example from real life."
+  },
+  {
+    id: "beautybeast-b2",
+    audio: "audio/uk/beautybeast-b2.mp3",
+    audioUS: "audio/us/beautybeast-b2.mp3",
+    title: "Beauty and the Beast",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Conditionals", "Passive", "Articles"],
+    intro: "An eighteenth-century love story about seeing beyond appearances.",
+    text: `Of all the classic fairy tales, Beauty and the Beast is perhaps the one most directly concerned with what it means to see another person clearly. Its plot is simple; its message has outlived three centuries.
+
+A merchant who had once been wealthy was left almost destitute when his ships were lost at sea. Forced to move to a modest farmhouse, his two elder daughters sulked, while the youngest, Beauty, quietly took charge of the household. When news arrived that one of the missing ships had been sighted, the merchant hurried to the coast, asking each daughter what she would like as a present. The elder two requested gowns and jewels; Beauty, unwilling to burden him, asked only for a rose.
+
+The journey proved fruitless, and on his way home the merchant was overtaken by a blizzard. Half frozen, he stumbled upon a deserted palace where a fire had been lit and a table laid, as if he had been expected. After a night of strange comfort, he paused in the garden to pick a single rose for Beauty, and found himself face to face with its owner: a creature so monstrous that he fell to his knees. The Beast accused him of ingratitude and demanded his life, but offered an alternative: one of his daughters might take his place, provided she came of her own free will.
+
+Beauty went without hesitation. What she found at the palace defied her expectations. Her host, for all his terrifying appearance, was courteous, intelligent and painfully aware of his own ugliness. Each evening they dined together, and each evening he asked whether she would marry him. Each time, she declined, gently but honestly, saying that she valued him as a friend. Gradually, without quite noticing, she came to depend on his company.
+
+The turning point comes when Beauty, allowed home to nurse her sick father, is persuaded by her envious sisters to overstay her promised week. A dream reveals the Beast lying near death, heartbroken at her absence. Rushing back, she finds him collapsed among the roses and realises, too late as it seems, that she loves him. Her declaration breaks the enchantment, and the Beast is revealed as a prince who had been condemned to his monstrous form until someone could love him despite it.
+
+The best-known version was written in 1756 by Jeanne-Marie Leprince de Beaumont, a French governess who published it in a magazine for young readers, shortening an earlier, much longer novel by Gabrielle-Suzanne de Villeneuve. Beaumont's purpose was openly educational: she wanted girls to value kindness and good sense above wealth and looks. Had she been writing today, she might have given Beauty a little more to do than wait and choose, yet her central idea remains remarkably modern. A person's worth, the story insists, is not visible at first glance; it is discovered through time, conversation and trust.`,
+    questions: [
+      { q: "According to the writer, what is the story most concerned with?", options: ["*Seeing another person clearly", "Getting rich", "Escaping from danger"] },
+      { q: "How did the merchant become poor?", options: ["*His ships were lost at sea.", "He gambled his money away.", "His daughters spent it."] },
+      { q: "Why did Beauty ask only for a rose?", options: ["*She didn't want to be a burden.", "She loved gardening.", "She knew about the Beast."] },
+      { q: "What did the merchant find at the palace?", options: ["*A fire and a table ready, as if he was expected", "A crowd of guests", "A locked gate"] },
+      { q: "What alternative did the Beast offer?", options: ["*A daughter could take his place if she came willingly.", "The merchant could pay money instead.", "The merchant could work in the garden."] },
+      { q: "How did the Beast differ from Beauty's expectations?", options: ["*He was courteous and intelligent.", "He was even more frightening.", "He never spoke to her."] },
+      { q: "How did Beauty respond to his proposals at first?", options: ["*She declined gently but honestly.", "She accepted immediately.", "She laughed at him."] },
+      { q: "Why did Beauty overstay her visit home?", options: ["*Her envious sisters persuaded her.", "Her father was too ill.", "She forgot about the Beast."] },
+      { q: "What broke the enchantment?", options: ["*Beauty's declaration of love", "A magic rose", "The Beast's death"] },
+      { q: "Who wrote the best-known version?", options: ["*Jeanne-Marie Leprince de Beaumont", "Charles Perrault", "The Brothers Grimm"] },
+      { q: "What was Beaumont's purpose?", options: ["*To teach girls to value kindness over wealth and looks", "To entertain adults", "To criticise the king"] },
+      { q: "What does the writer suggest about Beaumont's version today?", options: ["*Its central message is still modern, though Beauty could be more active.", "It is completely outdated.", "It should not be read by children."] }
+    ],
+    vocab: [
+      ["outlive", "continue to exist after something else"],
+      ["destitute", "extremely poor"],
+      ["sulk", "be silent and unfriendly because you are annoyed"],
+      ["fruitless", "producing no useful result"],
+      ["blizzard", "a severe snowstorm"],
+      ["ingratitude", "not showing thanks for help"],
+      ["defy expectations", "be very different from what people expected"],
+      ["courteous", "polite and respectful"],
+      ["envious", "wanting what someone else has"],
+      ["condemn", "force someone to suffer something unpleasant"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The merchant [had once been/'d once been](once / be) wealthy.",
+      "A fire had been lit and a table laid, as if he [had been expected](expect).",
+      "One daughter might take his place, provided she [came](come) of her own free will.",
+      "The Beast [was revealed](reveal) as a prince.",
+      "Had Beaumont been writing today, she [might have given](might / give) Beauty more to do.",
+      "If Beauty [had asked/'d asked](ask) for jewels, the story would never have happened.",
+      "The story [was published](publish) in a magazine for young readers.",
+      "[–](a / the / –) Kindness matters more than [–](a / the / –) looks, the story says.",
+      "Beauty gradually got used to [having](have) dinner with the Beast.",
+      "The longer she stayed, the [more](much) she valued his company."
+    ],
+    writing: "Write an essay (150 to 200 words): 'First impressions are usually wrong.' Use the story and an example from your own life. Include at least one third or mixed conditional."
+  },
+  {
+    id: "gingerbread-a1",
+    audio: "audio/uk/gingerbread-a1.mp3",
+    audioUS: "audio/us/gingerbread-a1.mp3",
+    title: "The Gingerbread Man",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Imperatives"],
+    intro: "Run, run, as fast as you can! A little cake runs away.",
+    text: `Once upon a time, an old woman made a gingerbread man. He had eyes of raisins and a big smile. When she opened the oven, he jumped out and ran away!
+
+"Run, run, as fast as you can! You can't catch me, I'm the Gingerbread Man!" he sang.
+
+The old woman and the old man ran after him, but he was too fast. A cow and a horse ran after him too. Nobody could catch him.
+
+Then he came to a river. He couldn't swim. A fox said, "Jump on my back. I can take you across."
+
+In the middle of the river, the fox said, "Jump on my nose!" The Gingerbread Man looked at the fox's big teeth. Oh no! He jumped onto a big leaf, and the water took him back to the old woman's garden.
+
+The old woman gave him a little bed in the kitchen. He never ran away again.
+
+In the Czech Republic, children know a similar story: Koblížek.`,
+    questions: [
+      { q: "Who made the gingerbread man?", options: ["*An old woman", "A fox", "A little girl"] },
+      { q: "What were his eyes?", options: ["*Raisins", "Sweets", "Nuts"] },
+      { q: "What did he do when the oven opened?", options: ["*He jumped out and ran away.", "He went to sleep.", "He sang to the old woman."] },
+      { q: "Who ran after him?", options: ["*The old woman, the old man, a cow and a horse", "Only a dog", "Nobody"] },
+      { q: "Why did he need help at the river?", options: ["*He couldn't swim.", "He was tired.", "The water was cold."] },
+      { q: "What did the fox say in the middle of the river?", options: ["*Jump on my nose!", "Go home!", "Swim!"] },
+      { q: "How did he get back to the garden?", options: ["*On a big leaf", "On the fox's back", "On the horse"] },
+      { q: "What is a similar Czech story?", options: ["*Koblížek", "Cinderella", "Snow White"] }
+    ],
+    vocab: [
+      ["gingerbread", "a sweet brown biscuit or cake with spices"],
+      ["raisin", "a small, dry grape"],
+      ["oven", "a hot box in the kitchen for cooking"],
+      ["catch", "take something that is moving"],
+      ["across", "from one side to the other side"],
+      ["leaf", "a flat green part of a tree or plant"]
+    ],
+    gapBank: true,
+    gaps: [
+      "An old woman [made](make) a gingerbread man.",
+      "He [jumped](jump) out of the oven.",
+      "\"[Run](run), run, as fast as you can!\"",
+      "Nobody [could](can) catch him.",
+      "He [couldn't swim/could not swim](not can swim).",
+      "\"[Jump](jump) on my back,\" said the fox.",
+      "He never [ran](run) away again."
+    ],
+    writing: "Write 4 to 6 sentences. Your favourite cake comes to life! What does it look like? What does it say? Where does it go?"
+  },
+  {
+    id: "gingerbread-a2",
+    audio: "audio/uk/gingerbread-a2.mp3",
+    audioUS: "audio/us/gingerbread-a2.mp3",
+    title: "The Gingerbread Man",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives", "Imperatives"],
+    intro: "A cheeky cake, a clever fox and a surprising ending.",
+    text: `Once upon a time, a little old woman and a little old man lived in a small house. They had no children, so one day the old woman decided to bake a boy from gingerbread. She gave him two raisins for eyes, a cherry for a nose and three sweets for buttons. Then she put him in the oven.
+
+When the gingerbread smelled ready, she opened the oven door. Up jumped the Gingerbread Man, and out of the door he ran!
+
+"Stop!" shouted the old woman and the old man, and they ran after him. But the Gingerbread Man laughed and sang, "Run, run, as fast as you can! You can't catch me, I'm the Gingerbread Man!"
+
+He ran past a cow in a field. "Stop! You look delicious!" said the cow. But he was faster than the cow. He ran past a horse and a group of farmers. They all tried, but nobody could catch him. He felt very proud.
+
+Then he came to a wide river. He stopped. Gingerbread and water are not good friends! A fox came out from the trees. "I can help you," said the fox with a big smile. "Sit on my tail."
+
+The Gingerbread Man sat on the fox's tail. Soon the water was deeper. "Climb onto my back," said the fox. Then, "Climb onto my head." And then, "Climb onto my nose." The Gingerbread Man looked down and saw the fox's open mouth and sharp white teeth.
+
+Quick as a flash, he jumped onto a floating branch. The river carried him all the way home, and the old woman caught him in her apron. "I'm sorry I ran away," he said. From that day, the Gingerbread Man lived happily with the old couple. And the old woman baked biscuits for the fox instead.`,
+    questions: [
+      { q: "Why did the old woman make a gingerbread boy?", options: ["*They had no children.", "She was hungry.", "It was Christmas."] },
+      { q: "What did she use for his nose?", options: ["*A cherry", "A raisin", "A sweet"] },
+      { q: "What did the Gingerbread Man do when the oven opened?", options: ["*He jumped up and ran out of the door.", "He said thank you.", "He fell asleep."] },
+      { q: "What did the cow say?", options: ["*You look delicious!", "Good morning!", "Help me!"] },
+      { q: "How did the Gingerbread Man feel after he ran past everyone?", options: ["*Very proud", "Very tired", "Very sad"] },
+      { q: "Why did he stop at the river?", options: ["*Gingerbread and water are not good friends.", "He wanted a drink.", "He saw the fox."] },
+      { q: "Where did the fox tell him to sit first?", options: ["*On its tail", "On its nose", "On its head"] },
+      { q: "What did he see when he looked down from the nose?", options: ["*The fox's open mouth and sharp teeth", "The old woman", "A fish"] },
+      { q: "How did he escape?", options: ["*He jumped onto a floating branch.", "He swam to the other side.", "The horse saved him."] },
+      { q: "What did the old woman bake for the fox?", options: ["*Biscuits", "A gingerbread fox", "Nothing"] }
+    ],
+    vocab: [
+      ["bake", "cook bread or cakes in an oven"],
+      ["button", "a small round thing that closes a shirt or coat"],
+      ["delicious", "very tasty"],
+      ["proud", "very pleased with yourself"],
+      ["wide", "big from one side to the other"],
+      ["quick as a flash", "very, very fast"],
+      ["float", "stay on top of water"],
+      ["apron", "a piece of clothing you wear over your clothes when you cook"]
+    ],
+    gaps: [
+      "The old woman [decided](decide) to bake a gingerbread boy.",
+      "She [put](put) him in the oven.",
+      "\"[Stop](stop)!\" shouted the old man.",
+      "He was [faster](fast) than the cow.",
+      "Nobody [could catch](can / catch) him.",
+      "The fox [came](come) out from the trees.",
+      "\"[Climb](climb) onto my back,\" said the fox.",
+      "He [jumped](jump) onto a floating branch.",
+      "It was [the best](good) day of the old woman's life."
+    ],
+    writing: "Write a new ending for the story (50 to 80 words). What happens when the Gingerbread Man meets the fox? Use the past simple."
+  },
+  {
+    id: "gingerbread-b1",
+    audio: "audio/uk/gingerbread-b1.mp3",
+    audioUS: "audio/us/gingerbread-b1.mp3",
+    title: "The Gingerbread Man",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Comparatives & Superlatives"],
+    intro: "A runaway biscuit, a sly fox and the cousins of Koblížek around the world.",
+    text: `Once upon a time, in a cottage at the edge of a village, there lived a little old woman and a little old man who had always wished for a child. One morning, while she was baking, the old woman had an idea. She rolled out some gingerbread dough, cut out the shape of a boy and decorated him with raisin eyes, a cherry nose and a row of sugar buttons. 'There,' she said, sliding him into the oven, 'now we'll have a little boy of our own.'
+
+Some time later, she heard a tiny voice calling, 'Let me out!' The moment she opened the oven door, the Gingerbread Man leapt onto the floor, dashed between her feet and was out of the cottage before she could say a word.
+
+The old woman and the old man chased him down the lane, but he was far quicker than they were. As he ran, he sang a cheeky song: 'Run, run, as fast as you can! You can't catch me, I'm the Gingerbread Man!' A cow who was grazing in a meadow tried to stop him, then a horse, then a group of farmers who had been harvesting hay. Each time, the Gingerbread Man escaped, and each time, his song got louder and more boastful.
+
+At last, he reached a wide river and came to a sudden stop. A fox, who had been watching from the reeds, strolled over. 'You seem to be in trouble,' he said politely. 'I'm a strong swimmer. Hop on my tail, and I'll carry you across.' The Gingerbread Man hesitated, but he could hear the farmers getting closer, so he agreed.
+
+As the fox swam, the water got deeper, and he asked his passenger to move to his back, then to his shoulders and finally onto his nose. Just as the Gingerbread Man was climbing onto it, he noticed the fox licking his lips. In a flash, he leapt onto a passing log, which the current carried all the way back to the village. The old woman, who had been searching for him everywhere, scooped him up in her apron. The Gingerbread Man apologised for running away, and from then on, he was the most loved child in the village.
+
+Children in many countries know a story like this one. In Russia, a round loaf called Kolobok rolls away from home and meets a hare, a wolf, a bear and a fox; in Norway, it's a pancake; and in the Czech Republic, it's Koblížek, a little doughnut. In many older versions, the runaway is eaten in the end. In this one, the Gingerbread Man finally learns that being clever is more important than being fast.`,
+    questions: [
+      { q: "What was the old woman doing when she had her idea?", options: ["*Baking", "Gardening", "Sleeping"] },
+      { q: "What did she decorate the gingerbread boy with?", options: ["*Raisins, a cherry and sugar buttons", "Chocolate and nuts", "Paint and paper"] },
+      { q: "How did the Gingerbread Man get out of the cottage?", options: ["*He dashed between the old woman's feet.", "He climbed out of the window.", "The old man opened the door."] },
+      { q: "What were the farmers doing before they joined the chase?", options: ["*Harvesting hay", "Feeding cows", "Fishing"] },
+      { q: "How did his song change during the chase?", options: ["*It got louder and more boastful.", "It got quieter.", "It became sad."] },
+      { q: "Why did the Gingerbread Man agree to the fox's offer?", options: ["*He could hear the farmers coming.", "He trusted the fox completely.", "He wanted to learn to swim."] },
+      { q: "What made the Gingerbread Man suspicious?", options: ["*The fox was licking his lips.", "The fox swam too slowly.", "The fox stopped talking."] },
+      { q: "How did he get home?", options: ["*On a log carried by the current", "On the fox's back", "In the old man's arms"] },
+      { q: "What is Kolobok?", options: ["*A round loaf in a Russian story", "A Norwegian pancake", "A Czech doughnut"] },
+      { q: "What lesson does the Gingerbread Man learn in this version?", options: ["*Being clever is more important than being fast.", "Never trust old people.", "Always run as fast as you can."] }
+    ],
+    vocab: [
+      ["dough", "a mix of flour and water for making bread or biscuits"],
+      ["leap", "jump high or far"],
+      ["dash", "run very quickly"],
+      ["cheeky", "slightly rude, but in a funny way"],
+      ["graze", "(about animals) eat grass"],
+      ["boastful", "talking too proudly about yourself"],
+      ["hesitate", "stop for a moment because you are not sure"],
+      ["current", "the movement of water in a river"]
+    ],
+    gaps: [
+      "While she [was baking](bake), the old woman had an idea.",
+      "He was out of the cottage before she [could](can) say a word.",
+      "He was far [quicker](quick) than the old couple.",
+      "The farmers [had been harvesting](harvest) hay all morning.",
+      "The fox [had been watching](watch) from the reeds.",
+      "Just as he [was climbing](climb) onto the fox's nose, he noticed the danger.",
+      "The old woman [had been searching](search) for him everywhere.",
+      "He became [the most loved](loved) child in the village.",
+      "In many older versions, the runaway [is eaten](eat) in the end."
+    ],
+    writing: "Retell the story of Koblížek in English (100 to 130 words), or write a new version with animals from your country."
+  },
+  {
+    id: "gingerbread-b2",
+    audio: "audio/uk/gingerbread-b2.mp3",
+    audioUS: "audio/us/gingerbread-b2.mp3",
+    title: "The Gingerbread Man",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Why do stories about runaway food appear all over the world? A small tale with a long history.",
+    text: `On the surface, The Gingerbread Man is one of the slightest stories in the nursery canon: a cookie comes to life, runs away, taunts everyone who chases it and meets a fox. Yet few tales have travelled so widely or adapted so cheerfully to local tastes.
+
+In the familiar English-language telling, a childless old couple bake a boy out of gingerbread, only for him to spring from the oven and bolt through the door. A procession of pursuers follows him: first his creators, then a cow, a horse, a team of threshers and sometimes a pig, each of whom is left behind as he repeats his famous refrain, 'Run, run, as fast as you can! You can't catch me, I'm the Gingerbread Man!' The song grows more insolent with every escape, until he reaches a river he cannot cross. There, a fox who has been observing the chase offers, with exquisite courtesy, to ferry him over. Little by little, as the water supposedly deepens, the passenger is persuaded to move from tail to back, from back to head and finally onto the very tip of the fox's snout.
+
+Here, versions diverge. In the traditional ending, the fox wins, and the story serves as a sharp lesson about pride and misplaced trust. In gentler modern retellings, including the one many younger children now hear, the Gingerbread Man spots the danger at the last second, leaps to safety and returns home a wiser, humbler cookie. Had nineteenth-century storytellers been as concerned with children's feelings as today's picture-book authors are, the happy ending might have become the standard one.
+
+What makes the tale remarkable is its global family. Folklorists classify it as a 'runaway pancake' story, a type found across Europe and beyond. In Russia, the hero is Kolobok, a round loaf that rolls away from an old couple and sings his way past a hare, a wolf and a bear. In Norway, a pancake jumps out of the frying pan; in Germany, a thick pancake does the same. And in the Czech Republic, children grow up with Koblížek, a doughnut whose journey follows the same pattern of boasting and escape. The first printed English version, titled The Gingerbread Boy, was published in an American children's magazine in 1875, but similar stories had been told aloud for generations before that.
+
+Such stories are known as cumulative tales: each episode adds to the last, building rhythm and suspense in a way that makes them easy to remember and perfect for reading aloud. Their simplicity is deceptive. Beneath the chase lies a question as old as storytelling itself: how far can talent and speed take you if you never stop to think about whom you are trusting?`,
+    questions: [
+      { q: "How does the writer describe the story 'on the surface'?", options: ["*As very simple and light", "As dark and frightening", "As long and complicated"] },
+      { q: "What happens to each pursuer?", options: ["*They are left behind.", "They catch him briefly.", "They give up immediately."] },
+      { q: "How does the Gingerbread Man's song change?", options: ["*It becomes more insolent.", "It becomes sadder.", "It stops completely."] },
+      { q: "How does the fox behave when he offers help?", options: ["*Extremely politely", "Rudely", "Nervously"] },
+      { q: "Why does the passenger move from tail to nose?", options: ["*The fox persuades him the water is getting deeper.", "He wants a better view.", "He is afraid of fish."] },
+      { q: "What lesson does the traditional ending teach?", options: ["*A lesson about pride and misplaced trust", "A lesson about cooking", "A lesson about friendship"] },
+      { q: "How do gentler modern versions end?", options: ["*He escapes and returns home wiser.", "He becomes friends with the fox.", "He stays on the other side of the river."] },
+      { q: "What would have happened if 19th-century storytellers had cared more about children's feelings?", options: ["*The happy ending might be the standard one.", "The story would never have been told.", "The fox would be the hero."] },
+      { q: "What is Kolobok?", options: ["*A round loaf in a Russian story", "A Norwegian pancake", "A German cookie"] },
+      { q: "When was the first printed English version published?", options: ["*In 1875", "In 1675", "In 1975"] },
+      { q: "What is a cumulative tale?", options: ["*A story where each episode builds on the last", "A story with many different endings", "A story told by many people at once"] },
+      { q: "What does 'Their simplicity is deceptive' mean?", options: ["*They are deeper than they seem.", "They are not true.", "They are too simple for adults."] }
+    ],
+    vocab: [
+      ["canon", "a group of works that are accepted as important"],
+      ["taunt", "try to make someone angry with unkind or rude remarks"],
+      ["bolt", "run away suddenly"],
+      ["pursuer", "someone who is chasing another person"],
+      ["refrain", "a line repeated many times in a song or poem"],
+      ["insolent", "rude and not showing respect"],
+      ["ferry", "carry someone across water"],
+      ["diverge", "go in different directions"],
+      ["cunning", "clever in a way that tricks people"],
+      ["deceptive", "making something seem different from how it really is"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The fox [had been observing](observe) the chase from the start.",
+      "Each pursuer [is left](leave) behind as he runs away.",
+      "The passenger [is persuaded](persuade) to move onto the fox's snout.",
+      "Had storytellers been more concerned with children's feelings, the happy ending [might have become](might / become) the standard one.",
+      "If he [had stopped/'d stopped](stop) to think, he would never have trusted the fox.",
+      "The first English version [was published](publish) in 1875.",
+      "Similar stories [had been told](tell) aloud for generations before that.",
+      "In [–](a / the / –) Russia, [the](a / the / –) hero is a round loaf called Kolobok.",
+      "Children are used to [hearing](hear) the refrain again and again.",
+      "The faster he ran, the [more](much) boastful his song became."
+    ],
+    writing: "Compare The Gingerbread Man with Koblížek (150 to 200 words). How are they similar and different? Which ending do you prefer, and why?"
+  },
+  {
+    id: "redridinghood-a1",
+    audio: "audio/uk/redridinghood-a1.mp3",
+    audioUS: "audio/us/redridinghood-a1.mp3",
+    title: "Little Red Riding Hood",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Imperatives"],
+    intro: "A red hood, a basket of cakes and a very hungry wolf.",
+    text: `Once upon a time, there was a little girl. She always wore a red hood, so people called her Little Red Riding Hood.
+
+One day, her mother said, "Grandma is ill. Take her this basket of cakes. Don't stop in the forest!"
+
+In the forest, Red Riding Hood met a wolf. "Where are you going?" he asked. "To Grandma's house," she said.
+
+The wolf ran to Grandma's house first. Grandma saw him and hid in the wardrobe! The wolf put on Grandma's nightdress and got into her bed.
+
+Red Riding Hood came in. "Grandma, what big ears you have!" "All the better to hear you with!" "Grandma, what big teeth you have!" "All the better to eat you with!"
+
+Red Riding Hood screamed. A woodcutter heard her and ran into the house. The wolf jumped out of the window and ran away. He never came back.
+
+Grandma came out of the wardrobe, and they all ate the cakes together.`,
+    questions: [
+      { q: "Why did people call her Little Red Riding Hood?", options: ["*She always wore a red hood.", "She had red hair.", "She liked red cakes."] },
+      { q: "Why did she go to Grandma's house?", options: ["*Grandma was ill.", "It was Grandma's birthday.", "She was lost."] },
+      { q: "What did her mother say?", options: ["*Don't stop in the forest!", "Run fast!", "Talk to the wolf!"] },
+      { q: "Who did she meet in the forest?", options: ["*A wolf", "A woodcutter", "A fox"] },
+      { q: "Where did Grandma hide?", options: ["*In the wardrobe", "Under the bed", "In the kitchen"] },
+      { q: "What did the wolf put on?", options: ["*Grandma's nightdress", "A red hood", "A hat"] },
+      { q: "Who helped them?", options: ["*A woodcutter", "Her mother", "A policeman"] },
+      { q: "What did the wolf do at the end?", options: ["*He jumped out of the window and ran away.", "He ate the cakes.", "He fell asleep."] }
+    ],
+    vocab: [
+      ["hood", "the part of a coat that covers your head"],
+      ["basket", "a container for carrying things, with a handle"],
+      ["wolf", "a wild animal like a big dog"],
+      ["hide", "go where nobody can see you"],
+      ["wardrobe", "a tall cupboard for clothes"],
+      ["woodcutter", "a person who cuts trees in the forest"]
+    ],
+    gapBank: true,
+    gaps: [
+      "She always [wore](wear) a red hood.",
+      "\"[Take](take) her this basket of cakes.\"",
+      "Red Riding Hood [met](meet) a wolf in the forest.",
+      "Grandma [hid](hide) in the wardrobe.",
+      "The wolf [got](get) into Grandma's bed.",
+      "A woodcutter [heard](hear) her.",
+      "They all [ate](eat) the cakes together."
+    ],
+    writing: "Write 4 to 6 sentences. What do you take to someone who is ill? What do you say to them?"
+  },
+  {
+    id: "redridinghood-a2",
+    audio: "audio/uk/redridinghood-a2.mp3",
+    audioUS: "audio/us/redridinghood-a2.mp3",
+    title: "Little Red Riding Hood",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple", "Imperatives"],
+    intro: "A walk in the forest, a clever wolf and a grandma who knew exactly what to do.",
+    text: `Once upon a time, a little girl lived with her mother at the edge of a big forest. Her grandma made her a beautiful red coat with a hood, and the girl wore it every day. So everybody called her Little Red Riding Hood.
+
+One morning, her mother packed a basket with cake, apples and a bottle of juice. "Grandma has a bad cold," she said. "Take her this basket. Stay on the path, and don't talk to strangers!"
+
+Red Riding Hood walked into the forest. The sun was warm, and there were flowers everywhere. Soon a big grey wolf came out from behind a tree. "Good morning, little girl," he said in a friendly voice. "Where are you going?"
+
+"To my grandma's house. It's under the three big oak trees," she answered. She forgot her mother's words.
+
+"Why don't you pick some flowers for her?" said the wolf. Then he ran to Grandma's house by a shorter way.
+
+He knocked on the door. "It's me, Red Riding Hood!" he said in a high voice. But Grandma looked through the window and saw a big grey tail. She was a clever woman! She quickly hid in her big wardrobe. The wolf came in, found the bed empty, put on Grandma's nightcap and got into the bed.
+
+When Red Riding Hood arrived, she looked at the bed. "Grandma, what big ears you have!" "All the better to hear you with, my dear." "Grandma, what big eyes you have!" "All the better to see you with." "Grandma, what big teeth you have!" "All the better to eat you with!" And the wolf jumped out of the bed.
+
+Red Riding Hood screamed. At that moment, Grandma jumped out of the wardrobe with her umbrella. And a woodcutter ran in through the door with his axe. The wolf was so frightened that he jumped out of the window. He ran deep into the forest, and nobody ever saw him again.
+
+They all had cake and juice together. And Red Riding Hood never left the path again.`,
+    questions: [
+      { q: "Who made the red coat?", options: ["*Her grandma", "Her mother", "The woodcutter"] },
+      { q: "What was in the basket?", options: ["*Cake, apples and juice", "Bread and milk", "Flowers"] },
+      { q: "What did her mother tell her?", options: ["*Stay on the path and don't talk to strangers.", "Run as fast as you can.", "Pick some flowers."] },
+      { q: "Where was Grandma's house?", options: ["*Under the three big oak trees", "Next to the river", "In the village"] },
+      { q: "Why did the wolf tell her to pick flowers?", options: ["*So he could get to Grandma's house first", "Because he liked flowers", "Because Grandma wanted them"] },
+      { q: "How did Grandma know it was the wolf?", options: ["*She saw a big grey tail.", "She heard his deep voice.", "The woodcutter told her."] },
+      { q: "What did the wolf put on?", options: ["*Grandma's nightcap", "Grandma's coat", "The red hood"] },
+      { q: "What did Grandma have in her hand when she jumped out?", options: ["*An umbrella", "An axe", "A basket"] },
+      { q: "What happened to the wolf?", options: ["*He ran deep into the forest and never came back.", "He went to prison.", "He became Grandma's pet."] },
+      { q: "What did Red Riding Hood learn?", options: ["*To stay on the path", "To pick flowers", "To talk to wolves"] }
+    ],
+    vocab: [
+      ["edge", "the outside part of something"],
+      ["path", "a small, narrow way for walking"],
+      ["stranger", "a person you don't know"],
+      ["oak", "a big tree that is common in Europe"],
+      ["nightcap", "a soft hat that people wore in bed in the past"],
+      ["scream", "shout very loudly because you are afraid"],
+      ["axe", "a tool for cutting wood"],
+      ["frightened", "afraid"]
+    ],
+    gaps: [
+      "The girl [wore](wear) her red coat every day.",
+      "\"[Stay](stay) on the path!\" said her mother.",
+      "\"[Don't talk/Do not talk](not talk) to strangers.\"",
+      "Red Riding Hood [forgot](forget) her mother's words.",
+      "The wolf took a [shorter](short) way to Grandma's house.",
+      "Grandma quickly [hid](hide) in the wardrobe.",
+      "A woodcutter [ran](run) in through the door.",
+      "The wolf [was](be) so frightened that he jumped out of the window.",
+      "Grandma [is](be) a very clever woman!"
+    ],
+    writing: "Write the story from Grandma's point of view (50 to 80 words). What did you see through the window? What did you do?"
+  },
+  {
+    id: "redridinghood-b1",
+    audio: "audio/uk/redridinghood-b1.mp3",
+    audioUS: "audio/us/redridinghood-b1.mp3",
+    title: "Little Red Riding Hood",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
+    intro: "A girl who forgot her mother's warning, and a grandmother who didn't panic.",
+    text: `There was once a little girl who was loved by everyone who met her, but most of all by her grandmother, who had sewn her a cape of red velvet with a hood. The girl liked it so much that she refused to wear anything else, and so she became known as Little Red Riding Hood.
+
+One morning, her mother handed her a basket containing a fresh cake and a bottle of elderflower juice. 'Grandmother hasn't been well,' she said, 'and this will cheer her up. Go straight there, stay on the path and don't stop to chat with anyone you meet.' Red Riding Hood promised, and set off.
+
+Her grandmother lived in a cottage half an hour's walk into the forest. Red Riding Hood had only just entered the trees when a wolf stepped out in front of her. She had never seen a wolf before and had no idea how dangerous he was, so she answered his questions politely. Yes, she was going to her grandmother's. No, it wasn't far: under the three big oaks, beside the hazel hedge.
+
+'What a pity to hurry on such a lovely day,' said the wolf. 'Look at all these flowers. Wouldn't your grandmother love a bunch?' Red Riding Hood thought this was a delightful idea, and she wandered further and further from the path. Meanwhile, the wolf was racing to the cottage.
+
+Fortunately, Grandmother had been sitting by the window, knitting, and had seen a grey shape slipping between the trees. She was ill, but she wasn't foolish. When the wolf knocked and called out in a sweet, high voice, she didn't answer. Instead, she climbed quietly into the big wooden chest at the foot of her bed and pulled down the lid. Finding the room empty, the wolf put on her spare nightdress and cap, drew the curtains and lay down to wait.
+
+When Red Riding Hood finally arrived, she was surprised to find the door open and the room so dark. 'Grandmother, what big ears you have!' 'The better to hear you with, my child.' 'What big hands you have!' 'The better to hold you with.' 'And what a terribly big mouth you have!' 'The better to eat you with!'
+
+As the wolf sprang from the bed, the lid of the chest flew open, and Grandmother leapt out, waving her walking stick and shouting at the top of her voice. A huntsman who was passing heard the noise and burst in. Faced with an angry grandmother, a screaming girl and a man with a gun, the wolf fled through the window and was never seen in that part of the forest again.
+
+That afternoon, the three of them shared the cake. Red Riding Hood said to herself, 'If my mother tells me not to leave the path again, I will listen.'`,
+    questions: [
+      { q: "Who made the red cape?", options: ["*Her grandmother", "Her mother", "A tailor in the village"] },
+      { q: "What did her mother tell her to do?", options: ["*Go straight there and not chat with anyone", "Pick flowers on the way", "Take the long way"] },
+      { q: "Why did Red Riding Hood answer the wolf politely?", options: ["*She didn't know how dangerous he was.", "She liked wolves.", "Her mother told her to be polite to animals."] },
+      { q: "What did the wolf suggest?", options: ["*Picking flowers for her grandmother", "Going home", "Running to the cottage together"] },
+      { q: "What was Grandmother doing when she saw the wolf?", options: ["*Knitting by the window", "Sleeping", "Cooking"] },
+      { q: "Where did Grandmother hide?", options: ["*In a wooden chest", "In the wardrobe", "Under the bed"] },
+      { q: "What did the wolf do when he found the room empty?", options: ["*He put on her nightdress and waited.", "He left the cottage.", "He ate the cake."] },
+      { q: "What surprised Red Riding Hood when she arrived?", options: ["*The door was open and the room was dark.", "Her grandmother was in the garden.", "The wolf was at the door."] },
+      { q: "Who came to help?", options: ["*A huntsman who was passing", "Her mother", "A group of farmers"] },
+      { q: "What did Red Riding Hood decide at the end?", options: ["*To listen to her mother next time", "To visit the wolf", "To move to the forest"] }
+    ],
+    vocab: [
+      ["sew", "make or repair clothes with a needle and thread"],
+      ["cape", "a coat without sleeves"],
+      ["cheer up", "make someone feel happier"],
+      ["hazel", "a small tree that produces nuts"],
+      ["wander", "walk slowly without a clear direction"],
+      ["foolish", "not sensible"],
+      ["spring", "jump suddenly"],
+      ["flee", "run away from danger"]
+    ],
+    gaps: [
+      "Her grandmother [had sewn](sew) her a cape of red velvet.",
+      "Red Riding Hood [had never seen/'d never seen](never see) a wolf before.",
+      "Meanwhile, the wolf [was racing](race) to the cottage.",
+      "Grandmother [had been sitting](sit) by the window all morning.",
+      "If my mother [tells](tell) me not to leave the path again, I will listen.",
+      "If Grandmother [hadn't seen/had not seen](not see) the wolf, she wouldn't have hidden.",
+      "A huntsman who [was passing](pass) heard the noise.",
+      "The wolf [was never seen](never / see) in that part of the forest again.",
+      "She wandered [further/farther](far) and further from the path."
+    ],
+    writing: "Write a newspaper report about the events at the cottage (100 to 130 words). Include a headline and quotes from Grandmother and the huntsman."
+  },
+  {
+    id: "redridinghood-b2",
+    audio: "audio/uk/redridinghood-b2.mp3",
+    audioUS: "audio/us/redridinghood-b2.mp3",
+    title: "Little Red Riding Hood",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "The story of the girl in red, retold with a happy ending, and the surprising history of its many versions.",
+    text: `Few images in European storytelling are as instantly recognisable as a small figure in a red hood walking alone into a dark forest. The story is so familiar that we rarely stop to ask why it has lasted, or how much it has changed along the way.
+
+In the version told here, a girl famous for the scarlet hood her grandmother had made her is sent through the woods with a basket of cake and wine for the old woman, who has fallen ill. Her mother's instructions are clear: keep to the path and don't talk to strangers. Within minutes, both rules have been broken. A wolf, charming and apparently harmless, learns exactly where the grandmother lives and persuades the girl to linger, gathering flowers, while he races ahead.
+
+The grandmother, however, has been watching the forest from her window and has recognised the visitor for what he is. Rather than opening the door, she slips into a large wooden chest and waits. The wolf, finding the bed conveniently empty, disguises himself in her nightclothes and settles under the covers. The scene that follows is one of the most quoted dialogues in children's literature, as the girl remarks in growing bewilderment on her grandmother's enormous ears, eyes, hands and, finally, teeth. At the crucial moment, the chest bursts open, the grandmother emerges brandishing her walking stick, and a passing huntsman, alerted by the commotion, rushes in. Outnumbered and humiliated, the wolf escapes through the window and is never seen again.
+
+This gentle ending is a fairly recent invention, yet it has older roots than one might think. Charles Perrault's version of 1697, the first to appear in print, had no rescue at all. It ended abruptly with the wolf's triumph and a short moral warning young women about smooth-talking strangers. More than a century later, in 1812, the Brothers Grimm published a gentler version in which a huntsman sets everything right. Most surprisingly, folklorists have collected oral versions from rural France, sometimes called The Story of Grandmother, in which the heroine needs no rescuer at all. Realising who is in the bed, she claims she must step outside, and when the wolf ties a woollen thread to her foot to stop her escaping, she calmly ties it to a plum tree and runs home.
+
+Each version reflects the anxieties and values of its time. Perrault's moral makes it clear that his 'wolf' stands for a charming but dangerous man. The Grimms' heroine ends by promising never to leave the path again, a lesson in obedience. The peasant storytellers, by contrast, celebrated a girl's quick thinking. Had Perrault's bleak version been the only one to survive, the story might now seem far too frightening for young readers. Instead, it has proved endlessly adaptable, and today's tellers, like the grandmother in her wooden chest, have found their own way to outwit the wolf.`,
+    questions: [
+      { q: "What does the writer say about how familiar the story is?", options: ["*We rarely ask why it has lasted or changed.", "Most people have never heard it.", "It hasn't changed for centuries."] },
+      { q: "Which two rules does the girl break?", options: ["*Keeping to the path and not talking to strangers", "Not eating the cake and not picking flowers", "Coming home early and taking the short way"] },
+      { q: "Why does the wolf persuade the girl to gather flowers?", options: ["*To get to the grandmother's house first", "Because he is kind", "To make the grandmother happy"] },
+      { q: "How does the grandmother protect herself?", options: ["*She hides in a wooden chest.", "She locks the door.", "She runs to the village."] },
+      { q: "What brings the huntsman into the cottage?", options: ["*The noise of the commotion", "A letter from the mother", "The smell of cake"] },
+      { q: "How did Perrault's 1697 version end?", options: ["*With the wolf's triumph and a moral warning", "With a huntsman rescuing everyone", "With the girl tricking the wolf"] },
+      { q: "What happens in the Grimms' version?", options: ["*A huntsman sets everything right.", "The wolf wins.", "The girl ties a thread to a plum tree."] },
+      { q: "How does the heroine escape in The Story of Grandmother?", options: ["*She ties the wolf's thread to a tree and runs home.", "A hunter saves her.", "She hides in a chest."] },
+      { q: "What does the 'wolf' stand for in Perrault's moral?", options: ["*A charming but dangerous man", "A hungry animal", "A strict parent"] },
+      { q: "What did the peasant storytellers celebrate?", options: ["*A girl's quick thinking", "Obedience to parents", "The cleverness of wolves"] },
+      { q: "What would have happened if only Perrault's version had survived?", options: ["*The story might seem too frightening for children.", "The story would be more popular.", "There would be no wolf in it."] },
+      { q: "What comparison does the writer make in the final sentence?", options: ["*Modern storytellers, like the grandmother, outwit the wolf in their own way.", "Wolves are cleverer than people.", "All versions of the story are the same."] }
+    ],
+    vocab: [
+      ["scarlet", "bright red"],
+      ["linger", "stay somewhere longer than necessary"],
+      ["disguise", "change your appearance so people won't recognise you"],
+      ["bewilderment", "a feeling of being very confused"],
+      ["brandish", "wave something in the air, often as a threat"],
+      ["commotion", "sudden noise and confusion"],
+      ["humiliated", "made to feel stupid or ashamed"],
+      ["predator", "an animal or person that hunts or harms others"],
+      ["bleak", "without hope; very sad"],
+      ["outwit", "defeat someone by being cleverer"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The girl wore the hood her grandmother [had made/'d made](make) her.",
+      "Within minutes, both rules [have been broken](break).",
+      "The grandmother [has recognised/'s recognised](recognise) the visitor for what he is.",
+      "Perrault's version was the first [to appear](appear) in print.",
+      "Oral versions [have been collected](collect) in rural France.",
+      "Had Perrault's version been the only one to survive, the story [might now seem](might / now / seem) too frightening.",
+      "If the girl [had stayed/'d stayed](stay) on the path, the wolf wouldn't have found the cottage.",
+      "In [the](a / the / –) Grimms' version, [a](a / the / –) huntsman saves the girl.",
+      "The heroine is used to [thinking](think) quickly.",
+      "The bigger the teeth, the [more](much) worried the girl became."
+    ],
+    writing: "Write your own version of Little Red Riding Hood set in the modern world (150 to 200 words). Who or what is the 'wolf'? How does the heroine outwit it?"
+  },
+  {
+    id: "jackbeanstalk-a1",
+    audio: "audio/uk/jackbeanstalk-a1.mp3",
+    audioUS: "audio/us/jackbeanstalk-a1.mp3",
+    title: "Jack and the Beanstalk",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "Five magic beans, a giant beanstalk and a castle in the clouds.",
+    text: `Once upon a time, a boy called Jack lived with his mother. They were very poor. One day, his mother said, "Take our cow to the market and sell her."
+
+On the way, Jack met an old man. "I can give you five magic beans for your cow," he said. Jack took the beans. His mother was very angry, and she threw the beans out of the window.
+
+In the morning, there was a giant beanstalk in the garden. It went up into the clouds! Jack climbed it. At the top, there was a big castle. A giant lived there. He had a hen, and the hen laid golden eggs!
+
+The giant came home. "Fee-fi-fo-fum!" he shouted. Jack hid. When the giant was asleep, Jack took the hen and climbed down the beanstalk.
+
+The giant ran after him. Jack cut the beanstalk with an axe. The giant went back up into the clouds, and he never came down again. Jack and his mother were never poor again.`,
+    questions: [
+      { q: "Who did Jack live with?", options: ["*His mother", "His father", "A giant"] },
+      { q: "What did his mother tell him to sell?", options: ["*Their cow", "Their house", "Some beans"] },
+      { q: "What did Jack get for the cow?", options: ["*Five magic beans", "Some money", "A hen"] },
+      { q: "What did his mother do with the beans?", options: ["*She threw them out of the window.", "She cooked them.", "She sold them."] },
+      { q: "What was in the garden in the morning?", options: ["*A giant beanstalk", "A big castle", "A cow"] },
+      { q: "What did the hen lay?", options: ["*Golden eggs", "Magic beans", "White eggs"] },
+      { q: "When did Jack take the hen?", options: ["*When the giant was asleep", "When the giant was eating", "In the morning"] },
+      { q: "What did the giant do at the end?", options: ["*He went back up into the clouds.", "He came to Jack's house.", "He became Jack's friend."] }
+    ],
+    vocab: [
+      ["poor", "with very little money"],
+      ["market", "a place where people buy and sell things"],
+      ["bean", "a seed that you can grow or eat"],
+      ["giant", "a very, very big person in stories"],
+      ["beanstalk", "the tall stem of a bean plant"],
+      ["hen", "a female chicken"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Jack [lived](live) with his mother.",
+      "\"[Take](take) our cow to the market.\"",
+      "Jack [met](meet) an old man.",
+      "His mother [threw](throw) the beans out of the window.",
+      "[There was](there / be) a big castle in the clouds.",
+      "Jack [climbed](climb) down the beanstalk.",
+      "Jack [cut](cut) the beanstalk with an axe."
+    ],
+    writing: "Write 4 to 6 sentences. You have one magic bean. What grows from it? Where does it take you?"
+  },
+  {
+    id: "jackbeanstalk-a2",
+    audio: "audio/uk/jackbeanstalk-a2.mp3",
+    audioUS: "audio/us/jackbeanstalk-a2.mp3",
+    title: "Jack and the Beanstalk",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives", "Imperatives"],
+    intro: "A cow for five beans: the worst deal ever, or the best?",
+    text: `Once upon a time, a poor woman lived in a small cottage with her son, Jack. They had only one thing: a cow called Milky-White. One morning, the cow stopped giving milk. "Take her to the market and sell her," said Jack's mother. "Get a good price!"
+
+On the way, Jack met a strange little man. "That's a fine cow," said the man. "I can give you these five beans for her. They're magic!" Jack thought it was a great deal, and he went home happily.
+
+His mother was not happy at all. "Beans? You silly boy!" she cried. She threw the beans out of the window, and Jack went to bed without dinner.
+
+The next morning, Jack's room was dark. He looked out of the window and saw a huge beanstalk. It was taller than the trees and went right up into the clouds. Jack started to climb.
+
+At the top, he found a road. At the end of the road, there was an enormous castle. A giant's wife opened the door. She was kind, and she gave Jack some bread. "Hide!" she said suddenly. "My husband is coming!"
+
+The floor shook, and a giant came in. "Fee-fi-fo-fum, I smell the blood of an Englishman!" he roared. "It's only your dinner," said his wife. After dinner, the giant put a little brown hen on the table. "Lay!" he said, and the hen laid a golden egg. Then he fell asleep.
+
+Jack picked up the hen and ran. The hen clucked loudly, and the giant woke up. Jack climbed down the beanstalk as fast as he could, and the giant came after him. "Mother, the axe!" Jack shouted. He cut the beanstalk, and it fell down with a crash. Up in the clouds, the giant was stuck. He shouted and stamped, but he couldn't come down.
+
+From then on, the hen laid a golden egg every day. Jack and his mother bought a new cow and lived happily ever after.`,
+    questions: [
+      { q: "Why did Jack's mother want to sell the cow?", options: ["*The cow stopped giving milk.", "The cow was too old.", "She wanted a horse."] },
+      { q: "What did the little man give Jack?", options: ["*Five beans", "Some gold", "A hen"] },
+      { q: "How did Jack's mother react?", options: ["*She was angry and threw the beans away.", "She was very happy.", "She planted the beans."] },
+      { q: "Why was Jack's room dark in the morning?", options: ["*A huge beanstalk was outside the window.", "It was night.", "There was a storm."] },
+      { q: "Who opened the castle door?", options: ["*The giant's wife", "The giant", "A little man"] },
+      { q: "What did the giant's wife give Jack?", options: ["*Some bread", "A golden egg", "A hen"] },
+      { q: "What did the giant say when he came in?", options: ["*Fee-fi-fo-fum!", "Hello, Jack!", "Where is my hen?"] },
+      { q: "Why did the giant wake up?", options: ["*The hen clucked loudly.", "Jack sneezed.", "His wife called him."] },
+      { q: "What happened when Jack cut the beanstalk?", options: ["*The giant was stuck in the clouds.", "The giant fell into the garden.", "The castle fell down."] },
+      { q: "What did Jack and his mother buy?", options: ["*A new cow", "A castle", "More beans"] }
+    ],
+    vocab: [
+      ["cottage", "a small house in the country"],
+      ["price", "how much money you pay for something"],
+      ["deal", "an agreement to buy, sell or swap something"],
+      ["huge", "very big"],
+      ["enormous", "extremely big"],
+      ["shake", "move quickly up and down or from side to side"],
+      ["cluck", "make the sound of a hen"],
+      ["stuck", "not able to move"]
+    ],
+    gaps: [
+      "\"[Sell](sell) the cow at the market.\"",
+      "Jack [thought](think) it was a great deal.",
+      "His mother [threw](throw) the beans out of the window.",
+      "The beanstalk was [taller](tall) than the trees.",
+      "\"[Hide](hide)!\" said the giant's wife.",
+      "The floor [shook](shake) when the giant came in.",
+      "The hen [laid](lay) a golden egg.",
+      "Jack climbed down as fast as he [could](can).",
+      "It was [the biggest](big) castle in the world."
+    ],
+    writing: "You are Jack's mother. Write a message to a friend about the beanstalk (50 to 80 words). What happened? How do you feel now?"
+  },
+  {
+    id: "jackbeanstalk-b1",
+    audio: "audio/uk/jackbeanstalk-b1.mp3",
+    audioUS: "audio/us/jackbeanstalk-b1.mp3",
+    title: "Jack and the Beanstalk",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
+    intro: "A boy who made a terrible deal, climbed into the clouds and came back with a fortune.",
+    text: `There was once a poor woman whose only possessions were a tiny cottage, a lazy but good-natured son called Jack, and a cow named Milky-White. One spring morning, the cow gave no milk, and Jack's mother decided there was nothing to do but sell her. 'Make sure you get a good price,' she warned him. 'It's all we have.'
+
+Jack hadn't gone far when he met a funny-looking old man, who greeted him by name. 'Where are you off to, Jack?' 'To the market, to sell our cow.' 'Well,' said the man, opening his hand to reveal five strange, speckled beans, 'I'll swap you these for her. Plant them tonight, and by morning they'll reach the sky.' It sounded far too good to miss, so Jack agreed.
+
+When he got home and proudly showed his mother the beans, she was furious. She flung them out of the window and sent Jack to bed without any supper. He lay awake for a long time, feeling foolish.
+
+When he woke up, his room was strangely green and shady. Outside, an enormous beanstalk had grown up overnight, its leaves as big as umbrellas, its top lost among the clouds. Without a second thought, Jack began to climb.
+
+At the top, he found a long white road leading to a castle. On the doorstep stood a very tall woman. She warned him that her husband was a giant who had a terrible temper, but she felt sorry for the hungry boy and gave him breakfast. Jack was just finishing his porridge when the whole castle began to tremble. 'Quick, into the oven!' cried the woman.
+
+The giant stamped in, sniffing the air. 'Fee-fi-fo-fum! I smell the blood of an Englishman!' 'Nonsense, dear,' said his wife. 'You can smell the bacon I've been cooking.' After eating an enormous breakfast, the giant took out a small hen. 'Lay,' he ordered, and it laid an egg of solid gold. Soon he was snoring.
+
+Jack crept out, grabbed the hen and ran. He was halfway down the beanstalk when he heard a roar above him. The giant had woken up and was climbing after him, shaking the whole plant. 'Mother! The axe!' Jack yelled. He reached the ground, swung the axe, and with a great crack, the beanstalk began to fall. The giant, seeing what was happening, scrambled back up to the clouds just in time, and the beanstalk crashed down across the garden without him.
+
+The giant never found another way down. As for Jack and his mother, the hen laid a golden egg every morning, and they were never hungry again. Jack, who had learned his lesson, always checked the price of things after that.`,
+    questions: [
+      { q: "Why did Jack's mother decide to sell the cow?", options: ["*The cow gave no milk.", "They needed a horse.", "The cow was ill."] },
+      { q: "What did the old man promise about the beans?", options: ["*They would reach the sky by morning.", "They would turn into gold.", "They were good to eat."] },
+      { q: "How did Jack feel when he went to bed?", options: ["*Foolish", "Proud", "Excited"] },
+      { q: "Why was Jack's room green and shady?", options: ["*The beanstalk had grown outside.", "It was raining.", "His mother had painted it."] },
+      { q: "Why did the giant's wife help Jack?", options: ["*She felt sorry for the hungry boy.", "Jack paid her.", "She didn't like her husband."] },
+      { q: "Where did Jack hide?", options: ["*In the oven", "Under the table", "In a cupboard"] },
+      { q: "What did the wife say the giant could smell?", options: ["*Bacon", "Bread", "Porridge"] },
+      { q: "What was Jack doing when the giant woke up?", options: ["*Climbing down the beanstalk", "Eating breakfast", "Hiding in the oven"] },
+      { q: "What happened to the giant at the end?", options: ["*He climbed back to the clouds and stayed there.", "He fell into the garden.", "He followed Jack home."] },
+      { q: "What lesson did Jack learn?", options: ["*To check the price of things", "Never to climb plants", "To be kind to giants"] }
+    ],
+    vocab: [
+      ["possessions", "things that you own"],
+      ["good-natured", "kind and friendly"],
+      ["speckled", "covered with small spots"],
+      ["fling", "throw something with force"],
+      ["tremble", "shake slightly"],
+      ["sniff", "breathe in through your nose to smell something"],
+      ["creep", "move slowly and quietly"],
+      ["scramble", "climb quickly using your hands and feet"]
+    ],
+    gaps: [
+      "Jack [hadn't gone/had not gone](not go) far when he met an old man.",
+      "If you [plant](plant) them tonight, they'll reach the sky by morning.",
+      "An enormous beanstalk [had grown/'d grown](grow) up overnight.",
+      "Jack [was just finishing](just finish) his porridge when the castle began to tremble.",
+      "\"You can smell the bacon I [have been cooking/'ve been cooking](cook).\"",
+      "He [was](be) halfway down the beanstalk when he heard a roar.",
+      "If Jack [hadn't cut/had not cut](not cut) the beanstalk, the giant would have reached the ground.",
+      "The leaves were as big [as](as / than) umbrellas.",
+      "The hen laid an egg of [solid](solidly / solid) gold."
+    ],
+    writing: "Was Jack a hero or a thief? Write your opinion (100 to 130 words) and give reasons from the story."
+  },
+  {
+    id: "jackbeanstalk-b2",
+    audio: "audio/uk/jackbeanstalk-b2.mp3",
+    audioUS: "audio/us/jackbeanstalk-b2.mp3",
+    title: "Jack and the Beanstalk",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Hero or thief? The puzzling morality of one of England's favourite tales.",
+    text: `Jack and the Beanstalk is the quintessential English fairy tale: a story of a cheerful, slightly hopeless boy who trades the family's last cow for a handful of beans and climbs his way to a fortune. It is also, on closer inspection, a rather awkward story to explain to children.
+
+The plot is well known. Jack, sent to market by his mother, is persuaded by a mysterious stranger to exchange the cow for five 'magic' beans. His mother, understandably, hurls them out of the window in despair. Overnight, a colossal beanstalk sprouts into the clouds. Jack climbs it and arrives at the castle of a giant, whose wife, taking pity on the boy, feeds him and hides him in the oven when her husband returns, roaring his famous rhyme: 'Fee-fi-fo-fum, I smell the blood of an Englishman!' In the best-known version, Jack makes three trips up the beanstalk, each time escaping with a treasure: a bag of gold coins, a hen that lays golden eggs and finally a magical harp that sings by itself. On the last trip, the harp cries out for its master, and the giant gives chase. Jack scrambles down, calls for an axe and chops through the stalk.
+
+Here, many modern retellings, including the one on this site, choose a gentler conclusion: the giant retreats to the clouds and is simply left stranded there, while Jack and his mother live in comfort. Older versions were less merciful, but the more interesting question is not how the giant ends up but why Jack deserves his reward at all. After all, he enters a stranger's home, accepts his wife's hospitality and repeatedly steals from him.
+
+Early writers were clearly troubled by this. In a version published by Benjamin Tabart in 1807, a fairy appears to Jack and reveals that the giant had once robbed Jack's father of all his treasures, so that Jack is merely reclaiming his inheritance. Had Tabart not added this explanation, the story might have struggled to win the approval of respectable parents. Joseph Jacobs, who collected English folk tales in 1890, left the fairy out and followed the version he remembered hearing as a child.
+
+Perhaps that is the point. Fairy tales are not instruction manuals for good behaviour; they are stories about risk, luck and the triumph of the small over the large. Jack wins because he dares, because he improvises and because the powerful figure in the castle is careless with his treasures. For readers who are themselves small in a world run by giants, that may be satisfaction enough, even if it leaves a few questions unanswered.`,
+    questions: [
+      { q: "Why does the writer call the story 'awkward' to explain to children?", options: ["*Jack is rewarded for stealing.", "The story is too long.", "Giants are too frightening."] },
+      { q: "Why does Jack's mother throw the beans away?", options: ["*She is in despair at the bad deal.", "She thinks they are poisonous.", "She wants them to grow."] },
+      { q: "What does the giant's wife do?", options: ["*She feeds Jack and hides him.", "She tells the giant about Jack.", "She chases Jack away."] },
+      { q: "What are the three treasures in the best-known version?", options: ["*Gold coins, a hen and a singing harp", "A cow, a hen and a castle", "Beans, gold and an axe"] },
+      { q: "What causes the giant to chase Jack on the last trip?", options: ["*The harp cries out for its master.", "The hen clucks loudly.", "His wife wakes him."] },
+      { q: "How do many modern retellings end?", options: ["*The giant is left stranded in the clouds.", "The giant and Jack become friends.", "Jack moves to the castle."] },
+      { q: "What is 'the more interesting question', according to the writer?", options: ["*Why Jack deserves his reward", "How tall the beanstalk was", "Who the stranger was"] },
+      { q: "What did Tabart add in 1807?", options: ["*An explanation that the treasures had belonged to Jack's father", "A second giant", "A happy ending for the giant"] },
+      { q: "Why might Tabart have added this?", options: ["*To make the story acceptable to respectable parents", "To make it longer", "To make it more frightening"] },
+      { q: "Which version did Joseph Jacobs follow?", options: ["*The one he remembered hearing as a child", "Tabart's version with the fairy", "A version from a German book"] },
+      { q: "According to the writer, what are fairy tales NOT?", options: ["*Instruction manuals for good behaviour", "Stories about risk and luck", "Stories about the small defeating the large"] },
+      { q: "Why might the story satisfy young readers?", options: ["*They are small in a world run by 'giants'.", "They like farming.", "They admire giants."] }
+    ],
+    vocab: [
+      ["quintessential", "being the most typical example of something"],
+      ["on closer inspection", "when you look more carefully"],
+      ["hurl", "throw something with great force"],
+      ["colossal", "extremely large"],
+      ["stranded", "left in a place you cannot leave"],
+      ["merciful", "showing kindness to someone you could punish"],
+      ["reclaim", "get back something that was yours"],
+      ["inheritance", "money or property that passes to you from your family"],
+      ["justification", "a good reason for doing something"],
+      ["improvise", "do something without planning, using what is available"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Jack [is persuaded](persuade) to exchange the cow for five beans.",
+      "The giant [had once stolen/'d once stolen](once / steal) the treasures, according to Tabart.",
+      "The giant is simply left [stranded](strand) in the clouds.",
+      "Had Tabart not added the fairy, the story [might have struggled](might / struggle) to win approval.",
+      "If Jack [hadn't sold/had not sold](not sell) the cow, he would never have found the castle.",
+      "English folk tales [were collected](collect) by Joseph Jacobs in 1890.",
+      "He followed the version he [had heard/'d heard](hear) as a child.",
+      "[–](a / the / –) Fairy tales are not instruction manuals for [–](a / the / –) good behaviour.",
+      "The giant was used to [counting](count) his gold every evening.",
+      "The higher Jack climbed, the [smaller](small) his house looked."
+    ],
+    writing: "Write an essay (150 to 200 words): 'Should fairy tales teach children how to behave?' Use Jack and the Beanstalk and one other story as examples. Include at least one third or mixed conditional."
+  },
+  {
+    id: "goldilocks-a1",
+    audio: "audio/uk/goldilocks-a1.mp3",
+    audioUS: "audio/us/goldilocks-a1.mp3",
+    title: "Goldilocks and the Three Bears",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives"],
+    intro: "Too hot, too cold, just right! A girl visits a house in the forest.",
+    text: `Once upon a time, three bears lived in a little house in the forest. There was a big Daddy Bear, a middle-sized Mummy Bear and a small Baby Bear.
+
+One morning, their porridge was too hot. So they went for a walk.
+
+A girl with golden hair came to the house. Her name was Goldilocks. The door was open, so she went in.
+
+She tried the porridge. Daddy Bear's porridge was too hot. Mummy Bear's porridge was too cold. Baby Bear's porridge was just right, and she ate it all!
+
+Then she sat on the chairs. Baby Bear's chair was the smallest, and it broke! Then she went upstairs and fell asleep in Baby Bear's bed.
+
+The bears came home. "Someone ate my porridge!" cried Baby Bear. Goldilocks woke up. She saw the bears and said, "I'm very sorry!"
+
+Baby Bear smiled. Goldilocks helped him make a new chair, and they became good friends.`,
+    questions: [
+      { q: "Where did the three bears live?", options: ["*In a little house in the forest", "In a cave", "In a big town"] },
+      { q: "Why did the bears go for a walk?", options: ["*Their porridge was too hot.", "It was a sunny day.", "They wanted to visit Goldilocks."] },
+      { q: "What colour was Goldilocks's hair?", options: ["*Golden", "Brown", "Red"] },
+      { q: "Whose porridge was just right?", options: ["*Baby Bear's", "Mummy Bear's", "Daddy Bear's"] },
+      { q: "What happened to Baby Bear's chair?", options: ["*It broke.", "It was too big.", "It was too hard."] },
+      { q: "Where did Goldilocks fall asleep?", options: ["*In Baby Bear's bed", "On a chair", "In the kitchen"] },
+      { q: "What did Goldilocks say to the bears?", options: ["*I'm very sorry!", "Go away!", "Good night!"] },
+      { q: "What did Goldilocks and Baby Bear make?", options: ["*A new chair", "More porridge", "A new bed"] }
+    ],
+    vocab: [
+      ["bear", "a big wild animal with thick fur"],
+      ["porridge", "a hot breakfast made from oats and milk"],
+      ["middle-sized", "not big and not small"],
+      ["just right", "perfect, not too much and not too little"],
+      ["break", "fall into pieces"],
+      ["upstairs", "on the higher floor of a house"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Three bears [lived](live) in a little house.",
+      "They [went](go) for a walk.",
+      "A girl with golden hair [came](come) to the house.",
+      "Daddy Bear's porridge was too [hot](hot).",
+      "Baby Bear's chair was [the smallest](small).",
+      "She [fell](fall) asleep in Baby Bear's bed.",
+      "They [became](become) good friends."
+    ],
+    writing: "Write 4 to 6 sentences. You find an empty house in the forest. What do you see inside? What do you do?"
+  },
+  {
+    id: "goldilocks-a2",
+    audio: "audio/uk/goldilocks-a2.mp3",
+    audioUS: "audio/us/goldilocks-a2.mp3",
+    title: "Goldilocks and the Three Bears",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives", "Present Simple"],
+    intro: "A curious girl, three bowls of porridge and a very surprised family of bears.",
+    text: `Once upon a time, in a small wooden house in the middle of a forest, there lived three bears. Father Bear was very big and had a deep, loud voice. Mother Bear was middle-sized and had a softer voice. Baby Bear was small and had a tiny, squeaky voice.
+
+Every morning, the bears ate porridge for breakfast. One day, Mother Bear made the porridge, but it was too hot to eat. "Let's go for a walk in the forest," said Father Bear. "When we come back, it can be just right."
+
+At the same time, a little girl called Goldilocks was in the forest. She saw the little house and looked through the window. There was nobody inside. She was curious, so she opened the door and walked in.
+
+On the table, there were three bowls of porridge. Goldilocks was hungry. She tasted the porridge in the biggest bowl. "Ouch! Too hot!" Then she tasted the porridge in the middle bowl. "Yuck! Too cold!" Then she tasted the porridge in the smallest bowl. "Mmm, just right!" And she ate it all up.
+
+Next, she wanted to sit down. Father Bear's chair was too hard, and Mother Bear's chair was too soft. Baby Bear's chair was just right, but Goldilocks was heavier than Baby Bear. Crack! The chair broke into pieces.
+
+Goldilocks was tired now, so she went upstairs. She lay on the biggest bed, then on the middle bed, and finally on the smallest bed. It was perfect, and she fell asleep.
+
+When the bears came home, they saw the empty bowl and the broken chair. Then they went upstairs. "Someone is sleeping in my bed!" squeaked Baby Bear.
+
+Goldilocks opened her eyes and saw three bears. She jumped out of bed. "I'm so sorry," she said. "I didn't ask, and that was wrong." The bears were surprised, but they forgave her. The next day, Goldilocks came back with her dad. They brought a new chair for Baby Bear and a big jar of honey for everyone.`,
+    questions: [
+      { q: "How was Baby Bear's voice different?", options: ["*It was tiny and squeaky.", "It was deep and loud.", "It was soft and quiet."] },
+      { q: "Why did the bears go for a walk?", options: ["*The porridge was too hot to eat.", "They wanted to find honey.", "They saw Goldilocks."] },
+      { q: "Why did Goldilocks go into the house?", options: ["*She was curious, and nobody was inside.", "The bears invited her.", "It started to rain."] },
+      { q: "What was wrong with the porridge in the middle bowl?", options: ["*It was too cold.", "It was too hot.", "It was too sweet."] },
+      { q: "Why did Baby Bear's chair break?", options: ["*Goldilocks was heavier than Baby Bear.", "It was very old.", "Father Bear sat on it."] },
+      { q: "What was wrong with Mother Bear's chair?", options: ["*It was too soft.", "It was too hard.", "It was too small."] },
+      { q: "What did the bears see first when they came home?", options: ["*The empty bowl and the broken chair", "Goldilocks in bed", "The open window"] },
+      { q: "What did Goldilocks say when she woke up?", options: ["*She said sorry because she didn't ask.", "She shouted for help.", "She asked for more porridge."] },
+      { q: "How did the bears react?", options: ["*They forgave her.", "They chased her away.", "They called the police."] },
+      { q: "What did Goldilocks and her dad bring?", options: ["*A new chair and a jar of honey", "Three bowls of porridge", "A new bed"] }
+    ],
+    vocab: [
+      ["squeaky", "high and thin, like the sound of a mouse"],
+      ["curious", "wanting to know or see new things"],
+      ["bowl", "a round dish for soup or porridge"],
+      ["taste", "eat a little of something to see if it's good"],
+      ["heavy", "difficult to lift; it weighs a lot"],
+      ["crack", "the sound of something breaking"],
+      ["forgive", "stop being angry with someone"],
+      ["jar", "a glass container for food, like honey or jam"]
+    ],
+    gaps: [
+      "Father Bear [had](have) a deep, loud voice.",
+      "The porridge [was](be) too hot to eat.",
+      "Goldilocks [saw](see) the little house.",
+      "She tasted the porridge in [the biggest](big) bowl.",
+      "Goldilocks was [heavier](heavy) than Baby Bear.",
+      "She [lay](lie) on the smallest bed.",
+      "\"Someone [is sleeping](sleep) in my bed!\" squeaked Baby Bear.",
+      "\"I [didn't ask/did not ask](not ask), and that was wrong.\"",
+      "The bears [forgave](forgive) her."
+    ],
+    writing: "You are Baby Bear. Write about the day Goldilocks came to your house (50 to 80 words). How did you feel?"
+  },
+  {
+    id: "goldilocks-b1",
+    audio: "audio/uk/goldilocks-b1.mp3",
+    audioUS: "audio/us/goldilocks-b1.mp3",
+    title: "Goldilocks and the Three Bears",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Comparatives & Superlatives"],
+    intro: "A girl who couldn't resist an open door, and how 'just right' became a scientific idea.",
+    text: `Deep in a forest, in a tidy little cottage, there lived three bears: a great big Father Bear, a middle-sized Mother Bear and a wee Baby Bear. Each had a bowl for porridge, a chair to sit in and a bed to sleep in, all of exactly the right size.
+
+One morning, Mother Bear had made a pot of porridge, but it was far too hot to eat. While it was cooling, the bears decided to take a stroll through the woods.
+
+They hadn't been gone long when a girl with hair the colour of sunshine came wandering along the path. Her name was Goldilocks, and she was the kind of child who could never resist finding out what was behind a closed door. She knocked, and when nobody answered, she pushed the door open and stepped inside.
+
+The smell of porridge was irresistible. She tried Father Bear's, but it burnt her tongue. Mother Bear's was so cold and lumpy that she pulled a face. Baby Bear's, however, was neither too hot nor too cold, and before she knew it, the bowl was empty. Feeling pleased with herself, she tried the chairs. The largest was too hard and the middle one was too squashy, but the smallest was perfect, until it gave a loud crack and collapsed beneath her.
+
+By now Goldilocks was feeling sleepy, so she climbed the stairs. The biggest bed was too high and the middle bed too soft, but the little bed was so comfortable that she was asleep in seconds.
+
+Not long afterwards, the bears returned. 'Somebody has been eating my porridge!' growled Father Bear. 'Somebody has been eating mine,' said Mother Bear. 'And somebody has eaten mine all up!' wailed Baby Bear. When they found the broken chair, Baby Bear burst into tears. Then they crept upstairs and discovered a sleeping girl with golden curls on Baby Bear's pillow.
+
+Goldilocks woke to find three furry faces staring at her. For a moment, nobody moved. Then, instead of running away as she wanted to, she took a deep breath and apologised. She explained that she had been lost and hungry, and she admitted that she had behaved very badly. The bears, who were kind-hearted, accepted her apology. The following week, she came back with a basket of muffins and helped Father Bear mend the little chair.
+
+The story has given English a useful expression. Today, scientists use the term 'Goldilocks zone' to describe the area around a star where a planet is neither too hot nor too cold for liquid water, and therefore, perhaps, for life.`,
+    questions: [
+      { q: "Why did the bears go for a walk?", options: ["*They were waiting for the porridge to cool.", "They wanted to find Goldilocks.", "They had no breakfast."] },
+      { q: "What kind of child was Goldilocks?", options: ["*Very curious", "Very shy", "Very lazy"] },
+      { q: "Why did she push the door open?", options: ["*Nobody answered when she knocked.", "The bears invited her in.", "She heard a noise inside."] },
+      { q: "What was wrong with Mother Bear's porridge?", options: ["*It was cold and lumpy.", "It was too hot.", "It was too sweet."] },
+      { q: "What happened to the smallest chair?", options: ["*It collapsed.", "It was too hard.", "It was too big."] },
+      { q: "Why was the biggest bed not good for her?", options: ["*It was too high.", "It was too soft.", "It was too small."] },
+      { q: "How did Baby Bear react to the broken chair?", options: ["*He burst into tears.", "He laughed.", "He was angry with his mother."] },
+      { q: "What did Goldilocks do when she woke up?", options: ["*She apologised.", "She ran away.", "She hid under the bed."] },
+      { q: "How did Goldilocks make up for her behaviour?", options: ["*She brought muffins and helped mend the chair.", "She paid the bears.", "She made new porridge."] },
+      { q: "What is a 'Goldilocks zone'?", options: ["*An area around a star where water can be liquid", "A forest where bears live", "A very hot part of space"] }
+    ],
+    vocab: [
+      ["stroll", "a slow, relaxed walk"],
+      ["resist", "stop yourself from doing something you want to do"],
+      ["irresistible", "so attractive that you can't say no"],
+      ["lumpy", "with small hard pieces in it"],
+      ["squashy", "soft and easy to press"],
+      ["collapse", "fall down suddenly"],
+      ["wail", "cry loudly"],
+      ["mend", "repair"]
+    ],
+    gaps: [
+      "Mother Bear [had made/'d made](make) a pot of porridge.",
+      "While it [was cooling](cool), the bears took a stroll.",
+      "They [hadn't been/had not been](not be) gone long when a girl came along the path.",
+      "Baby Bear's porridge was neither too hot [nor](or / nor) too cold.",
+      "The largest chair was [too](too / enough) hard.",
+      "\"Somebody [has been eating/'s been eating](eat) my porridge!\"",
+      "She explained that she [had been/'d been](be) lost and hungry.",
+      "The little bed was [the most comfortable](comfortable) of all.",
+      "Scientists [use](use) the term 'Goldilocks zone' today."
+    ],
+    writing: "Write an apology letter from Goldilocks to the three bears (100 to 130 words). Explain what happened and how she wants to make it right."
+  },
+  {
+    id: "goldilocks-b2",
+    audio: "audio/uk/goldilocks-b2.mp3",
+    audioUS: "audio/us/goldilocks-b2.mp3",
+    title: "Goldilocks and the Three Bears",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "How an old woman became a golden-haired girl, and how a children's story ended up in astronomy and economics.",
+    text: `Of all the stories in the nursery repertoire, Goldilocks and the Three Bears may be the one whose title character is least admirable. She trespasses, steals food, breaks furniture and falls asleep in a stranger's bed. Yet she is also one of the most enduring figures in English-language storytelling, and her name has become shorthand for an idea that now appears everywhere from astrophysics to economics.
+
+The plot hardly needs retelling. Three bears of graded sizes leave their porridge to cool and go for a walk. In their absence, an intruder enters the cottage and works her way through their belongings in a strict pattern of three: one bowl too hot, one too cold, one just right; one chair too hard, one too soft, one just right but fragile; one bed too high, one too low, one perfect. The bears return, discover the damage in reverse order and finally find the culprit asleep upstairs. In older tellings she leaps out of the window and runs off, never to be seen again. Many contemporary versions, including the one on this site, prefer an ending in which she owns up to her behaviour and makes amends.
+
+The earliest known version is strikingly different. It was written down in 1831 by Eleanor Mure, who made a handmade booklet as a birthday present for her nephew. In 1837, the poet Robert Southey published a version in which the intruder was not a child at all, but an old woman. In 1850, Joseph Cundall turned her into a little girl called Silver-Hair. The name Goldilocks appeared in the early twentieth century and soon became the standard one. Had the old woman never become a child, the story might not have become such a favourite with small children.
+
+The tale's real legacy, however, lies in its central principle: that the best option is often neither extreme but something in between. Astronomers refer to the 'Goldilocks zone', or habitable zone, to describe the band of space around a star where a planet would be warm enough for liquid water, but not so warm that it boils away. Economists speak of a 'Goldilocks economy' that is growing steadily without overheating, and the concept has been applied in fields as diverse as medicine, marketing and child development.
+
+It is a curious fate for a story about a girl with poor manners. Perhaps the lesson the tale really teaches is not about respecting other people's property, though it certainly does that, but about the value of judgement: the patient work of testing the options until you find the one that is just right.`,
+    questions: [
+      { q: "Why does the writer call Goldilocks 'least admirable'?", options: ["*She trespasses, steals and breaks things.", "She is rude to the bears.", "She tells lies."] },
+      { q: "What pattern does the story follow?", options: ["*A strict pattern of three", "A pattern of seven", "No clear pattern"] },
+      { q: "In what order do the bears find the damage?", options: ["*In reverse order", "In the same order", "In random order"] },
+      { q: "How do many modern versions end?", options: ["*Goldilocks apologises and makes amends.", "She jumps out of the window.", "The bears chase her through the forest."] },
+      { q: "Why did Eleanor Mure write her version?", options: ["*As a birthday present for her nephew", "For a magazine", "For a school play"] },
+      { q: "Who was the intruder in Southey's version?", options: ["*An old woman", "A little girl with golden hair", "A young fox"] },
+      { q: "What did Joseph Cundall do in 1850?", options: ["*He turned the intruder into a girl called Silver-Hair.", "He wrote the first version.", "He named her Goldilocks."] },
+      { q: "When was she consistently called Goldilocks?", options: ["*From the early twentieth century", "From 1831", "From 1837"] },
+      { q: "What is the 'central principle' of the tale?", options: ["*The best option is often something in between.", "Always lock your door.", "Bears are dangerous."] },
+      { q: "What is a 'Goldilocks economy'?", options: ["*One that grows steadily without overheating", "One that depends on gold", "One that is shrinking"] },
+      { q: "In which fields has the concept been applied?", options: ["*Medicine, marketing and child development", "Only astronomy", "Cooking and furniture design"] },
+      { q: "What lesson does the writer suggest the tale 'really teaches'?", options: ["*The value of good judgement", "Never go into the forest", "Always share your food"] }
+    ],
+    vocab: [
+      ["repertoire", "all the stories, songs or pieces someone knows"],
+      ["trespass", "go onto someone's land or into their home without permission"],
+      ["enduring", "lasting for a long time"],
+      ["fragile", "easily broken"],
+      ["culprit", "the person who has done something wrong"],
+      ["make amends", "do something to correct a wrong you have done"],
+      ["intruder", "someone who goes into a place without permission"],
+      ["legacy", "something that continues to exist after a person or event"],
+      ["habitable", "suitable to live in"],
+      ["judgement", "the ability to make good decisions"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The bears return and find the culprit, who [has fallen/'s fallen](fall) asleep upstairs.",
+      "The earliest known version [was written](write) down in 1831.",
+      "Eleanor Mure [had made/'d made](make) the booklet by hand.",
+      "It was not until the early twentieth century [that](that / when) she was called Goldilocks.",
+      "Had that change not been made, the story [would not have become/wouldn't have become](not become) such a favourite.",
+      "If Goldilocks [had knocked/'d knocked](knock) and waited, none of this would have happened.",
+      "The concept [has been applied](apply) in fields as diverse as medicine and marketing.",
+      "A planet in this zone would be warm [enough](enough / too) for liquid water.",
+      "[–](a / the / –) Astronomers refer to [the](a / the / –) 'Goldilocks zone'.",
+      "The more she explored, the [more](much) damage she caused."
+    ],
+    writing: "Describe a situation in your life where you needed a 'Goldilocks' solution (150 to 200 words), something not too much and not too little. How did you find it?"
+  },
+  {
+    id: "threepigs-a1",
+    audio: "audio/uk/threepigs-a1.mp3",
+    audioUS: "audio/us/threepigs-a1.mp3",
+    title: "The Three Little Pigs",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "Straw, sticks or bricks? Three pigs build three houses.",
+    text: `Once upon a time, there were three little pigs. One day, they left home to build their own houses.
+
+The first pig built a house of straw. It was quick and easy. The second pig built a house of sticks. That was quick too. The third pig built a house of bricks. It was hard work, and it took a long time.
+
+A big bad wolf came to the straw house. "Little pig, little pig, let me come in!" "No!" said the pig. So the wolf huffed and puffed, and he blew the house down! The pig ran to his brother's stick house.
+
+The wolf blew the stick house down too! The two pigs ran to the brick house.
+
+The wolf huffed and puffed, but the brick house didn't fall. He climbed onto the roof and went down the chimney. But there was a big pot of cold water at the bottom. Splash! The wolf jumped out and ran away. He never came back.
+
+Then the three pigs lived together in the strong brick house.`,
+    questions: [
+      { q: "Why did the three pigs leave home?", options: ["*To build their own houses", "To find food", "To meet the wolf"] },
+      { q: "What did the first pig use?", options: ["*Straw", "Sticks", "Bricks"] },
+      { q: "Which house took a long time to build?", options: ["*The brick house", "The straw house", "The stick house"] },
+      { q: "What did the wolf say?", options: ["*Little pig, little pig, let me come in!", "Good morning!", "Can I help you?"] },
+      { q: "What happened to the straw house?", options: ["*The wolf blew it down.", "It fell in the rain.", "The pig sold it."] },
+      { q: "Where did the two pigs run?", options: ["*To the brick house", "To the forest", "Back home"] },
+      { q: "How did the wolf go into the brick house?", options: ["*Down the chimney", "Through the door", "Through the window"] },
+      { q: "What was at the bottom of the chimney?", options: ["*A big pot of cold water", "A fire", "A pig"] }
+    ],
+    vocab: [
+      ["pig", "a pink farm animal with a curly tail"],
+      ["build", "make a house or other big thing"],
+      ["straw", "dry yellow grass"],
+      ["stick", "a thin piece of wood"],
+      ["brick", "a hard red block for building houses"],
+      ["chimney", "a pipe on the roof for smoke"]
+    ],
+    gapBank: true,
+    gaps: [
+      "[There were](there / be) three little pigs.",
+      "The first pig [built](build) a house of straw.",
+      "The brick house [took](take) a long time.",
+      "The wolf [blew](blow) the house down.",
+      "The pig [ran](run) to his brother's house.",
+      "The wolf [climbed](climb) onto the roof.",
+      "The wolf [never came](never / come) back."
+    ],
+    writing: "Write 4 to 6 sentences. Describe your dream house. What is it made of? What is inside?"
+  },
+  {
+    id: "threepigs-a2",
+    audio: "audio/uk/threepigs-a2.mp3",
+    audioUS: "audio/us/threepigs-a2.mp3",
+    title: "The Three Little Pigs",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Comparatives & Superlatives", "Imperatives"],
+    intro: "Quick and easy or slow and strong? Three brothers learn an important lesson.",
+    text: `Once upon a time, a mother pig lived with her three little sons on a farm. When the pigs were old enough, she said, "It's time for you to build your own houses. Build them well, and be careful of the big bad wolf!"
+
+The first little pig met a farmer with some straw. "Can I have some straw, please?" he asked. He built his house in one morning. Then he played in the sun all afternoon.
+
+The second little pig met a man with a pile of sticks. He built a house of sticks in one day. It was stronger than the straw house, but not much stronger. Then he went fishing.
+
+The third little pig met a builder with a cart full of bricks. He worked for many days. His brothers laughed at him. "You're so slow! Come and play!" But he carried on, and his house was the strongest of all.
+
+One evening, the wolf knocked on the straw house. "Little pig, little pig, let me come in!" "Not by the hair on my chinny-chin-chin!" said the first pig. "Then I'm going to huff and puff and blow your house in!" And he did. The first pig ran as fast as he could to the stick house.
+
+The wolf followed him and blew the stick house down too. The two frightened pigs ran to their brother's brick house and locked the door.
+
+The wolf huffed and puffed and puffed and huffed, but the brick house didn't move. He was very angry. He climbed onto the roof and started to come down the chimney. But the clever third pig had a big pot of icy water under the chimney. The wolf landed in it with a huge splash! He jumped out, shouted "Ow, ow, ow!" and ran out of the door. He ran over the hill, and the pigs never saw him again.
+
+After that, the three brothers built two more brick houses next to each other. And they always helped each other.`,
+    questions: [
+      { q: "What did the mother pig tell her sons?", options: ["*Build your houses well and be careful of the wolf.", "Stay at home with me.", "Build your houses quickly."] },
+      { q: "What did the first pig do after he built his house?", options: ["*He played in the sun.", "He went fishing.", "He helped his brother."] },
+      { q: "How was the stick house different from the straw house?", options: ["*It was a little stronger.", "It was much weaker.", "It was made of bricks."] },
+      { q: "Why did the brothers laugh at the third pig?", options: ["*He was slow.", "His house was ugly.", "He fell over."] },
+      { q: "What did the first pig say to the wolf?", options: ["*Not by the hair on my chinny-chin-chin!", "Come in, please!", "Go to my brother's house!"] },
+      { q: "What did the two pigs do in the brick house?", options: ["*They locked the door.", "They hid in the chimney.", "They opened the window."] },
+      { q: "Why didn't the brick house fall?", options: ["*It was the strongest house.", "The wolf was tired.", "It was raining."] },
+      { q: "What was under the chimney?", options: ["*A big pot of icy water", "A fire", "A box of bricks"] },
+      { q: "Where did the wolf go?", options: ["*Over the hill", "Into the forest", "Back to the stick house"] },
+      { q: "What did the brothers do at the end?", options: ["*They built two more brick houses.", "They moved back to their mother.", "They built a straw house."] }
+    ],
+    vocab: [
+      ["pile", "a lot of things on top of each other"],
+      ["builder", "a person whose job is to build houses"],
+      ["cart", "a small vehicle with wheels for carrying things"],
+      ["carry on", "continue doing something"],
+      ["huff and puff", "breathe out hard and loudly"],
+      ["lock", "close a door with a key"],
+      ["icy", "very cold, like ice"],
+      ["land", "come down onto something"]
+    ],
+    gaps: [
+      "\"[Build](build) your houses well!\" said the mother pig.",
+      "The first pig [built](build) his house in one morning.",
+      "The stick house was [stronger](strong) than the straw house.",
+      "The third pig's house was [the strongest](strong) of all.",
+      "His brothers [laughed](laugh) at him.",
+      "The wolf [followed](follow) him to the stick house.",
+      "The two pigs [locked](lock) the door.",
+      "The wolf [landed](land) in a pot of icy water.",
+      "The pigs [never saw](never / see) him again."
+    ],
+    writing: "You are the third little pig. Write a short guide for your brothers (50 to 80 words): How do you build a strong house? Use imperatives."
+  },
+  {
+    id: "threepigs-b1",
+    audio: "audio/uk/threepigs-b1.mp3",
+    audioUS: "audio/us/threepigs-b1.mp3",
+    title: "The Three Little Pigs",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
+    intro: "Three brothers, three building materials and one very determined wolf.",
+    text: `There was once an old mother pig who had three little pigs and not enough food to feed them all. So when they were old enough, she sent them out into the world to seek their fortune. 'Remember,' she said as she waved goodbye, 'a house is only as good as the work you put into it.'
+
+The first little pig, who was rather lazy, came across a farmer carrying a bundle of straw. He asked for some, and within a couple of hours, he had put together a little straw hut. 'Done!' he announced, and spent the rest of the day lying in the sunshine.
+
+The second little pig met a woodcutter with a load of sticks. Building with sticks took a little longer than building with straw, but by evening, he had finished a cosy wooden cabin and was relaxing by a stream.
+
+The third little pig had listened carefully to his mother. He bought a cartload of bricks and some cement, and he spent a whole week laying them one by one. His brothers kept dropping by to tease him. 'Why are you working so hard?' they asked. 'You'll miss the whole summer!' But the third pig just kept going until he had built a solid house with a heavy door and a tall chimney.
+
+Before long, a big bad wolf, who had been watching the pigs from the edge of the wood, came knocking at the straw hut. 'Little pig, little pig, let me come in!' 'Not by the hair on my chinny-chin-chin!' 'Then I'll huff, and I'll puff, and I'll blow your house in!' It took only one breath. The first pig escaped through the back and raced to his brother's cabin. But the wolf was soon there too, and after a few more huffs, the cabin collapsed. The two pigs fled to the brick house, their hearts pounding.
+
+The wolf huffed and puffed until he was red in the face, but not a single brick moved. Furious, he scrambled onto the roof, intending to slide down the chimney. The third pig, who had been expecting this, quickly filled a huge tub with cold water from the well and dragged it under the fireplace. There was an enormous splash, followed by a howl. The soaking wolf burst out of the door and raced away over the hills, and he never bothered anyone in that valley again.
+
+The two younger brothers apologised for laughing at the third. That autumn, they all worked together, and by winter, there were three brick houses in a row. If they had listened to their mother in the first place, they would have saved themselves a great deal of trouble.`,
+    questions: [
+      { q: "Why did the mother pig send her sons away?", options: ["*She didn't have enough food for them all.", "She was angry with them.", "The wolf was coming."] },
+      { q: "What did the mother say about houses?", options: ["*A house is only as good as the work you put into it.", "A house should be built quickly.", "Straw houses are the best."] },
+      { q: "What did the first pig do after building his hut?", options: ["*He lay in the sunshine.", "He went to the woods.", "He helped his brothers."] },
+      { q: "Who did the second pig get his sticks from?", options: ["*A woodcutter", "A farmer", "A builder"] },
+      { q: "How long did the third pig work on his house?", options: ["*A whole week", "A couple of hours", "One day"] },
+      { q: "Why did the brothers tease him?", options: ["*They thought he was working too hard.", "His house was ugly.", "He didn't want to play."] },
+      { q: "What had the wolf been doing before he knocked?", options: ["*Watching the pigs from the edge of the wood", "Sleeping in the woods", "Building his own house"] },
+      { q: "Why was the third pig ready for the wolf on the roof?", options: ["*He had been expecting it.", "His mother warned him.", "He saw the wolf through the window."] },
+      { q: "What happened to the wolf in the end?", options: ["*He fell into cold water and ran away.", "He was caught by the pigs.", "He became friends with the pigs."] },
+      { q: "What would have happened if the pigs had listened to their mother?", options: ["*They would have saved themselves trouble.", "They would never have met the wolf.", "They would still live with her."] }
+    ],
+    vocab: [
+      ["seek your fortune", "go out into the world to find success"],
+      ["bundle", "a number of things tied together"],
+      ["hut", "a small, simple building"],
+      ["cosy", "warm and comfortable"],
+      ["tease", "laugh at someone in an unkind or playful way"],
+      ["pound", "(about your heart) beat very hard"],
+      ["drag", "pull something heavy along the ground"],
+      ["soaking", "very wet"]
+    ],
+    gaps: [
+      "Within a couple of hours, he [had put/'d put](put) together a straw hut.",
+      "By evening, the second pig [had finished/'d finished](finish) his cabin.",
+      "The third pig [had listened/'d listened](listen) carefully to his mother.",
+      "His brothers kept [dropping](drop) by to tease him.",
+      "The wolf [had been watching](watch) them from the edge of the wood.",
+      "Building with sticks took a little [longer](long) than building with straw.",
+      "The pigs ran to the brick house, their hearts [pounding](pound).",
+      "If they [had listened/'d listened](listen) to their mother, they would have saved themselves trouble.",
+      "If you [build](build) with bricks, your house will last."
+    ],
+    writing: "Which of the three pigs are you most like? Write 100 to 130 words. Give examples from your own life, for example from homework or projects."
+  },
+  {
+    id: "threepigs-b2",
+    audio: "audio/uk/threepigs-b2.mp3",
+    audioUS: "audio/us/threepigs-b2.mp3",
+    title: "The Three Little Pigs",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "A simple fable about building materials, and what it says about patience, planning and short cuts.",
+    text: `Few children reach school age without knowing the refrain 'Little pig, little pig, let me come in!' The Three Little Pigs is one of the most widely told stories in the English-speaking world, and it is also one of the clearest examples of a fable: a short tale whose characters exist mainly to carry a lesson.
+
+The structure is simple. Three young pigs leave home and each builds a house: the first out of straw, the second out of sticks or furze, and the third out of bricks. The first two finish quickly and spend their time enjoying themselves; the third labours for days, enduring his brothers' mockery. A wolf then visits each house in turn, threatening to 'huff and puff' and blow it in. The straw and stick houses collapse, but the brick house holds firm. Defeated at the door, the wolf tries the chimney, only to discover that the third pig has anticipated the move.
+
+In earlier printed versions, notably the one included by Joseph Jacobs in English Fairy Tales in 1890, the ending is notoriously harsh for both the foolish pigs and the wolf. Over the following century, the story was progressively softened. In many modern retellings, including the one on this site, the first two pigs escape to their brother's house, the wolf lands in a tub of cold water rather than a boiling pot and runs off, and the brothers are reunited under one sturdy roof. The 1933 Disney cartoon, in which the pigs sang a now-famous song, did much to establish this gentler version in popular culture.
+
+The moral is not hard to find. The third pig represents what psychologists would call delayed gratification: the willingness to give up immediate pleasure in exchange for a greater reward later. His brothers choose the short cut and pay for it. Had they invested a little more effort at the start, they would not have found themselves running for their lives. It is no coincidence that the story is frequently used in economics classes, in engineering courses and even in discussions of climate resilience, where the question of whether to build cheaply now or sturdily for the future is very real.
+
+Modern writers have enjoyed turning the fable on its head. In Jon Scieszka's picture book The True Story of the Three Little Pigs, the wolf claims he was framed: he only had a terrible cold and wanted to borrow a cup of sugar. Such parodies work precisely because the original is so familiar. They also remind readers that every story has more than one side, and that even a fable as tidy as this one can be told from a different point of view.`,
+    questions: [
+      { q: "What is a fable, according to the writer?", options: ["*A short tale whose characters exist mainly to carry a lesson", "A long story about animals", "A true story from history"] },
+      { q: "How do the first two pigs spend their time?", options: ["*Enjoying themselves", "Helping their brother", "Watching for the wolf"] },
+      { q: "What does the third pig have to endure?", options: ["*His brothers' mockery", "Bad weather", "The wolf's visits every day"] },
+      { q: "What does 'the third pig has anticipated the move' mean?", options: ["*He expected the wolf to try the chimney.", "He blocked the chimney.", "He invited the wolf in."] },
+      { q: "How is Joseph Jacobs's 1890 ending described?", options: ["*Notoriously harsh", "Very gentle", "Funny"] },
+      { q: "In modern versions, where does the wolf land?", options: ["*In a tub of cold water", "In a boiling pot", "On the roof"] },
+      { q: "What role did the 1933 Disney cartoon play?", options: ["*It helped establish the gentler version.", "It created the original story.", "It made the story more violent."] },
+      { q: "What is 'delayed gratification'?", options: ["*Giving up pleasure now for a bigger reward later", "Enjoying yourself immediately", "Building things slowly for no reason"] },
+      { q: "What would have happened if the brothers had worked harder at the start?", options: ["*They would not have had to run for their lives.", "They would have built a castle.", "The wolf would have left immediately."] },
+      { q: "Why is the story used in discussions of climate resilience?", options: ["*Because of the question of building cheaply now or sturdily for the future", "Because wolves are affected by climate", "Because straw is good for the environment"] },
+      { q: "What does the wolf claim in Scieszka's book?", options: ["*He had a cold and wanted to borrow sugar.", "He was hungry.", "He was looking for a house."] },
+      { q: "Why do parodies of the story work, according to the writer?", options: ["*The original is so familiar.", "The original is very serious.", "Children prefer wolves to pigs."] }
+    ],
+    vocab: [
+      ["furze", "a wild bush with yellow flowers and sharp needles"],
+      ["labour", "work hard"],
+      ["mockery", "laughing at someone in an unkind way"],
+      ["anticipate", "expect something and prepare for it"],
+      ["notoriously", "in a way that is famous for something bad"],
+      ["sturdy", "strong and not easily damaged"],
+      ["gratification", "pleasure from getting what you want"],
+      ["resilience", "the ability to recover quickly from difficulties"],
+      ["framed", "made to look guilty of something you didn't do"],
+      ["parody", "a funny copy of a serious work"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The wolf discovers that the third pig [has anticipated/'s anticipated](anticipate) the move.",
+      "Over the following century, the story [was progressively softened](progressively / soften).",
+      "The brothers [are reunited](reunite) under one sturdy roof.",
+      "Had they invested more effort, they [would not have found/wouldn't have found](not find) themselves running for their lives.",
+      "If the wolf [hadn't climbed/had not climbed](not climb) onto the roof, he would have stayed dry.",
+      "The story [is frequently used](frequently / use) in economics classes.",
+      "The wolf claims he [had been framed](frame).",
+      "He only wanted to borrow [a](a / the / –) cup of sugar.",
+      "[–](a / the / –) Children usually side with [the](a / the / –) pigs.",
+      "The harder the third pig worked, the [stronger](strong) his house became."
+    ],
+    writing: "Write the story from the wolf's point of view (150 to 200 words). Make it funny, and try to convince the reader that you are innocent."
+  },
+  {
+    id: "hanselgretel-a1",
+    audio: "audio/uk/hanselgretel-a1.mp3",
+    audioUS: "audio/us/hanselgretel-a1.mp3",
+    title: "Hansel and Gretel",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "Two children, a dark forest and a house made of sweets.",
+    text: `Once upon a time, a brother and sister lived near a big forest. Their names were Hansel and Gretel.
+
+One day, they went into the forest with their father to get wood. They played and played, and then they couldn't find their father. They were lost!
+
+They walked for a long time. Then they saw a little house. It was made of cake, and the windows were sugar! They were very hungry, and they started to eat.
+
+An old woman opened the door. "Come in, children!" she said. She gave them food and a bed. But she was a bad witch! In the morning, she put Hansel in a cage. "Get fat! Then I can eat you!" she said.
+
+Gretel was clever. The witch went into the garden shed, and Gretel quickly closed the door and locked it.
+
+Gretel opened the cage. Inside the house, there was a box of gold. The children ran home. Their father was so happy to see them! The witch stayed in the shed, and the children never went back.`,
+    questions: [
+      { q: "What were the children's names?", options: ["*Hansel and Gretel", "Jack and Jill", "Tom and Anna"] },
+      { q: "Why did they go into the forest?", options: ["*To get wood with their father", "To find a witch", "To pick flowers"] },
+      { q: "What happened in the forest?", options: ["*They got lost.", "They met a wolf.", "They found their mother."] },
+      { q: "What was the house made of?", options: ["*Cake and sugar", "Bricks", "Wood"] },
+      { q: "Who opened the door?", options: ["*An old woman", "Their father", "A little girl"] },
+      { q: "Where did the witch put Hansel?", options: ["*In a cage", "In the oven", "In the garden"] },
+      { q: "How did Gretel stop the witch?", options: ["*She locked her in the garden shed.", "She ran away.", "She called her father."] },
+      { q: "What did the children find in the house?", options: ["*A box of gold", "A map", "A cat"] }
+    ],
+    vocab: [
+      ["forest", "a big area with many trees"],
+      ["lost", "not able to find the way"],
+      ["witch", "a woman in stories who can do magic"],
+      ["cage", "a box with metal bars for animals"],
+      ["fat", "with a big, round body"],
+      ["shed", "a small wooden building in a garden"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Hansel and Gretel [lived](live) near a big forest.",
+      "They [couldn't find/could not find](not can find) their father.",
+      "[There was](there / be) a little house in the forest.",
+      "The children [were](be) very hungry.",
+      "The witch [put](put) Hansel in a cage.",
+      "Gretel [locked](lock) the door of the shed.",
+      "Their father [was](be) so happy to see them."
+    ],
+    writing: "Write 4 to 6 sentences. Describe your dream sweet house. What is the door made of? What about the windows and the roof?"
+  },
+  {
+    id: "hanselgretel-a2",
+    audio: "audio/uk/hanselgretel-a2.mp3",
+    audioUS: "audio/us/hanselgretel-a2.mp3",
+    title: "Hansel and Gretel",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple", "Imperatives"],
+    intro: "White stones, a trail of breadcrumbs and a very clever sister.",
+    text: `Once upon a time, a poor woodcutter lived at the edge of a dark forest. He had two children, Hansel and Gretel. One autumn morning, their father took them deep into the forest to collect wood. "Stay near me," he said. "The forest is very big."
+
+Hansel was clever. He had some bread in his pocket, and he dropped little pieces of it on the path. "We can follow the breadcrumbs home," he told his sister.
+
+The children played near the trees, and soon they were far away from their father. In the evening, they looked for the breadcrumbs, but they weren't there. The birds ate them all! Now the children were lost, and soon it was dark.
+
+The next day, they followed a beautiful white bird through the trees. It took them to a little house. The walls were gingerbread, the roof was cake and the windows were sugar. The children were very hungry, so Hansel broke off a piece of the roof and Gretel licked a window.
+
+"Who is eating my little house?" said a voice. An old woman came out. She smiled and invited them in. She gave them pancakes with apples and nuts, and two soft beds.
+
+But the old woman was a wicked witch. In the morning, she locked Hansel in a cage. "Cook food for your brother," she told Gretel. "I want him nice and fat! Then I can eat him." Every day, the witch felt Hansel's finger. But the witch couldn't see well, so Hansel held out an old chicken bone. "Still too thin!" she said angrily.
+
+One day, the witch went into the garden shed for more wood. Quick as a flash, Gretel shut the heavy door and locked it. "Let me out!" shouted the witch, but Gretel didn't listen. She took the key and opened Hansel's cage. In the house, they found a box of pearls and jewels.
+
+The children ran through the forest, and at last they saw their house. Their father was at the door. He hugged them and cried with happiness. With the jewels, the family was never poor again. And the witch? She is probably still in that shed today!`,
+    questions: [
+      { q: "Why did the father take the children into the forest?", options: ["*To collect wood", "To leave them there", "To visit the witch"] },
+      { q: "What did Hansel drop on the path?", options: ["*Pieces of bread", "White stones", "Flowers"] },
+      { q: "Why couldn't they find the breadcrumbs?", options: ["*The birds ate them.", "It was too dark.", "The wind blew them away."] },
+      { q: "What took them to the little house?", options: ["*A white bird", "A rabbit", "Their father"] },
+      { q: "What was the roof of the house made of?", options: ["*Cake", "Gingerbread", "Sugar"] },
+      { q: "What did the old woman give them first?", options: ["*Pancakes and soft beds", "A cage", "A box of jewels"] },
+      { q: "Why did the witch want Hansel to be fat?", options: ["*She wanted to eat him.", "He was ill.", "She liked fat children."] },
+      { q: "How did Hansel trick the witch?", options: ["*He held out a chicken bone instead of his finger.", "He ran away.", "He hid in the shed."] },
+      { q: "What did Gretel do when the witch went into the shed?", options: ["*She locked the door.", "She followed her.", "She called for help."] },
+      { q: "How did their father feel when he saw them?", options: ["*He cried with happiness.", "He was angry.", "He was surprised."] }
+    ],
+    vocab: [
+      ["woodcutter", "a person who cuts trees in the forest"],
+      ["breadcrumbs", "very small pieces of bread"],
+      ["lick", "move your tongue over something"],
+      ["invite", "ask someone to come to your house"],
+      ["wicked", "very bad and cruel"],
+      ["thin", "not fat"],
+      ["pearl", "a small, white, shiny ball from the sea used in jewellery"],
+      ["hug", "put your arms around someone"]
+    ],
+    gaps: [
+      "\"[Stay](stay) near me,\" said their father.",
+      "Hansel [dropped](drop) little pieces of bread on the path.",
+      "The birds [ate](eat) all the breadcrumbs.",
+      "The children [followed](follow) a beautiful white bird.",
+      "\"Who [is eating](eat) my little house?\" said a voice.",
+      "The witch [couldn't see/could not see](not can see) well.",
+      "Gretel [shut](shut) the heavy door.",
+      "Their father [hugged](hug) them.",
+      "The witch [is](be) probably still in that shed today!"
+    ],
+    writing: "You are Gretel. Write a diary entry about the day you locked the witch in the shed (50 to 80 words). How did you feel?"
+  },
+  {
+    id: "hanselgretel-b1",
+    audio: "audio/uk/hanselgretel-b1.mp3",
+    audioUS: "audio/us/hanselgretel-b1.mp3",
+    title: "Hansel and Gretel",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
+    intro: "Lost in the forest, two children find a house good enough to eat. But who lives there?",
+    text: `On the edge of a great forest lived a poor woodcutter and his two children, Hansel and Gretel. Times were hard, and there was often little more than a loaf of bread in the house. One frosty morning, the woodcutter took the children with him to gather firewood. Hansel, who had a habit of planning ahead, scattered breadcrumbs behind them so that they could find their way home if they got separated.
+
+They were working in a clearing when Gretel spotted a family of deer between the trees. The children followed them, laughing, further and further into the forest. By the time they realised how far they had gone, the sun was setting and their father was nowhere to be seen. They turned to follow the breadcrumbs, only to discover that the birds had eaten every last one.
+
+The children spent a cold night beneath an oak tree. In the morning, a snow-white bird appeared, singing so sweetly that they followed it to a clearing. There stood the most extraordinary cottage they had ever seen: its walls were made of gingerbread, its roof was covered in cake and its windows were made of clear sugar. Starving, Hansel broke off a piece of the roof, and Gretel nibbled at a windowpane.
+
+The door creaked open, and an old woman leaning on a crutch hobbled out. 'You poor dears,' she said kindly. 'Come inside.' She served them pancakes with sugar, apples and nuts and tucked them into two little white beds. The children thought they had arrived in heaven.
+
+But the old woman was a witch who had built the house to lure children inside. The next morning, she locked Hansel in a cage and ordered Gretel to cook for him. Her plan was to fatten him up and eat him. The witch's eyes were weak, so every day she asked Hansel to stick out his finger to see if he was getting fatter. Every day, he held out an old bone instead, and she couldn't understand why he stayed so thin.
+
+After four weeks, the witch lost her patience. 'Fat or thin, I'll cook him tomorrow,' she said. 'Go and fetch more firewood from the shed.' Gretel pretended she didn't know where it was, so the witch went to show her. As soon as she stepped inside, Gretel slammed the heavy door and slid the bolt across. The witch screamed and banged, but the door held.
+
+Gretel set her brother free, and in the witch's cupboards, they found chests full of pearls and precious stones. With the white bird to guide them, they found their way home, where their father had been searching the forest day and night. If Gretel hadn't been so brave, the story would have had a very different ending.`,
+    questions: [
+      { q: "Why did Hansel scatter breadcrumbs?", options: ["*So they could find their way home if they got separated", "To feed the birds", "To make a game"] },
+      { q: "Why did the children go further into the forest?", options: ["*They followed a family of deer.", "Their father told them to.", "They were looking for food."] },
+      { q: "What had happened to the breadcrumbs?", options: ["*The birds had eaten them.", "The rain had washed them away.", "A fox had taken them."] },
+      { q: "How did they find the cottage?", options: ["*A white bird led them there.", "They saw smoke.", "Their father showed them."] },
+      { q: "What was the old woman leaning on?", options: ["*A crutch", "A broom", "A tree"] },
+      { q: "Why had the witch built the house?", options: ["*To lure children inside", "To sell sweets", "To live in the forest"] },
+      { q: "Why didn't the witch notice that Hansel was still thin?", options: ["*She had weak eyes, and he held out a bone.", "She never checked.", "Gretel lied to her."] },
+      { q: "How did Gretel get the witch into the shed?", options: ["*She pretended not to know where it was.", "She pushed her.", "She called her name."] },
+      { q: "What had their father been doing?", options: ["*Searching the forest day and night", "Working in the village", "Waiting at home"] },
+      { q: "What does the last sentence suggest?", options: ["*Gretel's bravery saved them.", "The story was sad.", "The witch escaped."] }
+    ],
+    vocab: [
+      ["scatter", "throw small things over a wide area"],
+      ["clearing", "an area in a forest with no trees"],
+      ["starving", "very hungry"],
+      ["nibble", "eat something in small bites"],
+      ["hobble", "walk slowly and with difficulty"],
+      ["lure", "persuade someone to go somewhere by offering something attractive"],
+      ["fetch", "go and get something"],
+      ["bolt", "a metal bar that you slide across to lock a door"]
+    ],
+    gaps: [
+      "They [were working](work) in a clearing when Gretel spotted some deer.",
+      "By the time they realised how far they [had gone/'d gone](go), the sun was setting.",
+      "It was the most extraordinary cottage they [had ever seen/'d ever seen](ever see).",
+      "The witch [had built/'d built](build) the house to lure children inside.",
+      "She asked Hansel to stick out his finger to see if he [was getting](get) fatter.",
+      "Gretel pretended she [didn't know/did not know](not know) where the shed was.",
+      "As soon as the witch [stepped](step) inside, Gretel slammed the door.",
+      "Their father [had been searching](search) the forest day and night.",
+      "If Gretel [hadn't been/had not been](not be) so brave, the story would have ended differently."
+    ],
+    writing: "Imagine the white bird could talk. Write the story from its point of view (100 to 130 words). Why did it help the children?"
+  },
+  {
+    id: "hanselgretel-b2",
+    audio: "audio/uk/hanselgretel-b2.mp3",
+    audioUS: "audio/us/hanselgretel-b2.mp3",
+    title: "Hansel and Gretel",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "A house made of sweets, a heroine who outwits a witch and a tale that reflects centuries of hard times.",
+    text: `Hansel and Gretel is, at heart, a story about hunger. Its most famous image, a cottage made of gingerbread and cake, is the fantasy of children who have rarely had enough to eat, and its villain is someone who exploits that hunger for her own ends.
+
+In the version told here, a woodcutter's two children wander away from their father while gathering firewood and become hopelessly lost. Hansel's trail of breadcrumbs, intended to lead them home, has been devoured by birds. After a night in the open, they are led by a white bird to a clearing where the extraordinary sugar cottage stands. Its owner, a stooped old woman, welcomes them with a feast and soft beds, but she is in fact a witch who has built the house as a trap. Hansel is imprisoned in a cage to be fattened up, while Gretel is forced to act as a servant. Hansel fools the near-sighted witch by holding out a bone instead of his finger, and when she finally loses patience, Gretel outwits her, tricking her into a woodshed and bolting the door. The children escape with the witch's treasure and are joyfully reunited with their father.
+
+The version the Brothers Grimm published in 1812 was considerably darker. In it, the children are deliberately left in the forest by their parents because there is not enough food for the family, and the witch meets a grim fate in her own oven. Interestingly, the Grimms themselves made the story progressively gentler in later editions: by 1840, the children's mother had become a stepmother. Modern retellers have simply continued the same process.
+
+Some writers have linked the tale to the terrible famines of the Middle Ages, when crops failed and desperate families faced impossible choices. Whether or not that link is real, the story certainly reflects a world in which hunger was a constant threat and forests were genuinely dangerous places.
+
+What has kept the tale alive, though, is Gretel. For most of the story, she is the weaker sibling: frightened, crying and obedient. At the crucial moment, however, it is she who sees her chance and seizes it. Had she not acted, both children would have been lost. In 1893, the composer Engelbert Humperdinck turned the story into an opera that is still performed today. The sugar cottage lives on in the gingerbread houses that many families bake and decorate every winter, probably without ever thinking about the history of hunger behind them.`,
+    questions: [
+      { q: "What is the story 'at heart' about, according to the writer?", options: ["*Hunger", "Magic", "Friendship"] },
+      { q: "Why is the gingerbread cottage described as a 'fantasy'?", options: ["*Hungry children dream of food like this.", "It is impossible to build.", "It is too beautiful."] },
+      { q: "What happened to Hansel's trail of breadcrumbs?", options: ["*Birds ate it.", "It led them to the witch.", "The rain washed it away."] },
+      { q: "How does Hansel fool the witch?", options: ["*He holds out a bone instead of his finger.", "He pretends to be ill.", "He hides in the shed."] },
+      { q: "How do the children leave the forest in the original 1812 version?", options: ["*Their parents deliberately leave them there.", "They follow a bird.", "They get lost while playing."] },
+      { q: "What change did the Grimms make in later editions?", options: ["*The mother became a stepmother.", "The witch became kind.", "The father left the children."] },
+      { q: "What process have modern retellers continued?", options: ["*Making the story gentler", "Making the story longer", "Adding more characters"] },
+      { q: "What have some writers linked the tale to?", options: ["*Famines in the Middle Ages", "The Black Death", "The Thirty Years' War"] },
+      { q: "How is Gretel described for most of the story?", options: ["*Frightened and obedient", "Brave and clever", "Angry and rude"] },
+      { q: "What would have happened if Gretel hadn't acted?", options: ["*Both children would have been lost.", "Hansel would have escaped alone.", "The father would have saved them."] },
+      { q: "Who turned the story into an opera?", options: ["*Engelbert Humperdinck", "The Brothers Grimm", "Hans Christian Andersen"] },
+      { q: "What point does the writer make in the last sentence?", options: ["*Families enjoy gingerbread houses without knowing their dark history.", "Gingerbread houses are hard to make.", "Nobody bakes gingerbread houses any more."] }
+    ],
+    vocab: [
+      ["exploit", "use a situation or person unfairly for your own advantage"],
+      ["devour", "eat something quickly and completely"],
+      ["stooped", "with the head and shoulders bent forward"],
+      ["near-sighted", "able to see near things clearly but not far things"],
+      ["grim", "very serious, unpleasant or frightening"],
+      ["abandon", "leave someone and never come back"],
+      ["famine", "a time when there is not enough food for many people"],
+      ["sibling", "a brother or sister"],
+      ["seize", "take something quickly and firmly"],
+      ["countless", "too many to count"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Hansel's trail of breadcrumbs [has been devoured](devour) by birds.",
+      "The children [are led](lead) by a white bird to a clearing.",
+      "The witch [has built/'s built](build) the house as a trap.",
+      "By 1840, the children's mother [had become/'d become](become) a stepmother.",
+      "Had Gretel not acted, both children [would have been](be) lost.",
+      "If the birds [hadn't eaten/had not eaten](not eat) the breadcrumbs, the children would have found their way home.",
+      "The opera [is still performed](still / perform) today.",
+      "In [the](a / the / –) Middle Ages, [–](a / the / –) famines were common in Europe.",
+      "Gingerbread houses are baked [by](by / with) families every winter.",
+      "The longer the children stayed, the [more](much) dangerous their situation became."
+    ],
+    writing: "Many fairy tales have become gentler over time. Is this a good thing? Write an opinion essay (150 to 200 words) using examples from at least two stories."
+  },
+  {
+    id: "princesspea-a1",
+    audio: "audio/uk/princesspea-a1.mp3",
+    audioUS: "audio/us/princesspea-a1.mp3",
+    title: "The Princess and the Pea",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "There is / There are"],
+    intro: "Twenty mattresses and one very small pea. Is she a real princess?",
+    text: `Once upon a time, there was a prince. He wanted to marry a real princess. He travelled all over the world, but he couldn't find one.
+
+One night, there was a terrible storm. Someone knocked on the castle door. It was a girl. She was very wet. "I'm a princess," she said.
+
+The old queen had an idea. She put one small pea on a bed. Then she put twenty mattresses on top of the pea! The girl slept on the top mattress.
+
+In the morning, the queen asked, "Did you sleep well?" "No," said the girl. "There was something hard in the bed. I'm black and blue!"
+
+Only a real princess can feel a pea under twenty mattresses! The prince was very happy. He married the princess, and they lived happily ever after.
+
+And the pea? It is in a museum today!`,
+    questions: [
+      { q: "What did the prince want?", options: ["*To marry a real princess", "To travel to the sea", "To build a castle"] },
+      { q: "What was the weather like that night?", options: ["*There was a terrible storm.", "It was hot and sunny.", "It snowed."] },
+      { q: "Who knocked on the door?", options: ["*A wet girl", "An old man", "A prince"] },
+      { q: "What did the queen put on the bed first?", options: ["*One small pea", "A big stone", "Twenty pillows"] },
+      { q: "How many mattresses were on top of the pea?", options: ["*Twenty", "Two", "Twelve"] },
+      { q: "Did the girl sleep well?", options: ["*No, she didn't.", "Yes, she did.", "We don't know."] },
+      { q: "How did the prince feel?", options: ["*Very happy", "Angry", "Tired"] },
+      { q: "Where is the pea today?", options: ["*In a museum", "In the kitchen", "In the garden"] }
+    ],
+    vocab: [
+      ["prince", "the son of a king or queen"],
+      ["real", "true, not false"],
+      ["storm", "very bad weather with rain and wind"],
+      ["pea", "a very small, round, green vegetable"],
+      ["mattress", "the soft, thick part of a bed"],
+      ["black and blue", "with many dark marks on your body"]
+    ],
+    gapBank: true,
+    gaps: [
+      "The prince [wanted](want) to marry a real princess.",
+      "He [travelled/traveled](travel) all over the world.",
+      "[There was](there / be) a terrible storm.",
+      "The girl [was](be) very wet.",
+      "The queen [had](have) an idea.",
+      "The girl [slept](sleep) on the top mattress.",
+      "\"[Did](do) you sleep well?\" asked the queen."
+    ],
+    writing: "Write 4 to 6 sentences. Describe your bed and your bedroom. Do you sleep well?"
+  },
+  {
+    id: "princesspea-a2",
+    audio: "audio/uk/princesspea-a2.mp3",
+    audioUS: "audio/us/princesspea-a2.mp3",
+    title: "The Princess and the Pea",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives"],
+    intro: "A wet girl at the castle door says she's a princess. The queen has a clever test.",
+    text: `Once upon a time, there was a prince who wanted to marry a princess. But she had to be a real princess. He travelled all over the world to find one. He met lots of princesses. Some were richer than others and some were prettier, but there was always something wrong. He came home sad and lonely.
+
+One evening, there was a terrible storm. The rain fell, the wind blew and there was thunder and lightning. Suddenly, someone knocked at the castle gate. The old king opened it. Outside stood a young woman. Water ran down her hair and her clothes, and her shoes were full of water. "I'm a princess," she said.
+
+"We can find out," thought the old queen. She didn't say anything. She went into the bedroom and took all the sheets off the bed. Then she put one tiny green pea on the bottom of the bed. On top of the pea, she put twenty mattresses, and on top of the mattresses, she put twenty soft duvets. The princess climbed up a ladder and went to bed.
+
+In the morning, the queen asked her, "How did you sleep, my dear?"
+
+"Oh, terribly!" said the princess. "I didn't close my eyes all night. There was something very hard in the bed. Now I'm black and blue all over!"
+
+Then everybody knew that she was a real princess. Only a real princess can feel a pea through twenty mattresses and twenty duvets!
+
+The prince was delighted, and they got married the next month. The pea went to a museum, and you can still see it there today. Is that a true story? Well, it's a fairy tale. What do you think?`,
+    questions: [
+      { q: "What kind of princess did the prince want?", options: ["*A real princess", "A rich princess", "A pretty princess"] },
+      { q: "How did the prince feel when he came home?", options: ["*Sad and lonely", "Happy and excited", "Angry"] },
+      { q: "What was the weather like that evening?", options: ["*There was a terrible storm.", "It was warm and sunny.", "It was foggy."] },
+      { q: "Who opened the castle gate?", options: ["*The old king", "The prince", "The queen"] },
+      { q: "What did the young woman look like?", options: ["*She was very wet.", "She was very rich.", "She was very old."] },
+      { q: "What did the queen put on the bottom of the bed?", options: ["*One tiny green pea", "A stone", "A book"] },
+      { q: "How did the princess get into bed?", options: ["*She climbed up a ladder.", "She jumped.", "The prince carried her."] },
+      { q: "Why couldn't the princess sleep?", options: ["*There was something hard in the bed.", "The storm was too loud.", "She was hungry."] },
+      { q: "Why did everybody know she was a real princess?", options: ["*Only a real princess can feel a pea through so many mattresses.", "She had a crown.", "She told them her name."] },
+      { q: "When did the prince and princess get married?", options: ["*The next month", "The next day", "The next year"] }
+    ],
+    vocab: [
+      ["lonely", "sad because you have no friends or family with you"],
+      ["thunder", "the loud noise in the sky during a storm"],
+      ["lightning", "the bright light in the sky during a storm"],
+      ["gate", "a door in a wall or fence"],
+      ["sheet", "a large piece of cloth on a bed"],
+      ["duvet", "a thick, soft cover for a bed"],
+      ["ladder", "a thing with steps for climbing up"],
+      ["delighted", "very happy"]
+    ],
+    gaps: [
+      "Some princesses were [richer](rich) than others.",
+      "The wind [blew](blow) and the rain fell.",
+      "Someone [knocked](knock) at the castle gate.",
+      "Her shoes [were](be) full of water.",
+      "The queen [didn't say/did not say](not say) anything.",
+      "She put one [tiny](tiny) green pea on the bed.",
+      "\"How [did you sleep](you / sleep), my dear?\"",
+      "\"I [didn't close/did not close](not close) my eyes all night.\"",
+      "You can still [see](see) the pea in a museum."
+    ],
+    writing: "Invent a new test for a real prince or princess (50 to 80 words). What do you do? How does the test work?"
+  },
+  {
+    id: "princesspea-b1",
+    audio: "audio/uk/princesspea-b1.mp3",
+    audioUS: "audio/us/princesspea-b1.mp3",
+    title: "The Princess and the Pea",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Passive"],
+    intro: "One of Hans Christian Andersen's shortest fairy tales, and a very unusual way to find a wife.",
+    text: `There was once a prince who was determined to marry a princess, but only a real one would do. He had travelled across the whole world looking for her. Everywhere he went, he was introduced to princesses, but there was always something not quite right about them. Some seemed too proud, others too dull, and with some he simply couldn't tell whether they were genuine at all. In the end, he returned home feeling rather miserable, because he had wanted a real princess so very much.
+
+One evening, a terrible storm broke over the kingdom. Thunder crashed, lightning flashed, and the rain was pouring down in torrents. In the middle of it all, there was a knock at the city gate, and the old king himself went to open it.
+
+Standing outside was a young woman. And what a sight she was! The rain had soaked her hair and her clothes, water was running in at the toes of her shoes and out at the heels, and she was shivering with cold. Nevertheless, she said she was a real princess.
+
+'Well, we'll soon find that out,' thought the old queen, but she said nothing. She went into the guest bedroom, took all the bedding off the bed and placed a single pea on the base. Then she piled twenty mattresses on top of the pea, and twenty eiderdown quilts on top of the mattresses. That was where the princess was to sleep that night.
+
+In the morning, the queen asked her how she had slept. 'Oh, dreadfully!' said the princess. 'I hardly closed my eyes the whole night. Goodness knows what was in that bed. I was lying on something so hard that I'm black and blue all over. It was simply awful!'
+
+At that, everyone knew that she had to be a real princess, because she had felt the pea through twenty mattresses and twenty quilts. Nobody but a real princess could be as sensitive as that.
+
+So the prince married her, since he now knew he had found a real princess, and the pea was put on display in the royal museum, where it can still be seen, unless somebody has taken it.
+
+The story was written by the Danish author Hans Christian Andersen and was first published in 1835. It is one of the shortest fairy tales he wrote. Readers have been arguing ever since about whether the story is a romance or a joke about royal families.`,
+    questions: [
+      { q: "What was wrong with the princesses the prince met?", options: ["*There was always something not quite right.", "They were all too poor.", "They didn't want to marry him."] },
+      { q: "How did the prince feel when he came home?", options: ["*Miserable", "Relieved", "Excited"] },
+      { q: "Who opened the city gate?", options: ["*The old king", "A servant", "The prince"] },
+      { q: "What did the young woman look like?", options: ["*She was soaked and shivering.", "She was dressed in gold.", "She was dry and calm."] },
+      { q: "What did the queen think when the girl said she was a princess?", options: ["*We'll soon find that out.", "She's obviously lying.", "She's very beautiful."] },
+      { q: "What did the queen put on top of the mattresses?", options: ["*Twenty eiderdown quilts", "Another pea", "Twenty pillows"] },
+      { q: "How did the princess say she had slept?", options: ["*Dreadfully", "Very well", "Quite well"] },
+      { q: "Why did everyone know she was a real princess?", options: ["*She was sensitive enough to feel the pea.", "She was very polite.", "She showed them her crown."] },
+      { q: "What happened to the pea?", options: ["*It was put on display in a museum.", "The queen ate it.", "It was planted in the garden."] },
+      { q: "When was the story first published?", options: ["*In 1835", "In 1935", "In 1735"] }
+    ],
+    vocab: [
+      ["determined", "having decided to do something and not letting anything stop you"],
+      ["dull", "boring"],
+      ["genuine", "real"],
+      ["miserable", "very unhappy"],
+      ["torrent", "a large amount of water moving fast"],
+      ["shiver", "shake because you are cold or afraid"],
+      ["eiderdown", "a thick, warm cover for a bed, filled with feathers"],
+      ["sensitive", "able to feel small changes easily"]
+    ],
+    gaps: [
+      "He [had travelled/had traveled/'d travelled](travel) across the whole world looking for her.",
+      "Everywhere he went, he [was introduced](introduce) to princesses.",
+      "The rain [was pouring](pour) down in torrents.",
+      "The rain [had soaked/'d soaked](soak) her hair and her clothes.",
+      "She [was shivering](shiver) with cold.",
+      "The queen asked her how she [had slept/'d slept](sleep).",
+      "\"I [was lying](lie) on something so hard.\"",
+      "The pea [was put](put) on display in the royal museum.",
+      "The story [was written](write) by Hans Christian Andersen."
+    ],
+    writing: "Is the story a romance or a joke about royal families? Write your opinion (100 to 130 words) and give reasons."
+  },
+  {
+    id: "princesspea-b2",
+    audio: "audio/uk/princesspea-b2.mp3",
+    audioUS: "audio/us/princesspea-b2.mp3",
+    title: "The Princess and the Pea",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "A tiny pea, a tall pile of mattresses and a story that might be laughing at its own characters.",
+    text: `At barely three hundred words in its original Danish, The Princess and the Pea is one of the shortest fairy tales ever to become world-famous. It is also one of the most puzzling. Is it a love story, a test of character or a gentle satire of royal fussiness? Readers have never quite agreed.
+
+The plot can be summarised in a few sentences. A prince searches the world for a 'real' princess, but finds that every candidate falls short in some indefinable way. One stormy night, a bedraggled young woman arrives at the palace gates, claiming to be a princess. The prince's mother, the old queen, quietly devises a test: she places a single pea on the bed frame and stacks twenty mattresses and twenty eiderdowns on top. The next morning, the guest complains that she has barely slept and is covered in bruises. Her extraordinary sensitivity is taken as proof of her royal blood, the prince marries her, and the pea is exhibited in the royal museum, 'where it may still be seen, if no one has stolen it.'
+
+The tale was published by Hans Christian Andersen in 1835, in his very first collection of fairy tales for children. Unlike the Brothers Grimm, Andersen did not simply collect folk tales; he retold some and invented others, giving them his own playful, ironic voice. In this tale, nobody helps the princess or warns her about the pea, so her sensitivity seems genuine, which, depending on your point of view, is either charming or ridiculous.
+
+Over the following decades, Andersen wrote many more tales, including The Little Mermaid, The Ugly Duckling and The Snow Queen. Had he given up after his first small booklet, none of them would ever have been written.
+
+Modern readers tend to enjoy the story's comic edge. The final line, with its dry suggestion that the pea may since have been stolen, signals that Andersen is not entirely serious. Some see the story as a sly comment on an aristocracy so refined that it has become absurd; others see it as a celebration of an outsider who arrives soaked and alone yet proves herself on her own terms. Either way, the image of a girl perched on a tower of mattresses has proved irresistible to illustrators.`,
+    questions: [
+      { q: "What does the writer say about how readers interpret the story?", options: ["*They have never quite agreed.", "Everyone sees it as a love story.", "Most readers think it is boring."] },
+      { q: "Why does the prince reject the other princesses?", options: ["*Each one falls short in a way he can't define.", "They are all too poor.", "His mother doesn't like them."] },
+      { q: "Who devises the test?", options: ["*The old queen", "The prince", "The king"] },
+      { q: "What is taken as proof of the young woman's royal blood?", options: ["*Her extraordinary sensitivity", "Her beautiful clothes", "Her polite manners"] },
+      { q: "When was the tale published?", options: ["*In 1835, in Andersen's first collection", "In 1855, in his last collection", "In 1815, by the Brothers Grimm"] },
+      { q: "How were Andersen's tales different from the Grimms' collections?", options: ["*He invented some of them and told them in his own voice.", "He only wrote about animals.", "He collected all of them from farmers."] },
+      { q: "Why does the princess's sensitivity seem genuine?", options: ["*Nobody warns her about the pea.", "She tells everyone about it.", "The prince helps her."] },
+      { q: "How might readers see the princess's sensitivity?", options: ["*As charming or as ridiculous", "As completely realistic", "As the queen's idea"] },
+      { q: "Which of these tales did Andersen write later?", options: ["*The Snow Queen", "Cinderella", "Rumpelstiltskin"] },
+      { q: "What would have happened if Andersen had given up after his first booklet?", options: ["*Tales like The Little Mermaid would never have been written.", "He would have become more famous.", "The Grimms would have written his tales."] },
+      { q: "What does the final line of the story suggest?", options: ["*Andersen is not entirely serious.", "The pea was very valuable.", "The museum was dangerous."] },
+      { q: "What image has proved irresistible to illustrators?", options: ["*A girl perched on a tower of mattresses", "A pea in a museum", "A prince on a horse"] }
+    ],
+    vocab: [
+      ["satire", "a way of criticising people by making fun of them"],
+      ["fussiness", "being too worried about small details"],
+      ["fall short", "fail to reach a standard"],
+      ["bedraggled", "wet, dirty and untidy"],
+      ["devise", "invent a plan or method"],
+      ["bruise", "a dark mark on your skin after you are hit"],
+      ["ironic", "saying the opposite of what you really mean, often to be funny"],
+      ["sly", "clever in a secret or slightly dishonest way"],
+      ["aristocracy", "the people of the highest social class"],
+      ["perched", "sitting on the edge or top of something high"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Her sensitivity [is taken](take) as proof of her royal blood.",
+      "The pea [is exhibited](exhibit) in the royal museum.",
+      "Many of his tales [were invented](invent), not collected.",
+      "His tales [have been translated](translate) into many languages.",
+      "Had Andersen given up, he [would never have written](never / write) The Snow Queen.",
+      "If the girl [hadn't felt/had not felt](not feel) the pea, the prince wouldn't have married her.",
+      "Nobody warns her about the pea [in](in / on) advance.",
+      "Andersen was born on [the](a / the / –) island of [–](a / the / –) Funen.",
+      "Illustrators have never got tired of [drawing](draw) the tower of mattresses.",
+      "The more mattresses the queen added, the [more](much) ridiculous the test became."
+    ],
+    writing: "Andersen's story might be a joke about people who are too sensitive. Write a modern version (150 to 200 words) with a modern 'pea'. Who is being tested, and why?"
+  },
+  {
+    id: "rumpelstiltskin-a1",
+    audio: "audio/uk/rumpelstiltskin-a1.mp3",
+    audioUS: "audio/us/rumpelstiltskin-a1.mp3",
+    title: "Rumpelstiltskin",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple"],
+    intro: "Straw into gold! A little man helps a girl, but he wants something back.",
+    text: `Once upon a time, a poor miller lived with his daughter. One day, he told the king, "My daughter can make gold from straw!" It wasn't true.
+
+The king took the girl to a room full of straw. "Make gold by the morning!" he said. The girl sat down and cried.
+
+Then a little man came in. "I can make gold for you," he said. "What can you give me?" She gave him her necklace. He sat at the spinning wheel, and in the morning, all the straw was gold!
+
+The king wanted more gold. The little man helped her again. But on the third night, she had nothing to give. "Give me your first baby," he said. She said yes.
+
+The girl married the king, and they had a baby. The little man came back. "Tell me my name in three days, and you can keep your baby," he said.
+
+A servant heard him singing in the forest: "Rumpelstiltskin is my name!" The queen told him his name. He was very angry. He stamped his foot and ran away, and nobody saw him again.`,
+    questions: [
+      { q: "What did the miller tell the king?", options: ["*His daughter can make gold from straw.", "His daughter can sing.", "His daughter is a princess."] },
+      { q: "Was it true?", options: ["*No, it wasn't.", "Yes, it was.", "We don't know."] },
+      { q: "Why did the girl cry?", options: ["*She couldn't make gold.", "She was hungry.", "She lost her necklace."] },
+      { q: "What did she give the little man first?", options: ["*Her necklace", "Her ring", "Her baby"] },
+      { q: "What did he want on the third night?", options: ["*Her first baby", "Some gold", "A house"] },
+      { q: "How many days did the queen have to find his name?", options: ["*Three", "Two", "Seven"] },
+      { q: "Who heard the little man singing?", options: ["*A servant", "The king", "The miller"] },
+      { q: "What did the little man do at the end?", options: ["*He stamped his foot and ran away.", "He took the baby.", "He married the queen."] }
+    ],
+    vocab: [
+      ["miller", "a person who makes flour from grain"],
+      ["true", "real, not invented"],
+      ["straw", "dry yellow grass"],
+      ["necklace", "jewellery that you wear around your neck"],
+      ["spinning wheel", "an old machine for making thread"],
+      ["stamp", "put your foot down hard and loudly"]
+    ],
+    gapBank: true,
+    gaps: [
+      "A poor miller [lived](live) with his daughter.",
+      "\"My daughter [can](can) make gold from straw!\"",
+      "The girl sat down and [cried](cry).",
+      "She [gave](give) him her necklace.",
+      "The girl [married](marry) the king.",
+      "A servant [heard](hear) him singing.",
+      "Nobody [saw](see) him again."
+    ],
+    writing: "Write 4 to 6 sentences. You can make gold from straw! What do you buy? Who do you help?"
+  },
+  {
+    id: "rumpelstiltskin-a2",
+    audio: "audio/uk/rumpelstiltskin-a2.mp3",
+    audioUS: "audio/us/rumpelstiltskin-a2.mp3",
+    title: "Rumpelstiltskin",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple", "Imperatives"],
+    intro: "A father's big lie, a room full of straw and a very strange name.",
+    text: `Once upon a time, there was a poor miller. He liked to tell stories about his family, and one day, he wanted to impress the king. "My daughter is so clever," he said. "She can spin straw into gold!"
+
+The king loved gold. He took the miller's daughter to a room in the castle. There was a spinning wheel and lots of straw. "Spin this straw into gold before the morning," said the king. Then he locked the door.
+
+The girl had no idea what to do. She sat down and cried. Suddenly, the door opened, and a funny little man came in. He had a long beard and a pointed hat. "Why are you crying?" he asked. She told him. "What can you give me for my help?" "My necklace," she said. The little man sat at the wheel, and whirr, whirr, whirr, the straw turned into gold.
+
+The king was very happy, but he wanted more. The next night, there was a bigger room with more straw. The little man came back, and she gave him her ring. On the third night, the room was even bigger. "Do this, and I'm going to marry you," said the king. But the girl had nothing more to give. "Then promise me your first child," said the little man. She was afraid, but she promised.
+
+The girl married the king and became queen. A year later, she had a beautiful baby boy. She forgot about the little man, but one day he came back for the baby. The queen cried and offered him all the jewels in the castle. "No," he said. "But I can give you three days. Find out my name, and you can keep your child."
+
+The queen sent servants all over the kingdom to find strange names. On the third day, a servant came back with a story. In the forest, he saw a little man. He danced around a fire and sang, "Nobody knows, it's quite a game, that Rumpelstiltskin is my name!"
+
+When the little man came, the queen smiled. "Is your name Rumpelstiltskin?" He was so angry that he stamped his foot hard on the floor. Then he ran out of the castle and nobody ever saw him again.`,
+    questions: [
+      { q: "Why did the miller lie to the king?", options: ["*He wanted to impress him.", "He wanted money.", "He was afraid."] },
+      { q: "What did the king tell the girl to do?", options: ["*Spin straw into gold before the morning", "Cook dinner", "Find a little man"] },
+      { q: "What did the little man look like?", options: ["*He had a long beard and a pointed hat.", "He was tall with short hair.", "He wore a crown."] },
+      { q: "What did she give him on the second night?", options: ["*Her ring", "Her necklace", "Her first child"] },
+      { q: "What did the king promise on the third night?", options: ["*To marry her", "To give her gold", "To let her go home"] },
+      { q: "What did the little man ask for on the third night?", options: ["*Her first child", "Her crown", "All the gold"] },
+      { q: "What did the queen offer the little man for the baby?", options: ["*All the jewels in the castle", "The spinning wheel", "Her castle"] },
+      { q: "How long did she have to find his name?", options: ["*Three days", "One week", "One day"] },
+      { q: "What did the little man do in the forest?", options: ["*He danced around a fire and sang.", "He slept under a tree.", "He spun gold."] },
+      { q: "What did he do when the queen said his name?", options: ["*He stamped his foot and ran away.", "He laughed.", "He gave her the gold back."] }
+    ],
+    vocab: [
+      ["impress", "make someone think you are very good"],
+      ["spin", "make thread by turning it quickly"],
+      ["have no idea", "not know at all"],
+      ["beard", "hair on a man's chin"],
+      ["pointed", "with a sharp end"],
+      ["promise", "say that you are sure to do something"],
+      ["offer", "say that you can give something to someone"],
+      ["servant", "a person who works in someone's house"]
+    ],
+    gaps: [
+      "\"She [can](can) spin straw into gold!\"",
+      "\"[Spin](spin) this straw into gold before the morning.\"",
+      "The girl [had](have) no idea what to do.",
+      "\"Why [are you crying](you / cry)?\" asked the little man.",
+      "The room was [bigger](big) the next night.",
+      "\"Do this, and I [am going to/'m going to](be going to) marry you.\"",
+      "She [forgot](forget) about the little man.",
+      "\"[Find](find) out my name, and you can keep your child.\"",
+      "He [stamped](stamp) his foot hard on the floor."
+    ],
+    writing: "The miller told a lie. What happened because of it? Write 50 to 80 words. Then write about a time when someone told a small lie."
+  },
+  {
+    id: "rumpelstiltskin-b1",
+    audio: "audio/uk/rumpelstiltskin-b1.mp3",
+    audioUS: "audio/us/rumpelstiltskin-b1.mp3",
+    title: "Rumpelstiltskin",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
+    intro: "A boastful father, a greedy king and a mysterious helper who wants something in return.",
+    text: `There was once a miller who was poor but had a beautiful daughter. One day, he happened to meet the king, and wanting to seem important, he boasted, 'My daughter can spin straw into gold.' The king, who was very fond of gold, replied, 'That's a talent I like. If she's as clever as you say, bring her to my castle tomorrow.'
+
+When the girl arrived, the king led her into a room full of straw, gave her a spinning wheel and said, 'If you haven't spun all this into gold by morning, you'll be in serious trouble.' Then he locked the door and left her alone.
+
+The poor girl hadn't the faintest idea how to spin straw into gold, and she began to weep. All of a sudden, the door opened and in walked a strange little man. 'Good evening, miller's daughter,' he said. 'Why are you crying so bitterly?' When she explained, he asked, 'What will you give me if I spin it for you?' 'My necklace,' she said. The little man sat down at the wheel, and by dawn, every bobbin was wound with shining golden thread.
+
+The king was delighted, but his greed only grew. The next night, he put her in a larger room with even more straw, and once again the little man appeared, this time in exchange for her ring. On the third night, the king led her into an enormous hall. 'Spin all this,' he said, 'and you shall be my wife.' The girl had nothing left to offer. 'Then promise me your first child when you are queen,' said the little man. Not knowing what else to do, she agreed.
+
+A year later, the new queen gave birth to a lovely son. She had completely forgotten her promise, until the little man suddenly appeared in her room. She begged him to take all the riches in the kingdom instead, but he refused. Seeing how much she was suffering, however, he softened slightly. 'I'll give you three days,' he said. 'If by then you know my name, you can keep your child.'
+
+The queen spent the night thinking of every name she had ever heard, and she sent messengers far and wide to collect more. For two days, she tried Caspar, Melchior, Balthazar, Ribsofbeef, Muttonchops, Lacelegs and hundreds of others, but each time the little man shook his head with a grin.
+
+On the third day, a messenger returned with a strange tale. In a remote corner of the forest, he had come across a little house with a fire burning in front of it. Around the fire, a ridiculous little man was hopping on one leg and singing, 'Today I bake, tomorrow I brew, then the queen's child will be mine too. Oh, how lucky that nobody knows Rumpelstiltskin's the name I chose!'
+
+When the little man came for the last time, the queen asked innocently, 'Is your name Rumpelstiltskin?' He was so furious that he stamped his foot right through the floorboards. Then he pulled himself free, stormed out of the castle and was never seen again.`,
+    questions: [
+      { q: "Why did the miller boast to the king?", options: ["*He wanted to seem important.", "He needed money.", "The king asked him about his family."] },
+      { q: "What did the king say would happen if she failed?", options: ["*She would be in serious trouble.", "She would have to go home.", "She would have to try again."] },
+      { q: "What did the little man ask for the first night?", options: ["*Her necklace", "Her ring", "Her first child"] },
+      { q: "How did the king's feelings change after the first night?", options: ["*His greed grew.", "He felt sorry for her.", "He lost interest in gold."] },
+      { q: "What did the king promise on the third night?", options: ["*To make her his wife", "To let her go home", "To give her half the gold"] },
+      { q: "Why did the little man give the queen three days?", options: ["*He saw how much she was suffering.", "He needed time to prepare.", "The king asked him to."] },
+      { q: "What did the queen do to find his name?", options: ["*She sent messengers far and wide.", "She asked the king.", "She looked in a book."] },
+      { q: "Where did the messenger find the little man?", options: ["*In a remote corner of the forest", "In the village", "In the castle kitchen"] },
+      { q: "What was the little man doing when the messenger saw him?", options: ["*Hopping on one leg and singing", "Spinning gold", "Sleeping by the fire"] },
+      { q: "What happened when the queen said his name?", options: ["*He stamped through the floor and stormed out.", "He laughed and left quietly.", "He became her friend."] }
+    ],
+    vocab: [
+      ["boast", "talk too proudly about yourself or your family"],
+      ["fond of", "liking something very much"],
+      ["not have the faintest idea", "not know at all"],
+      ["weep", "cry"],
+      ["bobbin", "a small tube that thread is wound around"],
+      ["greed", "wanting more than you need"],
+      ["beg", "ask for something in a very strong way"],
+      ["remote", "far away from towns and people"]
+    ],
+    gaps: [
+      "If you [haven't spun/have not spun](not spin) this into gold by morning, you'll be in trouble.",
+      "\"Why [are you crying](you / cry) so bitterly?\"",
+      "By dawn, every bobbin [was wound](wind) with golden thread.",
+      "She [had completely forgotten/'d completely forgotten](completely forget) her promise.",
+      "If by then you [know](know) my name, you can keep your child.",
+      "She thought of every name she [had ever heard/'d ever heard](ever hear).",
+      "He [had come/'d come](come) across a little house in the forest.",
+      "A little man [was hopping](hop) on one leg.",
+      "If the messenger [hadn't found/had not found](not find) him, the queen would have lost her son."
+    ],
+    writing: "Who behaves worst in this story: the miller, the king or Rumpelstiltskin? Write 100 to 130 words and explain your opinion."
+  },
+  {
+    id: "rumpelstiltskin-b2",
+    audio: "audio/uk/rumpelstiltskin-b2.mp3",
+    audioUS: "audio/us/rumpelstiltskin-b2.mp3",
+    title: "Rumpelstiltskin",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Why is a name so powerful? A strange little man and one of the oldest stories in the world.",
+    text: `Rumpelstiltskin is a fairy tale in which, arguably, nobody behaves particularly well. A father lies to boost his own status, a king threatens a young woman in order to enrich himself, the heroine makes a promise she has no intention of keeping, and the mysterious helper demands a price that no one should ever be asked to pay. It is perhaps the only famous fairy tale in which the 'villain' is also the one character who keeps his word.
+
+The story was included by the Brothers Grimm in their first collection in 1812. A boastful miller tells the king that his daughter can spin straw into gold. The greedy king locks her in a room full of straw and orders her to do just that. In despair, she is visited by a strange little man who performs the task in exchange for her necklace, and the following night for her ring. On the third night, with marriage to the king as the reward, she has nothing left to give and promises him her firstborn child. When the child is born and the little man returns to claim it, the queen's distress persuades him to offer a way out: if she can discover his name within three days, the bargain will be cancelled. On the final day, a messenger overhears him singing his name beside a fire deep in the forest. Faced with the truth, he stamps in fury and vanishes, never to be seen again. In the Grimms' most famous edition, his rage leads to a more dramatic end; this version keeps things gentle.
+
+The idea at the core of the story is extremely old. In many folk tales, knowing someone's true name gives you power over them, which is why magical figures in these stories often keep their names secret. Folklorists classify tales like this as 'the name of the supernatural helper', and versions have been found across Europe: in England he is Tom Tit Tot, and in Scotland he is Whuppity Stoorie. In 2016, researchers at Durham University and the NOVA University of Lisbon used methods borrowed from biology to trace the family trees of folk tales. They concluded that this story could be between 3,000 and 4,000 years old, meaning it may have been told long before English existed.
+
+The spinning itself is no accident either. For centuries, spinning thread was one of the most important and time-consuming tasks a young woman could perform, and a good spinner was seen as an excellent wife. Turning straw into gold is, in a sense, the ultimate fantasy of a worker trapped in endless, unrewarding labour.
+
+Had the miller simply told the truth, none of this would have happened. But then again, the story would never have been told, and the world would have been deprived of one of its strangest and most memorable names.`,
+    questions: [
+      { q: "What point does the writer make in the first paragraph?", options: ["*Nobody in the story behaves particularly well.", "The heroine is perfect.", "The king is the real hero."] },
+      { q: "Why is the little man unusual as a 'villain'?", options: ["*He is the only character who keeps his word.", "He is very tall.", "He never appears on stage."] },
+      { q: "When did the Grimms first include the story?", options: ["*In 1812", "In 1712", "In 1912"] },
+      { q: "What makes the little man offer a way out?", options: ["*The queen's distress", "The king's threats", "The messenger's report"] },
+      { q: "How does this version end?", options: ["*He stamps in fury and vanishes.", "He takes the child.", "He marries the queen."] },
+      { q: "Why do figures in folklore often keep their names secret?", options: ["*Knowing a name was believed to give power.", "Their names were too long.", "They were ashamed of their names."] },
+      { q: "What is the little man called in the English version?", options: ["*Tom Tit Tot", "Whuppity Stoorie", "Kolobok"] },
+      { q: "What did researchers do in 2016?", options: ["*They traced the family trees of folk tales.", "They found the original book.", "They made a film."] },
+      { q: "How old might the story be?", options: ["*Between 3,000 and 4,000 years old", "About 400 years old", "About 200 years old"] },
+      { q: "Why was spinning important for young women in the past?", options: ["*It was a vital task, and good spinners were seen as excellent wives.", "It was a popular hobby.", "It was well paid."] },
+      { q: "What does turning straw into gold represent, according to the writer?", options: ["*The fantasy of escaping endless, unrewarding labour", "The love of money", "The power of magic"] },
+      { q: "What would have happened if the miller had told the truth?", options: ["*None of the events would have happened.", "The king would have punished him.", "The story would have been happier."] }
+    ],
+    vocab: [
+      ["arguably", "used to say that something may be true"],
+      ["boost", "increase or improve"],
+      ["enrich", "make someone richer"],
+      ["distress", "a feeling of great worry or pain"],
+      ["bargain", "an agreement between two people"],
+      ["overhear", "hear something by accident"],
+      ["vanish", "disappear suddenly"],
+      ["supernatural", "not explained by science; magical"],
+      ["unrewarding", "not giving you satisfaction"],
+      ["be deprived of", "not have something you should have"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The story [was included](include) by the Brothers Grimm in 1812.",
+      "If she can discover his name within three days, the bargain [will be cancelled/will be canceled](cancel).",
+      "In many folk tales, knowing someone's true name [gives](give) you power over them.",
+      "Versions [have been found](find) across Europe.",
+      "The story may [have been told](tell) long before English existed.",
+      "Had the miller told the truth, none of this [would have happened](happen).",
+      "If the messenger [hadn't overheard/had not overheard](not overhear) the song, the queen would have lost her child.",
+      "[–](a / the / –) Spinning was one of [the](a / the / –) most important tasks for young women.",
+      "He is called Whuppity Stoorie [in](in / on) Scotland.",
+      "The more gold the king got, the [greedier/more greedy](greedy) he became."
+    ],
+    writing: "Your name is powerful! Write about your name (150 to 200 words). Where does it come from? What does it mean? Would you like a different name?"
+  },
+  {
+    id: "emperorsclothes-a1",
+    audio: "audio/uk/emperorsclothes-a1.mp3",
+    audioUS: "audio/us/emperorsclothes-a1.mp3",
+    title: "The Emperor's New Clothes",
+    level: "A1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple"],
+    intro: "Magic clothes that only clever people can see? A boy tells the truth.",
+    text: `Once upon a time, there was an emperor. He loved new clothes. He had a new coat for every hour of the day!
+
+One day, two men came to the city. "We make magic cloth," they said. "Stupid people can't see it." The emperor gave them lots of gold.
+
+The two men sat at their machines all day. But there was no cloth. It was a trick!
+
+The emperor visited them. He couldn't see the cloth. "Oh no! Am I stupid?" he thought. So he said, "It's beautiful!" Everybody in the palace said, "It's beautiful!" too.
+
+Then the emperor walked through the city in his "new clothes". All the people said, "What wonderful clothes!"
+
+But a little boy laughed. "The emperor has got no clothes on!" Then everybody laughed. The emperor was very red, but he walked on. And the two men? They ran away with the gold.`,
+    questions: [
+      { q: "What did the emperor love?", options: ["*New clothes", "Food", "Horses"] },
+      { q: "What did the two men say about their cloth?", options: ["*Stupid people can't see it.", "It is very expensive.", "It is very warm."] },
+      { q: "What did the emperor give them?", options: ["*Lots of gold", "A house", "New machines"] },
+      { q: "Was there any cloth?", options: ["*No, it was a trick.", "Yes, it was beautiful.", "Yes, but it was small."] },
+      { q: "Why did the emperor say the cloth was beautiful?", options: ["*He didn't want to look stupid.", "He really saw it.", "He liked the colour."] },
+      { q: "Where did the emperor walk?", options: ["*Through the city", "In the forest", "In his garden"] },
+      { q: "Who laughed first?", options: ["*A little boy", "The two men", "The emperor"] },
+      { q: "What happened to the two men?", options: ["*They ran away with the gold.", "They went to prison.", "They made a new coat."] }
+    ],
+    vocab: [
+      ["emperor", "a very important king of many countries"],
+      ["cloth", "material for making clothes"],
+      ["stupid", "not clever"],
+      ["trick", "something you do to make people believe a lie"],
+      ["palace", "a very big house for a king or queen"],
+      ["laugh", "make a happy sound when something is funny"]
+    ],
+    gapBank: true,
+    gaps: [
+      "The emperor [loved](love) new clothes.",
+      "Two men [came](come) to the city.",
+      "\"Stupid people [can't see/cannot see](not can see) it.\"",
+      "The emperor [visited](visit) them.",
+      "He [walked](walk) through the city.",
+      "A little boy [laughed](laugh).",
+      "\"The emperor [has](have) got no clothes on!\""
+    ],
+    writing: "Write 4 to 6 sentences. What are your favourite clothes? What do you wear at school and at the weekend?"
+  },
+  {
+    id: "emperorsclothes-a2",
+    audio: "audio/uk/emperorsclothes-a2.mp3",
+    audioUS: "audio/us/emperorsclothes-a2.mp3",
+    title: "The Emperor's New Clothes",
+    level: "A2",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives"],
+    intro: "Two clever tricksters, a very proud emperor and one honest child.",
+    text: `Many years ago, there was an emperor who loved clothes more than anything else. He didn't care about his soldiers or about the theatre. He only wanted to show off his new clothes. He had a different coat for every hour of the day.
+
+One day, two tricksters arrived in the city. They told everyone, "We are weavers. We make the most beautiful cloth in the world. But it's a magic cloth. People who are stupid or bad at their jobs can't see it."
+
+"That's wonderful!" thought the emperor. "With clothes like that, I can find out which of my ministers are bad at their jobs." He gave the two men a big bag of gold, and they started work.
+
+The tricksters put two looms in a room and pretended to weave. They asked for the finest silk and gold thread, but they put it all in their own bags. They worked at the empty looms late into the night.
+
+After a few days, the emperor sent his oldest minister to look at the cloth. The minister looked and looked, but he saw nothing. "Am I stupid?" he thought. "Nobody must know!" So he said, "It's beautiful! What lovely colours!" The emperor sent another man, and the same thing happened.
+
+Finally, the emperor went to see the cloth himself. He saw nothing at all! But he didn't want to look stupid, so he said, "It's magnificent!"
+
+On the day of the big parade, the tricksters "dressed" the emperor in his new clothes. He walked through the streets in his underwear. All the people cheered. "What wonderful clothes!" Nobody wanted to look stupid.
+
+Then a little girl pointed at him. "But he hasn't got anything on!" she said. The people started to whisper, and then they all shouted, "He hasn't got anything on!"
+
+The emperor felt cold and very silly. But he held his head higher than ever and walked to the end of the parade. The two tricksters? They left the city that morning with their bags full of gold.`,
+    questions: [
+      { q: "What did the emperor care about most?", options: ["*His clothes", "His soldiers", "The theatre"] },
+      { q: "What did the tricksters say about the magic cloth?", options: ["*Stupid people or people bad at their jobs can't see it.", "Only children can see it.", "It changes colour every day."] },
+      { q: "Why did the emperor like the idea of the cloth?", options: ["*He could find out which ministers were bad at their jobs.", "It was cheap.", "It was warm."] },
+      { q: "What did the tricksters do with the silk and gold thread?", options: ["*They put it in their own bags.", "They used it on the looms.", "They gave it back."] },
+      { q: "What did the oldest minister see?", options: ["*Nothing", "A beautiful cloth", "A red coat"] },
+      { q: "Why did the minister say the cloth was beautiful?", options: ["*He didn't want anyone to think he was stupid.", "He really liked it.", "The emperor told him to."] },
+      { q: "What was the emperor wearing in the parade?", options: ["*Only his underwear", "A golden coat", "His old clothes"] },
+      { q: "Why did the people cheer?", options: ["*Nobody wanted to look stupid.", "The clothes were beautiful.", "The emperor gave them gold."] },
+      { q: "Who told the truth?", options: ["*A little girl", "The oldest minister", "The tricksters"] },
+      { q: "What did the emperor do at the end?", options: ["*He walked to the end of the parade.", "He ran back to the palace.", "He put on a coat."] }
+    ],
+    vocab: [
+      ["show off", "try to make people look at you and admire you"],
+      ["trickster", "a person who tricks people to get money"],
+      ["weaver", "a person who makes cloth"],
+      ["minister", "an important person who helps to run a country"],
+      ["loom", "a machine for making cloth"],
+      ["pretend", "act as if something is true when it isn't"],
+      ["parade", "a lot of people walking through the streets for a celebration"],
+      ["whisper", "speak very quietly"]
+    ],
+    gaps: [
+      "The emperor loved clothes more [than](than / that) anything else.",
+      "He [had](have) a different coat for every hour.",
+      "\"We make [the most beautiful](beautiful) cloth in the world.\"",
+      "Stupid people [can't see/cannot see](not can see) the cloth.",
+      "The tricksters [pretended](pretend) to weave.",
+      "The minister [saw](see) nothing.",
+      "The emperor [didn't want/did not want](not want) to look stupid.",
+      "\"He [hasn't got/has not got](not have got) anything on!\"",
+      "He held his head [higher](high) than ever."
+    ],
+    writing: "Have you ever said something you didn't really think, so you didn't look silly? Write about it (50 to 80 words), or write a story about it."
+  },
+  {
+    id: "emperorsclothes-b1",
+    audio: "audio/uk/emperorsclothes-b1.mp3",
+    audioUS: "audio/us/emperorsclothes-b1.mp3",
+    title: "The Emperor's New Clothes",
+    level: "B1",
+    topic: "Fairy Tales",
+    grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Passive"],
+    intro: "How two tricksters fooled a whole city, and the child who saw through it.",
+    text: `Many years ago, there lived an emperor who was so fond of new clothes that he spent all his money on them. He took no interest in his army, and he only went to the theatre or out for a drive in his carriage in order to show off his latest outfits. He had a different coat for every hour of the day, and while other rulers were usually said to be 'in council', people said of him, 'The emperor is in his dressing room.'
+
+One day, two tricksters arrived in the busy capital, claiming to be weavers. They said they could weave the most magnificent cloth imaginable, with wonderful colours and patterns. But that wasn't all: clothes made from this cloth had the remarkable quality of being invisible to anyone who was either unfit for his job or unforgivably stupid.
+
+'What marvellous clothes those would be!' thought the emperor. 'If I wore them, I could find out which of my officials are unfit for their posts.' He paid the two men a large sum in advance, and they set up two looms and pretended to be working hard. They demanded the finest silk and the purest gold thread, all of which they hid in their own bags, and they continued working at the empty looms until late at night.
+
+Soon the emperor was curious to know how the work was going, but he felt a little uneasy about going himself. He sent his honest old prime minister instead. The poor man stared at the empty looms with wide eyes. 'Heaven help me,' he thought. 'Am I really unfit for my job? Nobody must find out!' So he praised the colours and patterns, and the tricksters described them in detail so that he could repeat everything to the emperor. A second official was sent and reacted in exactly the same way.
+
+At last, the emperor went to see the cloth himself. He saw nothing at all. 'This is terrible!' he thought. 'Am I stupid? Am I not fit to be emperor?' Out loud, however, he declared, 'Oh, it's very beautiful! It has my highest approval.'
+
+On the morning of the great procession, the tricksters pretended to dress him, piece by piece, while the courtiers admired the invisible train. Then the emperor walked through the streets beneath a splendid canopy, and the crowd that had gathered cried, 'How wonderful the emperor's new clothes are!' Nobody was willing to admit that they couldn't see anything.
+
+'But he hasn't got anything on!' said a little child. The words were whispered from person to person, until the whole crowd was shouting it. The emperor shivered, for he suspected they were right. But he thought, 'The procession must go on.' So he walked even more proudly than before, while the courtiers carried a train that wasn't there. By then, the two tricksters had already left the city with their bags full of gold.`,
+    questions: [
+      { q: "What did the emperor spend all his money on?", options: ["*New clothes", "His army", "The theatre"] },
+      { q: "What did people say about the emperor instead of 'in council'?", options: ["*The emperor is in his dressing room.", "The emperor is at the theatre.", "The emperor is with his army."] },
+      { q: "What was 'remarkable' about the cloth?", options: ["*It was invisible to stupid people or people unfit for their jobs.", "It glowed in the dark.", "It never got dirty."] },
+      { q: "Why did the emperor want the clothes?", options: ["*To find out which officials were unfit for their jobs", "To look taller", "To keep warm"] },
+      { q: "What did the tricksters do with the silk and gold thread?", options: ["*They hid it in their own bags.", "They used it on the looms.", "They sold it."] },
+      { q: "Why did the emperor send the prime minister first?", options: ["*He felt uneasy about going himself.", "He was too busy.", "The prime minister asked to go."] },
+      { q: "How did the prime minister know what to say about the cloth?", options: ["*The tricksters described it in detail.", "He really saw it.", "The emperor told him."] },
+      { q: "What did the emperor say when he saw nothing?", options: ["*It has my highest approval.", "I can't see anything.", "Take it away."] },
+      { q: "Why did the crowd praise the clothes?", options: ["*Nobody was willing to admit they couldn't see anything.", "The clothes were really beautiful.", "The emperor paid them."] },
+      { q: "What did the emperor do after the child spoke?", options: ["*He walked even more proudly.", "He went back to the palace.", "He punished the child."] }
+    ],
+    vocab: [
+      ["outfit", "a set of clothes worn together"],
+      ["claim", "say that something is true, without proof"],
+      ["invisible", "not possible to see"],
+      ["unfit", "not good enough for a particular job"],
+      ["in advance", "before something happens"],
+      ["uneasy", "slightly worried"],
+      ["procession", "a line of people moving forward slowly as part of a ceremony"],
+      ["canopy", "a cloth roof held above an important person"]
+    ],
+    gaps: [
+      "He [was so fond](so / fond) of new clothes that he spent all his money on them.",
+      "Other rulers [were usually said](usually / say) to be 'in council'.",
+      "If I [wore](wear) them, I could find out which officials are unfit.",
+      "They pretended [to be working](work) hard.",
+      "A second official [was sent](send) and reacted in the same way.",
+      "The crowd that [had gathered/'d gathered](gather) cried out in admiration.",
+      "Nobody was willing [to admit](admit) that they couldn't see anything.",
+      "He walked even [more proudly](proudly) than before.",
+      "By then, the tricksters [had already left/'d already left](already leave) the city."
+    ],
+    writing: "Write a dialogue (100 to 130 words) between the little child and the emperor after the procession. What do they say to each other?"
+  },
+  {
+    id: "emperorsclothes-b2",
+    audio: "audio/uk/emperorsclothes-b2.mp3",
+    audioUS: "audio/us/emperorsclothes-b2.mp3",
+    title: "The Emperor's New Clothes",
+    level: "B2",
+    topic: "Fairy Tales",
+    grammar: ["Past Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Why do people pretend to see what isn't there? A fairy tale that explains peer pressure, fake news and the power of one honest voice.",
+    text: `Of all the fairy tales written by Hans Christian Andersen, The Emperor's New Clothes may be the one that adults quote most often, and with good reason. It contains no magic, no talking animals and no transformation. It is simply a story about people who are too afraid of looking foolish to say what is in front of their eyes.
+
+The plot is elegantly simple. A vain emperor who cares for nothing but his wardrobe is approached by two swindlers posing as weavers. They claim to produce a fabric so exquisite that it is invisible to anyone who is either incompetent or hopelessly stupid. Delighted at the prospect of identifying the fools in his government, the emperor pays them handsomely. The swindlers set up empty looms, pocket the silk and gold thread they are given and mime their way through the work. One by one, the emperor's officials inspect the non-existent cloth, and one by one, each terrified of being exposed as unfit, praises it lavishly. The emperor himself does the same. At last, he parades through the capital in his 'new clothes', and the whole city joins in the pretence, until a small child calls out, 'But he hasn't got anything on!'
+
+Andersen published the story in 1837, basing it on a medieval Spanish tale in which the invisible cloth can be seen only by men who are the legitimate sons of their fathers. Andersen's most significant contribution was the child. In his original manuscript, the story ended without the child; it was only shortly before publication that he decided to add the child's devastatingly honest remark. Had he not made that last-minute change, the story would have lost its most famous line, and arguably its point.
+
+Psychologists find the tale remarkably accurate. Experiments in the 1950s by Solomon Asch showed that many people will give an obviously wrong answer rather than disagree with a group. Researchers have since described a phenomenon known as 'pluralistic ignorance', in which most members of a group privately reject an idea but go along with it because they wrongly assume that everyone else accepts it. The emperor's subjects are a perfect example: nearly everyone sees the truth, but nobody wants to be the first to say it.
+
+This is why the phrase 'the emperor has no clothes' is used today to describe situations in which an idea, product or person is widely praised despite being obviously empty. It turns up in discussions of business, art, politics and the internet, where it is easy to repeat what everyone else seems to believe. The story's lasting message is that honesty sometimes requires only a little courage, and that one clear voice can be enough to change what a whole crowd is willing to admit.`,
+    questions: [
+      { q: "Why might adults quote this tale most often?", options: ["*It is about people who are afraid of looking foolish.", "It has the best magic.", "It is the shortest story."] },
+      { q: "What is NOT in this story, according to the writer?", options: ["*Magic and talking animals", "An emperor", "A child"] },
+      { q: "What are the swindlers posing as?", options: ["*Weavers", "Tailors", "Officials"] },
+      { q: "Why does each official praise the cloth?", options: ["*Each is terrified of being exposed as unfit.", "They really see it.", "The swindlers pay them."] },
+      { q: "In the Spanish tale, who could see the cloth?", options: ["*Only men who were the legitimate sons of their fathers", "Only children", "Only clever people"] },
+      { q: "What was Andersen's most significant contribution?", options: ["*The child", "The swindlers", "The procession"] },
+      { q: "When did Andersen add the child's remark?", options: ["*Shortly before publication", "In a later edition", "In his first draft"] },
+      { q: "What would have happened if Andersen hadn't made that change?", options: ["*The story would have lost its most famous line.", "The story would have been more popular.", "Nothing would have changed."] },
+      { q: "What did Solomon Asch's experiments show?", options: ["*Many people give a wrong answer rather than disagree with a group.", "Children are more honest than adults.", "People can't see invisible things."] },
+      { q: "What is 'pluralistic ignorance'?", options: ["*When people go along with an idea they privately reject because they think others accept it", "When nobody knows the answer", "When a group makes a decision together"] },
+      { q: "How is the phrase 'the emperor has no clothes' used today?", options: ["*To describe something widely praised but actually empty", "To describe someone who has no money", "To describe a fashion show"] },
+      { q: "What is the story's lasting message?", options: ["*One honest voice can change what a crowd will admit.", "Always buy expensive clothes.", "Never trust weavers."] }
+    ],
+    vocab: [
+      ["vain", "too interested in your own appearance"],
+      ["swindler", "a person who cheats others to get money"],
+      ["pose as", "pretend to be someone else"],
+      ["incompetent", "not able to do your job well"],
+      ["mime", "act something out without words or real objects"],
+      ["lavishly", "in a very generous way; more than necessary"],
+      ["pretence", "behaviour that is not sincere"],
+      ["legitimate", "born to parents who are married to each other"],
+      ["devastatingly", "extremely; in a way that has a powerful effect"],
+      ["go along with", "agree with something, often without really believing it"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The emperor [is approached](approach) by two swindlers.",
+      "The swindlers pocket the silk and gold thread they [are given](give).",
+      "In his original manuscript, the story [had ended/'d ended](end) without the child.",
+      "Had he not made that change, the story [would have lost](lose) its most famous line.",
+      "If the child [hadn't spoken/had not spoken](not speak), the crowd would have gone on pretending.",
+      "Many people will give a wrong answer rather [than](than / that) disagree with a group.",
+      "The phrase [is used](use) today to describe empty ideas.",
+      "Nobody wants to be [the](a / the / –) first to say it.",
+      "The story was published in [–](a / the / –) 1837.",
+      "The more the officials praised the cloth, the [harder](hard) it was to admit the truth."
+    ],
+    writing: "Describe a situation today in which 'the emperor has no clothes': something many people praise, but which you think is empty (150 to 200 words). Explain why people go along with it."
   }
 
   /* ← To add a lesson, paste a new block above this line (and put a comma after the } before it). */
