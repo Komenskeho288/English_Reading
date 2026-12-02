@@ -10,11 +10,23 @@
 // Texts sent with another code are ignored, so you only get your own students' work.
 const TEACHER_CODE = "VAN";
 
-// true = you also get an email for every text. false = only the Sheet.
-const EMAIL_ME = false;
+// true = you also get every text and every result by email, as a PDF and a Word file.
+// false = only the Sheet.
+const EMAIL_ME = true;
 
 // true = one tab per class (7.A, 8.B ...). false = everything in one tab.
 const ONE_TAB_PER_CLASS = true;
+
+// COLLEAGUES WHO GET THEIR STUDENTS' WORK BY EMAIL, as a PDF and a Word file (optional). They need no Sheet and no script of their own.
+// Add one line per colleague: "CODE": "their school email". Give them a line in teachers.js
+// with the same code and YOUR web app address as sendTo. Their email address stays here,
+// never on the website. Emails are sent from your account.
+const EMAIL_TEACHERS = {
+  // "NOV": "novakova@komenskeho288.cz",
+};
+
+// true = you also keep a copy of everything sent to these colleagues (tab "Sent to colleagues").
+const KEEP_COPY = true;
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
@@ -25,11 +37,14 @@ function doPost(e) {
   };
   const name = clean(p.name, 60), cls = clean(p.cls, 20).toUpperCase();
   const title = clean(p.title, 120), level = clean(p.level, 5), text = clean(p.text, 10000);
-  if (String(p.code || "").trim().toUpperCase() !== TEACHER_CODE.toUpperCase())
-    return page("Wrong teacher code", "Check the teacher code with your teacher and try again.");
+  const code = String(p.code || "").trim().toUpperCase();
   let account = "";
   try { account = Session.getActiveUser().getEmail(); } catch (err) {}
   const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const colleague = Object.keys(EMAIL_TEACHERS).find(k => k.toUpperCase() === code);
+  if (colleague) return sendPdf(ss, p, EMAIL_TEACHERS[colleague], colleague.toUpperCase(), name, cls, title, level, text, account);
+  if (code !== TEACHER_CODE.toUpperCase())
+    return page("Wrong teacher code", "Check the teacher code with your teacher and try again.");
 
   if (p.kind === "scores") return saveScores(ss, p, name, cls, title, level, account);
 
@@ -48,11 +63,7 @@ function doPost(e) {
   sh.appendRow([new Date(), name, cls, account, title, level, words, text, ""]);
   sh.getRange(sh.getLastRow(), 8).setWrap(true);
 
-  if (EMAIL_ME) {
-    MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
-      "Writing: " + name + " (" + cls + "), " + title + " " + level,
-      name + " (" + cls + ")" + (account ? ", " + account : "") + "\n" + title + " " + level + ", " + words + " words\n\n" + text);
-  }
+  if (EMAIL_ME) { try { mailFiles(Session.getEffectiveUser().getEmail(), p, name, cls, title, level, text, account, ""); } catch (err) {} }
   return page("Thank you, " + (name || "student") + "!", "Your text was sent to your teacher. You can close this tab now.");
 }
 
@@ -75,7 +86,83 @@ function saveScores(ss, p, name, cls, title, level, account) {
   const show = x => x ? x[0] + "/" + x[1] : "";
   sh.appendRow([new Date(), name, cls, account, title, level, tries, show(parts[0]), show(parts[1]), show(parts[2]),
     got + "/" + max, max ? Math.round(got / max * 100) : "", Number(p.writingWords) || ""]);
+  if (EMAIL_ME) { try { mailFiles(Session.getEffectiveUser().getEmail(), p, name, cls, title, level, "", account, tries); } catch (err) {} }
   return page("Thank you, " + (name || "student") + "!", "Your results (" + got + " of " + max + ") were sent to your teacher. You can close this tab now.");
+}
+
+// For colleagues: their students' work arrives as a PDF and a Word file by email. Nothing to set up on their side.
+function sendPdf(ss, p, email, code, name, cls, title, level, text, account) {
+  const writing = p.kind === "writing";
+  const r = results(p);
+  if (writing && !text) return page("Nothing was sent", "Your text was empty. Go back, write your text and try again.");
+  if (!writing && !r.parts.some(Boolean)) return page("Nothing was sent", "Do at least one task first, then send your results.");
+  let tries = "";
+  if (KEEP_COPY) {
+    let sh = ss.getSheetByName("Sent to colleagues");
+    if (!sh) {
+      sh = ss.insertSheet("Sent to colleagues");
+      sh.appendRow(["Date", "Teacher", "Name", "Class", "School account", "Text", "Level", "Sent", "Questions", "Words", "Gaps", "Total", "Student's writing"]);
+      sh.setFrozenRows(1); sh.getRange("A1:M1").setFontWeight("bold");
+    }
+    const kind = writing ? "writing" : "results";
+    const key = [code, name, cls, title, level, kind].join("|").toLowerCase();
+    const rows = sh.getLastRow() > 1 ? sh.getRange(2, 2, sh.getLastRow() - 1, 7).getValues() : [];
+    tries = rows.filter(x => [x[0], x[1], x[2], x[4], x[5], x[6]].join("|").toLowerCase() === key).length + 1;
+    const show = x => x ? x[0] + "/" + x[1] : "";
+    sh.appendRow([new Date(), code, name, cls, account, title, level, kind, show(r.parts[0]), show(r.parts[1]), show(r.parts[2]), r.max ? r.got + "/" + r.max : "", writing ? text : ""]);
+  }
+  try {
+    mailFiles(email, p, name, cls, title, level, text, account, tries);
+  } catch (err) {
+    return page("Not sent", "Something went wrong. Please tell your teacher, and try again later.");
+  }
+  return page("Thank you, " + (name || "student") + "!", (writing ? "Your writing was" : "Your results (" + r.got + " of " + r.max + ") were") + " sent to your teacher. You can close this tab now.");
+}
+
+function results(p) {
+  const part = s => { const m = /^(\d+)\/(\d+)$/.exec(String(s || "").trim()); return m ? [+m[1], +m[2]] : null; };
+  const parts = [part(p.quiz), part(p.vocab), part(p.gaps)];
+  return { parts, got: parts.reduce((a, x) => a + (x ? x[0] : 0), 0), max: parts.reduce((a, x) => a + (x ? x[1] : 0), 0) };
+}
+
+// Makes a short Google Doc, emails it as PDF + Word, then deletes the Doc.
+function mailFiles(email, p, name, cls, title, level, text, account, tries) {
+  const writing = p.kind === "writing", r = results(p);
+  const names = ["Reading questions", "Vocabulary matching", "Gap fill"];
+  const words = (text.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
+  const when = Utilities.formatDate(new Date(), Session.getScriptTimeZone(), "d. M. yyyy, H:mm");
+  const file = ((name || "Student") + ", " + cls + ", " + title + " " + level + (writing ? " (writing)" : " (results)")).replace(/[\\/:*?"<>|]/g, "-");
+
+  const doc = DocumentApp.create(file), body = doc.getBody();
+  body.getParagraphs()[0].setText((name || "Student") + " (" + cls + ")").setHeading(DocumentApp.ParagraphHeading.HEADING1);
+  body.appendParagraph(title + " " + level + "  ·  " + when);
+  const rows = [];
+  if (account) rows.push(["School account", account]);
+  r.parts.forEach((x, i) => { if (x) rows.push([names[i], x[0] + " / " + x[1]]); });
+  if (r.max) rows.push(["Total", r.got + " / " + r.max + " (" + Math.round(r.got / r.max * 100) + " %)"]);
+  if (tries) rows.push([writing ? "Writing sent" : "Results sent", tries === 1 ? "1st time" : tries + ". time"]);
+  if (rows.length) {
+    const t = body.appendTable(rows);
+    for (let i = 0; i < rows.length; i++) t.getCell(i, 1).editAsText().setBold(true);
+  }
+  if (writing) {
+    body.appendParagraph("Writing (" + words + " words)").setHeading(DocumentApp.ParagraphHeading.HEADING2);
+    text.split(/\r?\n/).forEach(line => body.appendParagraph(line).setLineSpacing(1.5));
+  }
+  body.appendParagraph("Teacher's comment").setHeading(DocumentApp.ParagraphHeading.HEADING2);
+  body.appendParagraph("");
+  doc.saveAndClose();
+
+  const id = doc.getId();
+  const pdf = DriveApp.getFileById(id).getAs("application/pdf").setName(file + ".pdf");
+  const docx = UrlFetchApp.fetch("https://docs.google.com/document/d/" + id + "/export?format=docx",
+    { headers: { Authorization: "Bearer " + ScriptApp.getOAuthToken() } }).getBlob().setName(file + ".docx");
+  DriveApp.getFileById(id).setTrashed(true);
+
+  MailApp.sendEmail({ to: email, subject: file, name: "English Reading",
+    body: (name || "A student") + " (" + cls + ") sent " + (writing ? "their writing" : "their results") + " for " + title + " " + level + "." +
+      (r.max ? "\nScore: " + r.got + "/" + r.max + "." : "") + "\n\nThe same work is attached twice: as a PDF and as a Word file you can write comments in.",
+    attachments: [pdf, docx] });
 }
 
 // The Summary tab updates itself: one line per student and class.
@@ -98,4 +185,13 @@ function page(title, msg) {
     '<div style="font-family:Arial,sans-serif;max-width:520px;margin:60px auto;padding:24px;text-align:center">' +
     '<h1 style="color:#2346c4">' + esc(title) + '</h1><p style="font-size:18px">' + esc(msg) + '</p></div>'
   ).setTitle(title).addMetaTag("viewport", "width=device-width, initial-scale=1");
+}
+
+// TEST: choose "testEmail" at the top of the Apps Script editor and click Run.
+// Google asks for permission the first time; then a sample PDF and Word file arrive in your inbox.
+function testEmail() {
+  mailFiles(Session.getEffectiveUser().getEmail(),
+    { kind: "writing", quiz: "9/10", vocab: "8/8", gaps: "7/9" },
+    "Test Student", "8.A", "Halloween", "B1",
+    "This is a test.\nMy favourite part of Halloween is carving pumpkins with my little brother.", "", 1);
 }
