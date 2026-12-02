@@ -20,6 +20,6 @@
    ===================================================================== */
 
 var TEACHERS = [
-  { code: "VAN", name: "Mrs V 🙂", sendTo: "https://script.google.com/a/macros/komenskeho288.cz/s/AKfycbzxm0WT1wPuNqhHzNMIrz5n47QDFwnJWg-3jwu9JkZ92izYjUXnZFsHTDE5xB4G5WrdsA/exec" },
+  { code: "VAN", name: "Mrs V 🙂", sendTo: "https://script.google.com/a/macros/komenskeho288.cz/s/AKfycbxgTgrrouzJ_VKTOM3148NzRx8ziA0RFEW97ZJztrR0HzBzaJ7Neuf80TNWzxA0irtJQA/exec" },
   // { code: "VAN", name: "Mrs Example", sendTo: "https://script.google.com/macros/s/PASTE-YOUR-ID-HERE/exec" },
 ];
