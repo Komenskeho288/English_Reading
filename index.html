@@ -109,6 +109,7 @@ a { color: var(--accent); }
 .lvl .sc { display: block; font-family: var(--font-body, inherit); font-weight: 600; font-size: 0.75rem; line-height: 1.3; color: var(--ink, inherit); opacity: 0.85; }
 .lvl.on .sc { color: inherit; }
 .reset-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 22px 0 4px; }
+#s-code.locked { background: var(--accent-soft); color: var(--muted); cursor: not-allowed; }
 .reset-row button { font: inherit; font-size: 0.9rem; border: 1px solid var(--line); background: transparent; color: inherit; padding: 6px 12px; border-radius: 8px; cursor: pointer; }
 .reset-row button.warn { border-color: #c0392b; color: #c0392b; }
 .lvl.on { background: var(--accent); color: var(--surface); border-color: var(--accent); }
@@ -450,7 +451,7 @@ const RA = window.READALONG || {};
    (or opens the site with ?teacher=CODE) and the text goes only to that teacher's Google Sheet. */
 const TEACHERS_ = (window.TEACHERS || []).filter(t => t && t.code && /^https:\/\/script\.google\.com\//.test(t.sendTo || ""));
 const findTeacher = c => TEACHERS_.find(t => String(t.code).trim().toUpperCase() === String(c || "").trim().toUpperCase()) || null;
-(() => { const m = /[?&]teacher=([^&#]+)/i.exec(location.search); if (m) setPref("teacher", decodeURIComponent(m[1]).toUpperCase()); })();
+(() => { const m = /[?&]teacher=([^&#]+)/i.exec(location.search); if (m) { setPref("teacher", decodeURIComponent(m[1]).toUpperCase()); setPref("teacherLink", "1"); } })();
 let levelFilter = getPref("level", "All");
 let grammarPicked = (() => { try { const v = JSON.parse(getPref("grammar", "[]")); return Array.isArray(v) ? v : []; } catch (e) { return []; } })();
 const GRAMMAR_ORDER = ["Present Simple", "Present Continuous", "There is / There are", "Past Simple", "Past Continuous", "Future", "Present Perfect", "Present Perfect Continuous", "Past Perfect", "Past Perfect Continuous", "Passive", "Conditionals", "Imperatives", "Countability", "Comparatives & Superlatives", "Articles"];
@@ -912,6 +913,8 @@ function renderLesson(L) {
       $("#s-who").textContent = t ? `This goes to ${t.name}.` : ($("#s-code").value.trim() ? "This teacher code doesn't exist. Check it with your teacher." : "Your teacher gives you a code, so your work goes only to them.");
       btns.forEach(b => b.disabled = !t); return t; };
     $("#s-code").oninput = who; who();
+    /* A teacher's link (?teacher=CODE) locks the code on this device. Only another teacher's link changes it. */
+    if (getPref("teacherLink", "") && findTeacher(getPref("teacher", ""))) { $("#s-code").readOnly = true; $("#s-code").classList.add("locked"); }
     form.onsubmit = e => {
       const t = who(); if (!t) { e.preventDefault(); return; }
       const kind = e.submitter && e.submitter.value === "writing" ? "writing" : "scores";
