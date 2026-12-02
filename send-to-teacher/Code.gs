@@ -17,16 +17,17 @@ const TEACHER_CODE = "VAN";
 // SEND_EMAIL: the same work also arrives by email, as a PDF and a Word file.
 const SAVE_TO_DRIVE = true;
 const SEND_EMAIL = true;          // emails to you
-const EMAIL_COLLEAGUES = false;   // emails to colleagues (false = their Drive folder only)
+const EMAIL_COLLEAGUES = true;    // colleagues get a PDF and a Word file by email
+const COLLEAGUE_FOLDERS = false;  // true = also a Drive folder shared with each colleague
 
 // true = one tab per class (7.A, 8.B ...). false = everything in one tab.
 const ONE_TAB_PER_CLASS = true;
 
-// COLLEAGUES (optional): their students' work goes into a Drive folder that is shared with them
-// (they find it under "Shared with me"). They need no Sheet and no script of their own.
+// COLLEAGUES (optional): their students' work arrives in their inbox as a PDF and a Word file.
+// They need no Sheet, no script and no shared folder.
 // Add one line per colleague: "CODE": "their school email". Give them a line in teachers.js
 // with the same code and YOUR web app address as sendTo. Their email address stays here,
-// never on the website; it is only used to share the folder with them.
+// never on the website. Emails are sent from your account.
 const EMAIL_TEACHERS = {
   // "NOV": "novakova@komenskeho288.cz",
 };
@@ -199,7 +200,7 @@ function mailFiles(email, shareWith, code, p, name, cls, title, level, text, acc
   const pdf = DriveApp.getFileById(id).getAs("application/pdf").setName(file + ".pdf");
   const docx = UrlFetchApp.fetch("https://docs.google.com/document/d/" + id + "/export?format=docx",
     { headers: { Authorization: "Bearer " + ScriptApp.getOAuthToken() } }).getBlob().setName(file + ".docx");
-  if (SAVE_TO_DRIVE) {
+  if (shareWith ? COLLEAGUE_FOLDERS : SAVE_TO_DRIVE) {
     const folder = classFolder(String(code).toUpperCase(), cls, shareWith);
     DriveApp.getFileById(id).moveTo(folder);
     folder.createFile(pdf);
