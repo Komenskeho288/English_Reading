@@ -7852,7 +7852,7 @@ A big bad wolf came to the straw house. "Little pig, little pig, let me come in!
 
 The wolf blew the stick house down too! The two pigs ran to the brick house.
 
-The wolf huffed and puffed, but the brick house didn't fall. He climbed onto the roof and went down the chimney. But there was a big pot of cold water at the bottom. Splash! The wolf jumped out and ran away. He never came back.
+The wolf huffed and puffed, but the brick house didn't fall. He climbed onto the roof and went down the chimney. But there was a big pot of water at the bottom. Splash! The wolf jumped out and ran away. He never came back.
 
 Then the three pigs lived together in the strong brick house.`,
     questions: [
@@ -7863,7 +7863,7 @@ Then the three pigs lived together in the strong brick house.`,
       { q: "What happened to the straw house?", options: ["*The wolf blew it down.", "It fell in the rain.", "The pig sold it."] },
       { q: "Where did the two pigs run?", options: ["*To the brick house", "To the forest", "Back home"] },
       { q: "How did the wolf go into the brick house?", options: ["*Down the chimney", "Through the door", "Through the window"] },
-      { q: "What was at the bottom of the chimney?", options: ["*A big pot of cold water", "A fire", "A pig"] }
+      { q: "What was at the bottom of the chimney?", options: ["*A big pot of water", "A fire", "A pig"] }
     ],
     vocab: [
       ["pig", "a pink farm animal with a curly tail"],
@@ -7905,7 +7905,7 @@ One evening, the wolf knocked on the straw house. "Little pig, little pig, let m
 
 The wolf followed him and blew the stick house down too. The two frightened pigs ran to their brother's brick house and locked the door.
 
-The wolf huffed and puffed and puffed and huffed, but the brick house didn't move. He was very angry. He climbed onto the roof and started to come down the chimney. But the clever third pig had a big pot of icy water under the chimney. The wolf landed in it with a huge splash! He jumped out, shouted "Ow, ow, ow!" and ran out of the door. He ran over the hill, and the pigs never saw him again.
+The wolf huffed and puffed and puffed and huffed, but the brick house didn't move. He was very angry. He climbed onto the roof and started to come down the chimney. But the clever third pig had a big pot of water under the chimney. The wolf landed in it with a huge splash! He jumped out, shouted "Ow, ow, ow!" and ran out of the door. He ran over the hill, and the pigs never saw him again.
 
 After that, the three brothers built two more brick houses next to each other. And they always helped each other.`,
     questions: [
@@ -7916,7 +7916,7 @@ After that, the three brothers built two more brick houses next to each other. A
       { q: "What did the first pig say to the wolf?", options: ["*Not by the hair on my chinny-chin-chin!", "Come in, please!", "Go to my brother's house!"] },
       { q: "What did the two pigs do in the brick house?", options: ["*They locked the door.", "They hid in the chimney.", "They opened the window."] },
       { q: "Why didn't the brick house fall?", options: ["*It was the strongest house.", "The wolf was tired.", "It was raining."] },
-      { q: "What was under the chimney?", options: ["*A big pot of icy water", "A fire", "A box of bricks"] },
+      { q: "What was under the chimney?", options: ["*A big pot of water", "A fire", "A box of bricks"] },
       { q: "Where did the wolf go?", options: ["*Over the hill", "Into the forest", "Back to the stick house"] },
       { q: "What did the brothers do at the end?", options: ["*They built two more brick houses.", "They moved back to their mother.", "They built a straw house."] }
     ],
@@ -7927,7 +7927,7 @@ After that, the three brothers built two more brick houses next to each other. A
       ["carry on", "continue doing something"],
       ["huff and puff", "breathe out hard and loudly"],
       ["lock", "close a door with a key"],
-      ["icy", "very cold, like ice"],
+      ["chimney", "the tall pipe on a roof where smoke goes out"],
       ["land", "come down onto something"]
     ],
     gaps: [
@@ -7938,7 +7938,7 @@ After that, the three brothers built two more brick houses next to each other. A
       "His brothers [laughed](laugh) at him.",
       "The wolf [followed](follow) him to the stick house.",
       "The two pigs [locked](lock) the door.",
-      "The wolf [landed](land) in a pot of icy water.",
+      "The wolf [landed](land) in a pot of water.",
       "The pigs [never saw](never / see) him again."
     ],
     writing: "You are the third little pig. Write a short guide for your brothers (50 to 80 words): How do you build a strong house? Use imperatives."
@@ -7962,7 +7962,7 @@ The third little pig had listened carefully to his mother. He bought a cartload 
 
 Before long, a big bad wolf, who had been watching the pigs from the edge of the wood, came knocking at the straw hut. 'Little pig, little pig, let me come in!' 'Not by the hair on my chinny-chin-chin!' 'Then I'll huff, and I'll puff, and I'll blow your house in!' It took only one breath. The first pig escaped through the back and raced to his brother's cabin. But the wolf was soon there too, and after a few more huffs, the cabin collapsed. The two pigs fled to the brick house, their hearts pounding.
 
-The wolf huffed and puffed until he was red in the face, but not a single brick moved. Furious, he scrambled onto the roof, intending to slide down the chimney. The third pig, who had been expecting this, quickly filled a huge tub with cold water from the well and dragged it under the fireplace. There was an enormous splash, followed by a howl. The soaking wolf burst out of the door and raced away over the hills, and he never bothered anyone in that valley again.
+The wolf huffed and puffed until he was red in the face, but not a single brick moved. Furious, he scrambled onto the roof, intending to slide down the chimney. The third pig, who had been expecting this, quickly filled a huge tub with water from the well and dragged it under the fireplace. There was an enormous splash, followed by a howl. The soaking wolf burst out of the door and raced away over the hills, and he never bothered anyone in that valley again.
 
 The two younger brothers apologised for laughing at the third. That autumn, they all worked together, and by winter, there were three brick houses in a row. If they had listened to their mother in the first place, they would have saved themselves a great deal of trouble.`,
     questions: [
@@ -7974,7 +7974,7 @@ The two younger brothers apologised for laughing at the third. That autumn, they
       { q: "Why did the brothers tease him?", options: ["*They thought he was working too hard.", "His house was ugly.", "He didn't want to play."] },
       { q: "What had the wolf been doing before he knocked?", options: ["*Watching the pigs from the edge of the wood", "Sleeping in the woods", "Building his own house"] },
       { q: "Why was the third pig ready for the wolf on the roof?", options: ["*He had been expecting it.", "His mother warned him.", "He saw the wolf through the window."] },
-      { q: "What happened to the wolf in the end?", options: ["*He fell into cold water and ran away.", "He was caught by the pigs.", "He became friends with the pigs."] },
+      { q: "What happened to the wolf in the end?", options: ["*He fell into a tub of water and ran away.", "He was caught by the pigs.", "He became friends with the pigs."] },
       { q: "What would have happened if the pigs had listened to their mother?", options: ["*They would have saved themselves trouble.", "They would never have met the wolf.", "They would still live with her."] }
     ],
     vocab: [
@@ -8013,7 +8013,7 @@ The two younger brothers apologised for laughing at the third. That autumn, they
 
 The structure is simple. Three young pigs leave home and each builds a house: the first out of straw, the second out of sticks or furze, and the third out of bricks. The first two finish quickly and spend their time enjoying themselves; the third labours for days, enduring his brothers' mockery. A wolf then visits each house in turn, threatening to 'huff and puff' and blow it in. The straw and stick houses collapse, but the brick house holds firm. Defeated at the door, the wolf tries the chimney, only to discover that the third pig has anticipated the move.
 
-In earlier printed versions, notably the one included by Joseph Jacobs in English Fairy Tales in 1890, the ending is notoriously harsh for both the foolish pigs and the wolf. Over the following century, the story was progressively softened. In many modern retellings, including the one on this site, the first two pigs escape to their brother's house, the wolf lands in a tub of cold water rather than a boiling pot and runs off, and the brothers are reunited under one sturdy roof. The 1933 Disney cartoon, in which the pigs sang a now-famous song, did much to establish this gentler version in popular culture.
+In earlier printed versions, notably the one included by Joseph Jacobs in English Fairy Tales in 1890, the ending is notoriously harsh for both the foolish pigs and the wolf. Over the following century, the story was progressively softened. In many modern retellings, including the one on this site, the first two pigs escape to their brother's house, the wolf lands in a tub of water rather than a boiling pot and runs off, and the brothers are reunited under one sturdy roof. The 1933 Disney cartoon, in which the pigs sang a now-famous song, did much to establish this gentler version in popular culture.
 
 The moral is not hard to find. The third pig represents what psychologists would call delayed gratification: the willingness to give up immediate pleasure in exchange for a greater reward later. His brothers choose the short cut and pay for it. Had they invested a little more effort at the start, they would not have found themselves running for their lives. It is no coincidence that the story is frequently used in economics classes, in engineering courses and even in discussions of climate resilience, where the question of whether to build cheaply now or sturdily for the future is very real.
 
@@ -8024,7 +8024,7 @@ Modern writers have enjoyed turning the fable on its head. In Jon Scieszka's pic
       { q: "What does the third pig have to endure?", options: ["*His brothers' mockery", "Bad weather", "The wolf's visits every day"] },
       { q: "What does 'the third pig has anticipated the move' mean?", options: ["*He expected the wolf to try the chimney.", "He blocked the chimney.", "He invited the wolf in."] },
       { q: "How is Joseph Jacobs's 1890 ending described?", options: ["*Notoriously harsh", "Very gentle", "Funny"] },
-      { q: "In modern versions, where does the wolf land?", options: ["*In a tub of cold water", "In a boiling pot", "On the roof"] },
+      { q: "In modern versions, where does the wolf land?", options: ["*In a tub of water", "In a boiling pot", "On the roof"] },
       { q: "What role did the 1933 Disney cartoon play?", options: ["*It helped establish the gentler version.", "It created the original story.", "It made the story more violent."] },
       { q: "What is 'delayed gratification'?", options: ["*Giving up pleasure now for a bigger reward later", "Enjoying yourself immediately", "Building things slowly for no reason"] },
       { q: "What would have happened if the brothers had worked harder at the start?", options: ["*They would not have had to run for their lives.", "They would have built a castle.", "The wolf would have left immediately."] },
