@@ -73,7 +73,6 @@ Here are some tips. Put your phone in another room. Go to bed at the same time e
       ["tip", "a short, useful idea"],
       ["curtains", "pieces of cloth in front of a window"]
     ],
-    gapBank: true,
     gaps: [
       "Many teenagers [feel](feel) tired in the morning.",
       "A teenager [needs](need) eight to ten hours of sleep.",
@@ -295,7 +294,6 @@ You can help, too. Take a bag to the shop. Use a bottle again and again. Don't t
       ["net", "a bag made of string with holes, for catching things"],
       ["rubbish", "things that you throw away"]
     ],
-    gapBank: true,
     gaps: [
       "When he was sixteen, Boyan [went](go) to Greece.",
       "He [saw](see) a lot of plastic in the sea.",
@@ -518,7 +516,6 @@ June 21 is the longest day of the year. On this day, a lot of people visit Stone
       ["scientist", "a person who studies the world"],
       ["flat", "with no high or low parts"]
     ],
-    gapBank: true,
     gaps: [
       "Stonehenge [is](be) a circle of big stones.",
       "People [built](build) it five thousand years ago.",
@@ -743,7 +740,6 @@ Which Christmas do you like best?`,
       ["summer", "the hottest time of the year"],
       ["beach", "the land next to the sea"]
     ],
-    gapBank: true,
     gaps: [
       "Czech families [eat](eat) fish on 24 December.",
       "[There are](there is / there are) thirteen funny little men in Iceland.",
@@ -970,7 +966,6 @@ What are you going to do on New Year's Eve?`,
       ["noodles", "long, thin food made from flour and water"],
       ["coin", "a round piece of metal money"]
     ],
-    gapBank: true,
     gaps: [
       "In Spain, people [eat](eat) twelve grapes at midnight.",
       "Look! Everybody [is jumping](jump) off a chair.",
@@ -1194,7 +1189,6 @@ What are you going to do this year?`,
       ["tip", "a short, useful idea"],
       ["mistake", "something that is wrong"]
     ],
-    gapBank: true,
     gaps: [
       "Maya [is writing](write) her resolutions.",
       "She [is going to read/'s going to read](read) one book every month.",
@@ -1428,7 +1422,6 @@ Now I take the camera everywhere. It's the best present ever!`,
       ["film", "a thin roll that an old camera uses"],
       ["everywhere", "in all places"]
     ],
-    gapBank: true,
     gaps: [
       "Last Christmas, I [wanted](want) a new phone.",
       "[There was](there was / there were) a small box under the tree.",
@@ -1660,7 +1653,6 @@ What do you eat at Christmas?`,
       ["leave", "put something somewhere for someone"],
       ["special", "different and better than usual"]
     ],
-    gapBank: true,
     gaps: [
       "British families [eat](eat) turkey at Christmas.",
       "[There is](there is / there are) a pudding after dinner.",
@@ -1892,7 +1884,6 @@ It was the funniest Christmas ever. Now we eat pancakes every Christmas!`,
       ["disaster", "something that goes very wrong"],
       ["candle", "a stick of wax that gives light"]
     ],
-    gapBank: true,
     gaps: [
       "Dad [wanted](want) to cook the dinner.",
       "The turkey [was](be) as hard as a rock.",
@@ -2122,7 +2113,6 @@ Every year has an animal. 2026 is the Year of the Horse. What is your animal?`,
       ["fireworks", "things that explode in the sky with colours and noise"],
       ["lantern", "a lamp with a cover, often made of paper"]
     ],
-    gapBank: true,
     gaps: [
       "Chinese New Year [is](be) the biggest holiday in China.",
       "Families [clean](clean) their homes before the new year.",
@@ -2346,7 +2336,6 @@ Who brings presents in your country? In the Czech Republic, Baby Jesus brings th
       ["follow", "go after someone or something"],
       ["poor", "with very little money"]
     ],
-    gapBank: true,
     gaps: [
       "Christians [celebrate](celebrate) the birth of Jesus.",
       "[There is](there is / there are) no room in the hotel.",
@@ -2572,7 +2561,6 @@ Now they talk every Sunday. The present was free, but it's the best present I ev
       ["screen", "the flat glass part of a phone or tablet"],
       ["free", "not costing any money"]
     ],
-    gapBank: true,
     gaps: [
       "Grandad [lives](live) alone.",
       "I [didn't have/did not have](not have) much money.",
@@ -2801,7 +2789,6 @@ When you study, put your phone in another room. And go to bed early. Your brain 
       ["tip", "a short, useful idea"],
       ["timer", "a small clock that rings after some minutes"]
     ],
-    gapBank: true,
     gaps: [
       "Many students [read](read) their notes again and again.",
       "[Close](close) your book.",
@@ -3029,7 +3016,6 @@ Tonight, Sam is going to try the five-minute trick. Good luck, Sam!`,
       ["prize", "something nice you get when you do well"],
       ["snack", "a small amount of food between meals"]
     ],
-    gapBank: true,
     gaps: [
       "Look! Sam [is watching/'s watching](watch) cat videos.",
       "Lots of people [leave](leave) things for later.",
@@ -3257,7 +3243,6 @@ Friends can help us, too. Adam's friend Tom runs every morning. Now Adam runs wi
       ["friendly", "kind and nice"],
       ["voice", "the sound you make when you speak"]
     ],
-    gapBank: true,
     gaps: [
       "Adam [was](be) at the skate park last Saturday.",
       "The wall [was](be) very high.",
@@ -3473,7 +3458,6 @@ Tonight, Nela is reading a book. She feels happier already.`,
       ["follow", "choose to see someone's photos and posts"],
       ["turn off", "stop a machine working"]
     ],
-    gapBank: true,
     gaps: [
       "Nela [looks](look) at photos every evening.",
       "Right now, Nela [is sitting/'s sitting](sit) on her bed.",
@@ -3693,7 +3677,6 @@ Be aware of the problem! Take your rubbish home: from the mountains, from the pa
       ["rule", "something that tells you what you must do"],
       ["be aware", "know about something"]
     ],
-    gapBank: true,
     gaps: [
       "Mount Everest [is](be) in Nepal.",
       "[There is/There's](there / be) a lot of rubbish on the mountain.",
@@ -3910,7 +3893,6 @@ Be kind online. Think before you post!`,
       ["trust", "believe that someone is good and honest"],
       ["post", "put something on the internet"]
     ],
-    gapBank: true,
     gaps: [
       "Zoe [gets](get) unkind messages every evening.",
       "She [doesn't want/does not want](not want) to go to school.",
@@ -4135,7 +4117,6 @@ Do you like Easter?`,
       ["sign", "something that shows an idea"],
       ["ear", "you hear with it"]
     ],
-    gapBank: true,
     gaps: [
       "Easter [is](be) in spring.",
       "Kája [is painting/'s painting](paint) eggs today.",
@@ -4361,7 +4342,6 @@ Right now, Jakub isn't playing. He is doing his homework. Then he is going to pl
       ["fan", "a person who loves a team, a sport or a star"],
       ["practise", "do something again and again to get better"]
     ],
-    gapBank: true,
     gaps: [
       "Jakub [loves](love) video games.",
       "Players [play](play) in teams.",
@@ -4574,7 +4554,6 @@ What can we do? Buy fewer clothes. Buy good clothes and wear them a lot. Swap cl
       ["volunteer", "a person who works for free to help"],
       ["swap", "give something and get something different back"]
     ],
-    gapBank: true,
     gaps: [
       "Lena [buys](buy) a new T-shirt.",
       "She [wears](wear) it two times.",
@@ -4793,7 +4772,6 @@ What job do you want in 2045?`,
       ["polite", "with good manners"],
       ["floor", "one level of a building"]
     ],
-    gapBank: true,
     gaps: [
       "Robots [drive](drive) buses.",
       "Sara [watches](watch) the drones on big screens.",
@@ -5016,7 +4994,6 @@ Happy Halloween!`,
       ["scary", "making you afraid"],
       ["knock", "hit a door with your hand so people know you are there"]
     ],
-    gapBank: true,
     gaps: [
       "Mia [is wearing/'s wearing](wear) a black hat.",
       "[There is/There's](there / be) a big pumpkin at the door.",
@@ -5236,7 +5213,6 @@ There are K-pop fans in every country in the world. Do you like K-pop?`,
       ["member", "a person in a group"],
       ["fan", "a person who loves a singer, group or team"]
     ],
-    gapBank: true,
     gaps: [
       "Mina [loves](love) K-pop.",
       "K-pop singers [dance](dance) and sing.",
@@ -5451,7 +5427,6 @@ And you? Maybe you are good with people. Maybe you are good at drawing. Everyone
       ["fast", "quickly"],
       ["nature", "plants, animals and the world outside"]
     ],
-    gapBank: true,
     gaps: [
       "People [are](be) smart in different ways.",
       "Ela [reads](read) a lot of books.",
@@ -5679,7 +5654,6 @@ What do you do with your money?`,
       ["ticket", "a piece of paper that lets you go into a cinema or travel"],
       ["scientist", "a person who studies the world"]
     ],
-    gapBank: true,
     gaps: [
       "Their grandma [gave](give) them twenty euros.",
       "Max [bought](buy) a phone case.",
@@ -5899,7 +5873,6 @@ What about you? Do you want a school uniform?`,
       ["the same", "not different"],
       ["fair", "equal for everybody"]
     ],
-    gapBank: true,
     gaps: [
       "Emma [puts](put) on her uniform every morning.",
       "All the students [wear](wear) the same clothes.",
@@ -6117,7 +6090,6 @@ Which job do you like?`,
       ["spit out", "push food out of your mouth"],
       ["brick", "a small block for building"]
     ],
-    gapBank: true,
     gaps: [
       "Freddie [lives](live) in London.",
       "People [pay](pay) him to wait.",
@@ -6343,7 +6315,6 @@ The prince looked for the girl with the shoe. The shoe was too small for the ste
       ["coach", "a big carriage that horses pull"],
       ["midnight", "twelve o'clock at night"]
     ],
-    gapBank: true,
     gaps: [
       "Cinderella [lived](live) with her stepmother.",
       "She [cleaned](clean) the house every day.",
@@ -6560,7 +6531,6 @@ A hundred years later, a prince came to the castle. He saw the beautiful princes
       ["castle", "a big, strong building where kings lived"],
       ["wedding", "a party when two people get married"]
     ],
-    gapBank: true,
     gaps: [
       "The king and queen [had](have) a baby girl.",
       "They [invited](invite) twelve good fairies.",
@@ -6777,7 +6747,6 @@ One day, the Beast was very ill. Beauty cried, "Please don't die! I love you!" T
       ["scared", "afraid"],
       ["handsome", "good-looking (usually for men)"]
     ],
-    gapBank: true,
     gaps: [
       "The man [had](have) three daughters.",
       "He [got](get) lost in a forest.",
@@ -7002,7 +6971,6 @@ In the Czech Republic, children know a similar story: Koblížek.`,
       ["across", "from one side to the other side"],
       ["leaf", "a flat green part of a tree or plant"]
     ],
-    gapBank: true,
     gaps: [
       "An old woman [made](make) a gingerbread man.",
       "He [jumped](jump) out of the oven.",
@@ -7225,7 +7193,6 @@ Grandma came out of the wardrobe, and they all ate the cakes together.`,
       ["wardrobe", "a tall cupboard for clothes"],
       ["woodcutter", "a person who cuts trees in the forest"]
     ],
-    gapBank: true,
     gaps: [
       "She always [wore](wear) a red hood.",
       "\"[Take](take) her this basket of cakes.\"",
@@ -7452,7 +7419,6 @@ The giant ran after him. Jack cut the beanstalk with an axe. The giant went back
       ["beanstalk", "the tall stem of a bean plant"],
       ["hen", "a female chicken"]
     ],
-    gapBank: true,
     gaps: [
       "Jack [lived](live) with his mother.",
       "\"[Take](take) our cow to the market.\"",
@@ -7681,7 +7647,6 @@ Baby Bear smiled. Goldilocks helped him make a new chair, and they became good f
       ["break", "fall into pieces"],
       ["upstairs", "on the higher floor of a house"]
     ],
-    gapBank: true,
     gaps: [
       "Three bears [lived](live) in a little house.",
       "They [went](go) for a walk.",
@@ -7908,7 +7873,6 @@ Then the three pigs lived together in the strong brick house.`,
       ["brick", "a hard red block for building houses"],
       ["chimney", "a pipe on the roof for smoke"]
     ],
-    gapBank: true,
     gaps: [
       "[There were](there / be) three little pigs.",
       "The first pig [built](build) a house of straw.",
@@ -8133,7 +8097,6 @@ Gretel opened the cage. Inside the house, there was a box of gold. The children 
       ["fat", "with a big, round body"],
       ["shed", "a small wooden building in a garden"]
     ],
-    gapBank: true,
     gaps: [
       "Hansel and Gretel [lived](live) near a big forest.",
       "They [couldn't find/could not find](not can find) their father.",
@@ -8358,7 +8321,6 @@ And the pea? It is in a museum today!`,
       ["mattress", "the soft, thick part of a bed"],
       ["black and blue", "with many dark marks on your body"]
     ],
-    gapBank: true,
     gaps: [
       "The prince [wanted](want) to marry a real princess.",
       "He [travelled/traveled](travel) all over the world.",
@@ -8583,7 +8545,6 @@ A servant heard him singing in the forest: "Rumpelstiltskin is my name!" The que
       ["spinning wheel", "an old machine for making thread"],
       ["stamp", "put your foot down hard and loudly"]
     ],
-    gapBank: true,
     gaps: [
       "A poor miller [lived](live) with his daughter.",
       "\"My daughter [can](can) make gold from straw!\"",
@@ -8808,7 +8769,6 @@ But a little boy laughed. "The emperor has got no clothes on!" Then everybody la
       ["palace", "a very big house for a king or queen"],
       ["laugh", "make a happy sound when something is funny"]
     ],
-    gapBank: true,
     gaps: [
       "The emperor [loved](love) new clothes.",
       "Two men [came](come) to the city.",
