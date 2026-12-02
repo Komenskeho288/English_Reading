@@ -3655,6 +3655,2657 @@ If you had been an Australian fifteen-year-old in December 2025, would you have 
       "If I [didn't have/did not have](not have) a phone, I [would read/'d read](read) more."
     ],
     writing: "Write a for-and-against essay (150 to 200 words): 'Social media should be banned for under-16s.' Present both sides, give your opinion, and use at least one third or mixed conditional."
+  },
+
+  {
+    id: "aware-a1",
+    audio: "audio/uk/aware-a1.mp3",
+    audioUS: "audio/us/aware-a1.mp3",
+    title: "Being Aware",
+    level: "A1",
+    topic: "Environment",
+    grammar: ["Present Simple", "There is / There are", "Imperatives"],
+    intro: "The highest mountain in the world has a big problem: rubbish.",
+    text: `Mount Everest is the highest mountain in the world. It's in Nepal. Every year, hundreds of people climb it.
+
+But there is a problem. Climbers often leave things on the mountain: old tents, bottles, cans and plastic bags. It's very cold there, so the rubbish stays for years and years.
+
+Ken Noguchi is a climber from Japan. He climbs Everest, but not for fun. He collects rubbish! His team carries it down the mountain.
+
+The Sherpa people live near Everest. Many Sherpas work on the mountain. Sherpa teams collect a lot of rubbish every year. Today, there is a rule. Every climber must bring down eight kilos of rubbish.
+
+Be aware of the problem! Take your rubbish home: from the mountains, from the park and from the beach.`,
+    questions: [
+      { q: "Where is Mount Everest?", options: ["*In Nepal", "In Japan", "In England"] },
+      { q: "How many people climb Everest every year?", options: ["*Hundreds", "Two", "Millions"] },
+      { q: "Which is NOT rubbish on the mountain?", options: ["*Flowers", "Old tents", "Plastic bags"] },
+      { q: "Why does the rubbish stay for years?", options: ["*It's very cold there.", "Nobody sees it.", "It's very heavy."] },
+      { q: "Where is Ken Noguchi from?", options: ["*Japan", "Nepal", "China"] },
+      { q: "Why does Ken climb Everest?", options: ["*To collect rubbish", "For fun", "To take photos"] },
+      { q: "Who lives near Everest?", options: ["*The Sherpa people", "Ken Noguchi", "Japanese climbers"] },
+      { q: "How much rubbish must every climber bring down?", options: ["*Eight kilos", "Eighty kilos", "One kilo"] }
+    ],
+    vocab: [
+      ["climb", "go up a mountain"],
+      ["tent", "a small house made of cloth that you sleep in"],
+      ["rubbish", "things that people don't want and throw away"],
+      ["collect", "take things and put them together"],
+      ["rule", "something that tells you what you must do"],
+      ["be aware", "know about something"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Mount Everest [is](be) in Nepal.",
+      "[There is/There's](there / be) a lot of rubbish on the mountain.",
+      "The rubbish [stays](stay) for years.",
+      "Ken [collects](collect) rubbish.",
+      "Sherpas [work](work) on the mountain.",
+      "Every climber [must bring](must / bring) down eight kilos of rubbish.",
+      "[Take](take) your rubbish home!"
+    ],
+    writing: "Write 4 to 6 sentences. Where do you see rubbish in your town? What can you do about it?"
+  },
+  {
+    id: "aware-a2",
+    audio: "audio/uk/aware-a2.mp3",
+    audioUS: "audio/us/aware-a2.mp3",
+    title: "Being Aware",
+    level: "A2",
+    topic: "Environment",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Countability"],
+    intro: "A Japanese climber, Sherpa rangers and drones: cleaning the top of the world.",
+    text: `In May 1953, two men reached the top of Mount Everest for the first time. They were Edmund Hillary from New Zealand and Tenzing Norgay from Nepal. After that, thousands of climbers went up Everest. And many of them left their rubbish behind.
+
+Climbers carry a lot of things: tents, sleeping bags, oxygen bottles, food and drinks. Near the top, the air is very thin, and climbers are very tired. So some people just leave their things there. Because it's so cold, the rubbish doesn't disappear. People started to call Everest "the highest rubbish dump in the world".
+
+Ken Noguchi, a Japanese climber, wanted to change this. He went up Everest with a team of climbers from Japan and Nepal. They brought down more than five hundred kilos of rubbish. Then Ken showed it to people in Japan and Korea, so everyone could see the problem.
+
+Today, the Sherpa people lead the cleaning. Their organisation collects tonnes of rubbish every spring. In 2026, Everest got its first mountain rangers. They check that climbers bring their rubbish down. Some teams also use drones. A drone flies down from the first camp in six minutes. For a person, it's a four-hour walk!
+
+Being aware is the first step. What can you do in your town?`,
+    questions: [
+      { q: "Who first reached the top of Everest?", options: ["*Edmund Hillary and Tenzing Norgay", "Ken Noguchi and his team", "Two Japanese climbers"] },
+      { q: "When did they reach the top?", options: ["*In May 1953", "In 2026", "In May 1935"] },
+      { q: "Why do some climbers leave things near the top?", options: ["*The air is thin and they are very tired.", "They want to come back for them.", "Somebody asks them to."] },
+      { q: "Why doesn't the rubbish disappear?", options: ["*It's very cold.", "It's made of metal.", "Nobody can see it."] },
+      { q: "What did people start to call Everest?", options: ["*The highest rubbish dump in the world", "The coldest mountain", "The mountain of tents"] },
+      { q: "How much rubbish did Ken's team bring down?", options: ["*More than five hundred kilos", "Five kilos", "Fifty tonnes"] },
+      { q: "Why did Ken show the rubbish in Japan and Korea?", options: ["*So everyone could see the problem", "To sell it", "To win a prize"] },
+      { q: "Who leads the cleaning today?", options: ["*The Sherpa people", "Ken Noguchi", "Tourists"] },
+      { q: "What do the mountain rangers do?", options: ["*Check that climbers bring their rubbish down", "Carry climbers to the top", "Fly drones"] },
+      { q: "How long does the walk from the first camp take?", options: ["*Four hours", "Six minutes", "Four days"] }
+    ],
+    vocab: [
+      ["reach", "arrive at a place"],
+      ["leave behind", "not take something with you"],
+      ["oxygen", "the gas in the air that we need to live"],
+      ["thin", "(about air) with not much oxygen"],
+      ["rubbish dump", "a place where people leave rubbish"],
+      ["lead", "be in charge of something"],
+      ["ranger", "a person whose job is to look after a park or area"],
+      ["camp", "a place where climbers put up their tents"]
+    ],
+    gaps: [
+      "In 1953, two climbers [reached](reach) the top of Everest.",
+      "Many climbers [left](leave) their rubbish behind.",
+      "The rubbish [doesn't disappear/does not disappear](not disappear) because it's so cold.",
+      "Ken's team [brought](bring) down five hundred kilos of rubbish.",
+      "Ken [wanted](want) to change things.",
+      "Today, the Sherpas [collect](collect) tonnes of rubbish every spring.",
+      "Everest is [the highest](high) mountain in the world.",
+      "A drone is much [faster](fast) than a person.",
+      "Climbers carry [a lot of/lots of](many / a lot of) food."
+    ],
+    writing: "Write about a place in nature that you love (50 to 80 words). Where is it? Is there any rubbish there? What do you do to keep it clean?"
+  },
+  {
+    id: "aware-b1",
+    audio: "audio/uk/aware-b1.mp3",
+    audioUS: "audio/us/aware-b1.mp3",
+    title: "Being Aware",
+    level: "B1",
+    topic: "Environment",
+    grammar: ["Present Perfect", "Past Simple", "Passive", "Conditionals"],
+    intro: "How a Japanese climber and the Sherpa people have been cleaning up 'the highest rubbish dump in the world'.",
+    text: `When Edmund Hillary and Tenzing Norgay stood on the summit of Mount Everest in May 1953, they were the first people ever to do so. Since then, the world's highest mountain has been climbed thousands of times, and modern equipment has made it much easier. Unfortunately, success has come at a price. For decades, climbers left behind everything they no longer needed: empty oxygen bottles, food packaging, drinks cans, broken tents and even sleeping bags. In the freezing air, almost nothing breaks down, so the rubbish simply stays where it was dropped. By the 1990s, the mountain had earned an embarrassing nickname: 'the highest rubbish dump in the world'.
+
+One of the first people to take action was the Japanese climber Ken Noguchi. After climbing Everest himself, he decided to go back, not for adventure, but to collect rubbish. His team of Japanese and Nepalese climbers brought down hundreds of kilos of waste. Then Ken did something clever: he put some of it on display in Japan and Korea, where many climbers came from. He wanted to make people aware of the problem, because he knew that people only change their behaviour when they understand the damage they are causing.
+
+Today, much of the work is done by the Sherpa people, who live in the valleys below Everest. Their own organisation, the Sagarmatha Pollution Control Committee, was founded in 1991. In 2026, it removed a record of more than ninety tonnes of waste and introduced the mountain's first rangers, who check that climbers bring their rubbish down. Every climber must now return with at least eight kilos of rubbish, and in 2025, drones began carrying waste down from the lower camps.
+
+Things have improved, but the problem hasn't been solved. More people are climbing Everest than ever before, and the highest camps are still the most polluted.
+
+Ken Noguchi's message applies to all of us. If everyone took their rubbish home, from mountains, parks or beaches, nobody would need to clean up after them. Being aware is where change begins.`,
+    questions: [
+      { q: "What was special about Hillary and Tenzing in 1953?", options: ["*They were the first people to reach the top of Everest.", "They were the first people to clean Everest.", "They were the first Japanese climbers."] },
+      { q: "What has made climbing Everest easier?", options: ["*Modern equipment", "Better weather", "Shorter routes"] },
+      { q: "Why does rubbish stay on Everest for so long?", options: ["*Almost nothing breaks down in the freezing air.", "Nobody is allowed to touch it.", "Animals hide it."] },
+      { q: "What nickname did Everest get?", options: ["*The highest rubbish dump in the world", "The roof of the world", "The coldest place on earth"] },
+      { q: "Why did Ken Noguchi go back to Everest?", options: ["*To collect rubbish", "To break a record", "To make a film"] },
+      { q: "Why did Ken put rubbish on display in Japan and Korea?", options: ["*To make people aware of the problem", "To sell it to museums", "To show off his climbing"] },
+      { q: "Who does much of the cleaning work today?", options: ["*The Sherpa people", "Japanese tourists", "The army of Japan"] },
+      { q: "What happened in 2026?", options: ["*A record amount of waste was removed.", "Everest was closed to climbers.", "Ken Noguchi climbed Everest again."] },
+      { q: "How much rubbish must every climber bring down?", options: ["*At least eight kilos", "At least ninety kilos", "Nothing"] },
+      { q: "What is the writer's final message?", options: ["*Change starts when people are aware.", "Only Sherpas can solve the problem.", "People should stop climbing mountains."] }
+    ],
+    vocab: [
+      ["summit", "the top of a mountain"],
+      ["equipment", "the things you need for an activity"],
+      ["come at a price", "have a bad result as well as a good one"],
+      ["packaging", "the paper, plastic or boxes around food or products"],
+      ["break down", "slowly turn into very small pieces naturally"],
+      ["embarrassing", "making people feel ashamed"],
+      ["valley", "low land between mountains"],
+      ["polluted", "made dirty, especially by rubbish or chemicals"]
+    ],
+    gaps: [
+      "Everest [has been climbed](climb) thousands of times.",
+      "By the 1990s, the mountain [had earned/'d earned](earn) an embarrassing nickname.",
+      "The committee [was founded](found) in 1991.",
+      "Things [have improved/'ve improved](improve), but the problem isn't solved.",
+      "If everyone [took](take) their rubbish home, nobody would need to clean up.",
+      "If you [leave](leave) rubbish in the mountains, it will stay there for years.",
+      "More people are climbing Everest [than](then / than) ever before.",
+      "The highest camps are [the most polluted](polluted).",
+      "There isn't [much](much / many) oxygen near the top."
+    ],
+    writing: "Write a short article for your school website (100 to 130 words): 'Leave no trace'. Explain why rubbish in nature is a problem and give three tips for students."
+  },
+  {
+    id: "aware-b2",
+    audio: "audio/uk/aware-b2.mp3",
+    audioUS: "audio/us/aware-b2.mp3",
+    title: "Being Aware",
+    level: "B2",
+    topic: "Environment",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Rangers, rules and drones: can the world's highest mountain ever be cleaned up?",
+    text: `In 1953, when Edmund Hillary and Tenzing Norgay became the first people to stand on the summit of Mount Everest, reaching the top was an extraordinary achievement. Seventy years later, it has become, for some, a bucket-list holiday. In the 2026 season alone, a record seven hundred or so climbers were active on Everest and its neighbouring peaks. With every expedition comes waste: oxygen cylinders, tents, ropes, food packaging and, less glamorously, human waste, which in the extreme cold can remain frozen for decades.
+
+The mountain's rubbish problem first attracted international attention in the 1990s and 2000s, thanks partly to climbers such as Ken Noguchi. Having reached the summit himself, the Japanese mountaineer led a series of clean-up expeditions, bringing down hundreds of kilograms of litter. Crucially, he didn't just dispose of it: he put it on public display in Japan and Korea, confronting the very countries many climbers came from. Noguchi understood that awareness, not just effort, was the key to lasting change.
+
+Since then, responsibility has increasingly shifted to the people who know the mountain best. The Sagarmatha Pollution Control Committee, founded in 1991 by local Sherpa communities, manages waste and maintains the treacherous route through the Khumbu Icefall. In 2026 it removed over ninety tonnes of waste, a record, and introduced Everest's first mountain rangers. Stationed at Camp II, around 6,400 metres up, they weigh the rubbish that climbers bring down and provide emergency help when needed.
+
+Regulation has had mixed results. For more than a decade, every climber paid a four-thousand-dollar deposit, refunded only if they returned with at least eight kilograms of waste. Critics argued that the scheme was easily gamed: climbers could simply pick up rubbish from the lower camps, which are easier to clean, while the highest camps remained littered. Nepal has since announced plans to replace the deposit with a non-refundable clean-up fee, partly to fund the rangers and support Sherpa workers. Technology is playing a part too. Drones now fly rubbish down from Camp I in minutes, a journey that takes a heavily loaded Sherpa about four hours, although the air higher up is still too thin for them to operate.
+
+Will Everest ever be clean? Probably not completely. The South Col, the last camp before the summit, is still regarded as the most polluted spot on the mountain. Yet the story shows how much can change once people become aware of a problem. Had nobody drawn attention to the rubbish, the mountain might now be buried in it. The challenge is to apply the same lesson closer to home, where most of us leave our footprints.`,
+    questions: [
+      { q: "How has climbing Everest changed since 1953?", options: ["*For some people, it has become a kind of holiday.", "It has become more dangerous.", "It is now forbidden."] },
+      { q: "Why is human waste a particular problem on Everest?", options: ["*It stays frozen for a very long time.", "Climbers are not allowed to carry it.", "It attracts animals."] },
+      { q: "What was Ken Noguchi's most important idea?", options: ["*Showing the rubbish publicly to raise awareness", "Climbing without oxygen", "Charging climbers more money"] },
+      { q: "Who founded the Sagarmatha Pollution Control Committee?", options: ["*Local Sherpa communities", "The Japanese government", "Ken Noguchi"] },
+      { q: "What do the mountain rangers do?", options: ["*Weigh climbers' rubbish and give emergency help", "Guide tourists to the summit", "Fly drones"] },
+      { q: "Why did critics say the deposit scheme was 'easily gamed'?", options: ["*Climbers collected easy rubbish from lower camps.", "Climbers never paid the deposit.", "The rules changed every year."] },
+      { q: "What will the new clean-up fee pay for?", options: ["*Rangers and support for Sherpa workers", "New hotels at Base Camp", "Climbers' oxygen"] },
+      { q: "What is the limit of using drones?", options: ["*The air higher up is too thin for them.", "They are too slow.", "They can only carry food."] },
+      { q: "Where is the most polluted spot on Everest?", options: ["*The South Col", "Base Camp", "Camp I"] },
+      { q: "What does 'regulation has had mixed results' mean?", options: ["*The rules have worked in some ways but not in others.", "The rules have been a complete success.", "Nobody follows the rules."] },
+      { q: "How many climbers were active in the 2026 season?", options: ["*About seven hundred", "About seventy", "About seven thousand"] },
+      { q: "What does the writer suggest in the last sentence?", options: ["*We should apply the same awareness in our own lives.", "Everyone should visit Everest.", "Mountains are more important than towns."] }
+    ],
+    vocab: [
+      ["bucket list", "a list of things you want to do before you die"],
+      ["expedition", "an organised journey, especially to a difficult place"],
+      ["cylinder", "a metal container for gas"],
+      ["dispose of", "get rid of; throw away"],
+      ["confront", "make someone face a difficult situation"],
+      ["treacherous", "very dangerous, especially because of hidden risks"],
+      ["regulation", "an official rule; the control of something by rules"],
+      ["deposit", "money you pay that you get back later if you follow the rules"],
+      ["game (a system)", "use the rules unfairly to get an advantage"],
+      ["regard as", "think of someone or something in a particular way"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Reaching the summit [has become/'s become](become) a bucket-list holiday for some.",
+      "[Having reached](reach) the summit himself, Noguchi led clean-up expeditions.",
+      "The committee [was founded](found) in 1991 by local Sherpa communities.",
+      "Every climber's rubbish [is weighed](weigh) at Camp II.",
+      "Had nobody drawn attention to the rubbish, the mountain [might now be](might / now / be) buried in it.",
+      "If the deposit [had been/'d been](be) higher, more climbers might have cleaned the upper camps.",
+      "The South Col [is still regarded](still / regard) as the most polluted spot.",
+      "[The](a / the / –) Khumbu Icefall is one of [the](a / the / –) most dangerous parts of the route.",
+      "Sherpa workers are used to [carrying](carry) heavy loads.",
+      "The higher you climb, the [thinner](thin) the air becomes."
+    ],
+    writing: "Write an essay (150 to 200 words): 'Is raising awareness enough to change people's behaviour?' Use the Everest story and one example from your own country. Include at least one third or mixed conditional."
+  },
+  {
+    id: "cyberbullying-a1",
+    audio: "audio/uk/cyberbullying-a1.mp3",
+    audioUS: "audio/us/cyberbullying-a1.mp3",
+    title: "Stop Cyberbullying",
+    level: "A1",
+    topic: "Friends & Feelings",
+    grammar: ["Present Simple", "Imperatives"],
+    intro: "What can you do when someone is unkind online?",
+    text: `Sometimes people write unkind things online. They send nasty messages or share bad photos of other people. We call this cyberbullying.
+
+Zoe is in Year 7. Every evening, she gets unkind messages in her class chat. She feels sad, and she doesn't want to go to school.
+
+What can Zoe do? Here are some good tips.
+
+Don't answer the messages. Take a screenshot. Then block the person. And tell an adult: a parent, a teacher or another person you trust.
+
+Zoe tells her mum. Her mum talks to the teacher, and the teacher helps. The messages stop.
+
+What can you do when a friend is sad? Write a kind message. Sit with them at lunch. Small things help a lot!
+
+Be kind online. Think before you post!`,
+    questions: [
+      { q: "What is cyberbullying?", options: ["*Being unkind to people online", "Playing games online", "Buying things online"] },
+      { q: "Where does Zoe get unkind messages?", options: ["*In her class chat", "In her school bag", "At home from her mum"] },
+      { q: "How does Zoe feel?", options: ["*Sad", "Happy", "Hungry"] },
+      { q: "What is the first tip?", options: ["*Don't answer the messages.", "Send a nasty message back.", "Delete your phone."] },
+      { q: "Why do you take a screenshot?", options: ["*To keep the messages as proof", "To share them with everybody", "To make a funny picture"] },
+      { q: "Who does Zoe tell?", options: ["*Her mum", "Her cousin", "Nobody"] },
+      { q: "What happens in the end?", options: ["*The messages stop.", "Zoe changes school.", "Zoe stops using her phone."] },
+      { q: "How can you help a sad friend?", options: ["*Write a kind message and sit with them", "Laugh at them", "Ignore them"] }
+    ],
+    vocab: [
+      ["unkind", "not nice; not friendly"],
+      ["nasty", "very unkind"],
+      ["screenshot", "a picture of what is on your screen"],
+      ["block", "stop a person from sending you messages"],
+      ["trust", "believe that someone is good and honest"],
+      ["post", "put something on the internet"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Zoe [gets](get) unkind messages every evening.",
+      "She [doesn't want/does not want](not want) to go to school.",
+      "[Don't answer/Do not answer](not answer) the messages.",
+      "[Tell](tell) an adult.",
+      "Zoe's teacher [helps](help) her.",
+      "You [can write](can / write) a kind message.",
+      "[Think](think) before you post!"
+    ],
+    writing: "Write a kind message to a friend who is sad (4 to 6 sentences). What do you say? How can you help?"
+  },
+  {
+    id: "cyberbullying-a2",
+    audio: "audio/uk/cyberbullying-a2.mp3",
+    audioUS: "audio/us/cyberbullying-a2.mp3",
+    title: "Stop Cyberbullying",
+    level: "A2",
+    topic: "Friends & Feelings",
+    grammar: ["Past Simple", "Present Simple", "Imperatives"],
+    intro: "One boy, one pink shirt and two students who decided to help.",
+    text: `In September 2007, a new boy started at a secondary school in Nova Scotia, in Canada. On his first day, he wore a pink shirt. Some older students laughed at him and called him names. Later, they also wrote unkind things about him online.
+
+Two older students, David and Travis, heard about it. They felt angry, and they wanted to help. That evening, they went to a shop and bought dozens of cheap pink shirts. Then they sent messages to their friends and asked them to wear pink the next day.
+
+The next morning, hundreds of students came to school in pink! When the new boy saw them, he smiled. The bullies stopped.
+
+Today, people call it Pink Shirt Day. Every year, people in many countries wear pink to say no to bullying.
+
+The story shows something important. Bullies often stop when other people stand up for the victim. You don't have to be a hero. You can do small things.
+
+If you see cyberbullying, don't share the messages or press "like". Send a kind message to the person. Take screenshots, and tell an adult you trust. And remember: if it happens to you, it isn't your fault.
+
+Do you want to wear a pink shirt on Pink Shirt Day?`,
+    questions: [
+      { q: "Where is the school in the story?", options: ["*In Canada", "In the USA", "In England"] },
+      { q: "What did the new boy wear on his first day?", options: ["*A pink shirt", "A school uniform", "A green hoodie"] },
+      { q: "What did some older students do?", options: ["*They laughed at him and called him names.", "They gave him a present.", "They helped him."] },
+      { q: "How did David and Travis feel?", options: ["*Angry", "Happy", "Bored"] },
+      { q: "What did David and Travis buy?", options: ["*Pink shirts", "Pink cakes", "Phones"] },
+      { q: "How many students came to school in pink?", options: ["*Hundreds", "Two", "Ten"] },
+      { q: "What happened to the bullies?", options: ["*They stopped.", "They wore pink too.", "They left the school."] },
+      { q: "What do people do on Pink Shirt Day?", options: ["*They wear pink to say no to bullying.", "They buy new shirts.", "They don't use phones."] },
+      { q: "What should you NOT do if you see cyberbullying?", options: ["*Share the messages", "Tell an adult", "Send a kind message"] },
+      { q: "What does the writer say to people who are bullied?", options: ["*It isn't your fault.", "Be quiet about it.", "Delete all your apps."] }
+    ],
+    vocab: [
+      ["secondary school", "a school for students from about 11 to 18"],
+      ["call someone names", "say unkind words about someone"],
+      ["dozens", "a lot (a dozen is twelve)"],
+      ["bully", "a person who hurts or frightens weaker people"],
+      ["stand up for", "help and support someone"],
+      ["victim", "a person who is hurt by someone"],
+      ["hero", "a brave person who helps others"],
+      ["fault", "when something bad is because of you"]
+    ],
+    gaps: [
+      "In 2007, a new boy [started](start) at the school.",
+      "Some students [laughed](laugh) at him.",
+      "David and Travis [bought](buy) dozens of pink shirts.",
+      "Hundreds of students [came](come) to school in pink.",
+      "Every year, people [wear](wear) pink on Pink Shirt Day.",
+      "[Don't share/Do not share](not share) unkind messages.",
+      "[Send](send) a kind message to the person.",
+      "Bullies often [stop](stop) when others stand up for the victim.",
+      "It [isn't/is not](not be) your fault."
+    ],
+    writing: "Write a message for a poster for Pink Shirt Day at your school (50 to 80 words). Tell students what they can do to stop bullying online and at school."
+  },
+  {
+    id: "cyberbullying-b1",
+    audio: "audio/uk/cyberbullying-b1.mp3",
+    audioUS: "audio/us/cyberbullying-b1.mp3",
+    title: "Stop Cyberbullying",
+    level: "B1",
+    topic: "Friends & Feelings",
+    grammar: ["Present Perfect", "Conditionals", "Past Simple", "Imperatives"],
+    intro: "A 13-year-old girl had an idea: what if your phone asked you to think twice?",
+    text: `In 2013, a thirteen-year-old girl from Chicago called Trisha Prabhu read a news story that shocked her. It was about a young girl who had been bullied online for a long time. Trisha couldn't stop thinking about it. 'Why do people post things they would never say to someone's face?' she wondered.
+
+She had a theory. The part of the brain that helps us control our behaviour isn't fully developed until our mid-twenties. Teenagers often act quickly, without thinking about how their words might hurt. So what would happen if they were given a moment to stop and think?
+
+For a school science project, Trisha designed an experiment. When students were about to post an unkind message, a simple question appeared on the screen: 'Are you sure you want to post this?' The results amazed her. Most of the time, the teenagers changed their minds and deleted the message.
+
+Trisha turned her idea into an app called ReThink, which notices hurtful words as people type and gives them a chance to reconsider. Since then, it has been downloaded by people all over the world, and Trisha has become a well-known speaker on online kindness. Her story shows that young people aren't just part of the problem; they can also be part of the solution.
+
+Of course, no app can solve everything. If you ever become a victim of cyberbullying, experts give clear advice. Don't reply, because bullies usually want a reaction. Save the evidence by taking screenshots. Block and report the person on the platform. Most importantly, tell an adult you trust. You haven't done anything wrong, and you don't have to deal with it alone.
+
+And if you see someone else being targeted, remember that you have more power than you think. A private message of support or a decision not to share a cruel post can make a real difference.
+
+Before you post your next comment, try Trisha's question: are you sure you want to post this?`,
+    questions: [
+      { q: "What made Trisha start thinking about cyberbullying?", options: ["*A news story about a girl who was bullied online", "Her own experience at school", "A film she watched"] },
+      { q: "What was Trisha's theory?", options: ["*Teenagers often act without thinking because their brains are still developing.", "Teenagers are crueller than adults.", "Phones make people angry."] },
+      { q: "What appeared on the screen in Trisha's experiment?", options: ["*A question asking if they were sure", "A warning from the police", "A photo of the victim"] },
+      { q: "What did most teenagers do after seeing the question?", options: ["*They changed their minds.", "They posted the message anyway.", "They turned off their phones."] },
+      { q: "What does the ReThink app do?", options: ["*It notices hurtful words and asks people to reconsider.", "It blocks all messages.", "It reports bullies to the police."] },
+      { q: "What does Trisha's story show about young people?", options: ["*They can be part of the solution.", "They are always the problem.", "They don't care about others."] },
+      { q: "Why shouldn't you reply to a bully?", options: ["*Bullies usually want a reaction.", "It's too expensive.", "You might lose your phone."] },
+      { q: "Why should you take screenshots?", options: ["*To save the evidence", "To share them with friends", "To post them online"] },
+      { q: "What is the most important piece of advice?", options: ["*Tell an adult you trust.", "Delete your account.", "Ignore it completely."] },
+      { q: "How can you help someone who is being targeted?", options: ["*Send a private message of support and don't share cruel posts", "Post their name online", "Laugh with everyone else"] }
+    ],
+    vocab: [
+      ["shock", "surprise and upset someone"],
+      ["to someone's face", "directly, when you are with the person"],
+      ["theory", "an idea that tries to explain something"],
+      ["develop", "grow and change"],
+      ["reconsider", "think again about a decision"],
+      ["platform", "a website or app where people share things"],
+      ["target", "choose someone to attack or criticise"],
+      ["cruel", "deliberately causing pain or sadness"]
+    ],
+    gaps: [
+      "In 2013, Trisha [read](read) a news story that shocked her.",
+      "The girl [had been bullied](bully) online for a long time.",
+      "What would happen if teenagers [were given](give) a moment to think?",
+      "The app [has been downloaded](download) by people all over the world.",
+      "Trisha [has become/'s become](become) a well-known speaker.",
+      "If you [become](become) a victim, tell an adult you trust.",
+      "If I [saw](see) a cruel post, I wouldn't share it.",
+      "[Don't reply/Do not reply](not reply) to the bully.",
+      "You [haven't done/have not done](not do) anything wrong."
+    ],
+    writing: "Write a short article for your school website (100 to 130 words): 'Think before you post'. Explain what cyberbullying is and give three pieces of advice for students."
+  },
+  {
+    id: "cyberbullying-b2",
+    audio: "audio/uk/cyberbullying-b2.mp3",
+    audioUS: "audio/us/cyberbullying-b2.mp3",
+    title: "Stop Cyberbullying",
+    level: "B2",
+    topic: "Friends & Feelings",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Why do so many people watch and do nothing, and what turns a bystander into an upstander?",
+    text: `In 2007, on the first day of term at a secondary school in Nova Scotia, Canada, a younger student arrived wearing a pink shirt and was mocked for it. Two older pupils, David Shepherd and Travis Price, decided they had seen enough. That evening, they bought dozens of pink shirts from a discount store and spread the word online. The next morning, hundreds of students turned up in pink, and the harassment stopped. Their response grew into Pink Shirt Day, now marked in many countries every year.
+
+What makes the story so powerful is not its scale but its rarity. Research on bullying, both offline and online, consistently shows that most incidents have witnesses, and that in the majority of cases those witnesses do nothing. Psychologists have long studied this 'bystander effect'. When many people see a problem, each individual feels less personally responsible, assuming that someone else will act. Online, the effect can be magnified: a cruel post may be seen by hundreds of classmates, each scrolling past in the belief that it isn't their business.
+
+Yet research also suggests that bystanders hold remarkable power. Studies of school playgrounds have found that when a peer intervenes, bullying often stops within seconds. The key is that intervention doesn't have to be heroic. Refusing to share or 'like' a hurtful post, sending a private message of support, reporting content to the platform or telling a trusted adult are all forms of what campaigners call being an 'upstander'.
+
+Technology companies have begun to take a similar approach, using design rather than punishment. Some platforms now display a prompt when users are about to post something that may be offensive, asking them to reconsider. The idea echoes an experiment by Trisha Prabhu, who, at the age of thirteen, found that most teenagers who were shown such a message chose not to post. Had she not tested her hunch in a school science project, one of the simplest tools against online cruelty might never have been developed.
+
+None of this places the responsibility on victims, who should never be made to feel that what is happening is their fault. Nor does it replace the role of schools, parents and, where necessary, the law. But it does suggest that the culture of a class chat is shaped by everyone in it. If even a few people make it clear that cruelty isn't funny, the audience a bully depends on begins to disappear.
+
+The question, then, is not only 'What would I do if it happened to me?' but 'What will I do when I see it happening to someone else?'`,
+    questions: [
+      { q: "How did David Shepherd and Travis Price respond to the bullying?", options: ["*They got hundreds of students to wear pink.", "They reported the bullies to the police.", "They changed schools."] },
+      { q: "Why does the writer describe the story as powerful?", options: ["*Because such action by witnesses is rare", "Because it involved a famous school", "Because it was reported on TV"] },
+      { q: "What does research show about most bullying incidents?", options: ["*There are witnesses who usually do nothing.", "Nobody sees them.", "Teachers always stop them."] },
+      { q: "What is the 'bystander effect'?", options: ["*Feeling less responsible when many others are present", "Becoming a bully yourself", "Being afraid of large groups"] },
+      { q: "Why can the bystander effect be stronger online?", options: ["*Many people see a post and assume it isn't their business.", "Online posts disappear quickly.", "Adults can't read online messages."] },
+      { q: "What happens on playgrounds when a peer intervenes?", options: ["*Bullying often stops within seconds.", "The bullying gets worse.", "Teachers punish everyone."] },
+      { q: "Which is NOT given as an example of being an upstander?", options: ["*Posting the bully's address", "Refusing to share a hurtful post", "Sending a private message of support"] },
+      { q: "How are some technology companies tackling the problem?", options: ["*With prompts asking users to reconsider", "By banning all teenagers", "By deleting all comments"] },
+      { q: "What did Trisha Prabhu's experiment show?", options: ["*Most teenagers chose not to post when prompted.", "Teenagers ignored the warnings.", "Apps cannot change behaviour."] },
+      { q: "What does the writer say about victims?", options: ["*They should never be made to feel it's their fault.", "They should solve the problem themselves.", "They should leave social media."] },
+      { q: "What happens when a few people show that cruelty isn't funny?", options: ["*The bully loses their audience.", "The bully becomes more popular.", "Nothing changes."] },
+      { q: "What is the purpose of the final question?", options: ["*To make readers think about their role as witnesses", "To test readers' knowledge", "To introduce a new topic"] }
+    ],
+    vocab: [
+      ["mock", "laugh at someone in an unkind way"],
+      ["spread the word", "tell many people about something"],
+      ["harassment", "behaviour that repeatedly upsets or threatens someone"],
+      ["rarity", "something that doesn't happen often"],
+      ["witness", "a person who sees something happen"],
+      ["magnify", "make something bigger or stronger"],
+      ["intervene", "become involved to stop something bad"],
+      ["prompt", "a message on a screen that asks you to do something"],
+      ["hunch", "an idea that you feel is true but can't yet prove"],
+      ["upstander", "a person who acts to help when they see something wrong"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "A younger student [was mocked](mock) for wearing a pink shirt.",
+      "Psychologists [have long studied/'ve long studied](long / study) the bystander effect.",
+      "The harassment stopped after hundreds of students [had turned/'d turned](turn) up in pink.",
+      "Had she not tested her hunch, the tool [might never have been developed](might / never / develop).",
+      "If more people [intervened](intervene), bullying would stop sooner.",
+      "Victims should never [be made](make) to feel it's their fault.",
+      "The culture of a class chat [is shaped](shape) by everyone in it.",
+      "[–](a / the / –) Cruelty isn't funny, and [the](a / the / –) audience a bully depends on can disappear.",
+      "Most people are used to [scrolling](scroll) past unkind comments.",
+      "The more people speak up, the [easier](easy) it becomes for others."
+    ],
+    writing: "Write an essay (150 to 200 words): 'Bystanders are as responsible as bullies.' Do you agree? Use ideas from the text and include at least one third or mixed conditional."
+  },
+  {
+    id: "easter-a1",
+    audio: "audio/uk/easter-a1.mp3",
+    audioUS: "audio/us/easter-a1.mp3",
+    title: "Easter",
+    level: "A1",
+    topic: "Celebrations & Culture",
+    grammar: ["Present Simple", "Present Continuous", "There is / There are"],
+    intro: "Painted eggs, chocolate eggs and a funny animal from Australia.",
+    text: `Easter is in spring. It's on a Sunday in March or April. There are eggs everywhere!
+
+Kája lives in a village in the Czech Republic. Today she is painting eggs with her grandma. Her eggs are red, yellow and green. They are beautiful. In Czech, people call these eggs kraslice.
+
+Kája's English friend Tom lives in York. On Easter Sunday, he looks for chocolate eggs in the garden. His dad hides them under trees and flowers. Tom finds twelve eggs!
+
+Why eggs? An egg is a sign of new life. In spring, there are baby animals and new flowers.
+
+In many countries, a rabbit brings the eggs. But in Australia, it's a bilby. A bilby is a small animal with very big ears.
+
+Do you like Easter?`,
+    questions: [
+      { q: "When is Easter?", options: ["*In spring", "In winter", "In summer"] },
+      { q: "What day is Easter on?", options: ["*Sunday", "Monday", "Friday"] },
+      { q: "What is Kája doing today?", options: ["*Painting eggs", "Eating eggs", "Looking for eggs"] },
+      { q: "What colours are Kája's eggs?", options: ["*Red, yellow and green", "Blue and white", "Black and brown"] },
+      { q: "Where does Tom live?", options: ["*In York", "In Prague", "In Australia"] },
+      { q: "Where does Tom's dad hide the eggs?", options: ["*Under trees and flowers", "In the kitchen", "In a box"] },
+      { q: "What is an egg a sign of?", options: ["*New life", "Money", "Winter"] },
+      { q: "What is a bilby?", options: ["*A small animal with big ears", "A chocolate egg", "A bird"] }
+    ],
+    vocab: [
+      ["spring", "the season after winter"],
+      ["village", "a very small town"],
+      ["paint", "put colour on something with a brush"],
+      ["hide", "put something where people can't see it"],
+      ["sign", "something that shows an idea"],
+      ["ear", "you hear with it"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Easter [is](be) in spring.",
+      "Kája [is painting/'s painting](paint) eggs today.",
+      "Kája's grandma [helps](help) her.",
+      "Tom's dad [hides](hide) the eggs in the garden.",
+      "Tom [finds](find) twelve eggs.",
+      "[There are](there / be) baby animals in spring.",
+      "A bilby [has](have) very big ears."
+    ],
+    writing: "Write 4 to 6 sentences about spring. What do you like about spring? What do you do at Easter?"
+  },
+  {
+    id: "easter-a2",
+    audio: "audio/uk/easter-a2.mp3",
+    audioUS: "audio/us/easter-a2.mp3",
+    title: "Easter",
+    level: "A2",
+    topic: "Celebrations & Culture",
+    grammar: ["Present Simple", "Present Continuous", "Past Simple", "Comparatives & Superlatives"],
+    intro: "Water fights, little witches and an egg race: Easter in different countries.",
+    text: `Easter is a Christian festival, but it is also a spring festival full of fun traditions. Its date changes every year. It's always on a Sunday between 22 March and 25 April. It comes after the first full moon of spring.
+
+In the Czech Republic, people paint eggs and bake a cake in the shape of a lamb. On Easter Monday, boys go from house to house with a pomlázka. It's a kind of whip from young willow sticks. The boys sing a song, and girls give them painted eggs or sweets.
+
+In Poland, Easter Monday is wet! Children throw water at each other in the streets. It's a big water fight, and everybody laughs.
+
+In Sweden, children dress up as little Easter witches. They wear old clothes and paint red cheeks on their faces. Then they visit their neighbours and give them pictures. They get sweets in return.
+
+In the USA, there's a famous egg race at the White House. Children push eggs across the grass with big spoons. It started in 1878!
+
+And in Australia, rabbits are a big problem for farmers. So many people buy chocolate bilbies, not chocolate bunnies.
+
+Which tradition do you like best?`,
+    questions: [
+      { q: "Why is Easter on a different date every year?", options: ["*It comes after the first full moon of spring.", "Every country chooses a date.", "It's always on the last Sunday of March."] },
+      { q: "What cake do Czech people bake?", options: ["*A cake in the shape of a lamb", "A chocolate egg cake", "A cake with candles"] },
+      { q: "What is a pomlázka made from?", options: ["*Young willow sticks", "Paper", "Chocolate"] },
+      { q: "What do girls give the boys?", options: ["*Painted eggs or sweets", "Money", "Flowers"] },
+      { q: "What happens in Poland on Easter Monday?", options: ["*Children throw water at each other.", "Children paint eggs.", "Children go to school."] },
+      { q: "What do Swedish children dress up as?", options: ["*Easter witches", "Rabbits", "Chicks"] },
+      { q: "What do the Swedish children give their neighbours?", options: ["*Pictures", "Eggs", "Cakes"] },
+      { q: "What do children do at the White House?", options: ["*They push eggs with spoons.", "They throw eggs.", "They paint eggs."] },
+      { q: "When did the White House egg race start?", options: ["*In 1878", "In 1978", "In 1778"] },
+      { q: "Why do many Australians buy chocolate bilbies?", options: ["*Rabbits are a problem for farmers.", "Bilbies are cheaper.", "Children don't like rabbits."] }
+    ],
+    vocab: [
+      ["full moon", "the moon when it looks like a complete circle"],
+      ["lamb", "a baby sheep"],
+      ["whip", "a long, thin stick or rope"],
+      ["willow", "a tree with long, thin branches"],
+      ["cheek", "the side of your face under your eye"],
+      ["neighbour", "someone who lives near you"],
+      ["in return", "as a thank you for something"],
+      ["farmer", "a person who has animals or grows food"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Easter [is](be) always on a Sunday.",
+      "Czech people [bake](bake) a cake in the shape of a lamb.",
+      "On Easter Monday, boys [go](go) from house to house.",
+      "Look! The children [are throwing/'re throwing](throw) water at each other.",
+      "The egg race at the White House [started](start) in 1878.",
+      "Last year, I [painted](paint) ten eggs.",
+      "Which tradition is [the funniest](funny)?",
+      "There's a famous egg race at [the](a / the / –) White House.",
+      "I [am going to visit/'m going to visit](visit) my grandma at Easter."
+    ],
+    writing: "Write an email to a friend in England about Easter in your family (50 to 80 words). What do you eat? What did you do last Easter Monday?"
+  },
+  {
+    id: "easter-b1",
+    audio: "audio/uk/easter-b1.mp3",
+    audioUS: "audio/us/easter-b1.mp3",
+    title: "Easter",
+    level: "B1",
+    topic: "Celebrations & Culture",
+    grammar: ["Past Simple", "Present Perfect", "Past Perfect", "Conditionals"],
+    intro: "What do rabbits and eggs have to do with Easter? The answer is two thousand years old.",
+    text: `Every spring, shops across Europe fill up with chocolate eggs, fluffy rabbits and yellow chicks. But what do rabbits and eggs have to do with a Christian festival? The answer is a mix of religion, ancient spring celebrations and some clever business ideas.
+
+For Christians, Easter is the most important festival of the year, as it celebrates the day when, according to the Bible, Jesus came back to life. Long before Christianity, however, people in many cultures had celebrated the arrival of spring, and the egg, which holds new life inside it, was already a powerful symbol.
+
+There was also a practical reason why eggs became part of Easter. In the Middle Ages, Christians weren't allowed to eat eggs during Lent, the forty days before Easter. Hens didn't stop laying, of course, so by Easter Sunday families had baskets full of eggs. They boiled them, painted them and gave them as presents. In many countries, including Ukraine, Poland and the Czech Republic, decorating eggs has become a real art.
+
+The rabbit, or more exactly the hare, came from Germany. German texts from the 1600s describe an 'Easter hare' that brought eggs to good children. When German families emigrated to America in the 18th century, they took the tradition with them, and the hare slowly turned into the Easter Bunny.
+
+Chocolate eggs arrived much later. The first ones were made in France and Germany in the early 1800s, but they were small and solid. In 1873, the British company Fry's produced the first hollow chocolate egg in Britain, and Cadbury followed two years later. Today, people in the UK buy about 80 million chocolate eggs every Easter.
+
+Have you ever wondered why Easter moves around the calendar? In the year 325, church leaders decided that it should fall on the first Sunday after the first full moon of spring. That's why it can be as early as 22 March or as late as 25 April.
+
+So next time you unwrap a chocolate egg, remember: you're holding about two thousand years of history.`,
+    questions: [
+      { q: "Why was the egg a symbol even before Christianity?", options: ["*It holds new life inside it.", "It was very expensive.", "It was round like the sun."] },
+      { q: "What do Christians celebrate at Easter?", options: ["*The day when Jesus came back to life", "The birth of Jesus", "The end of the harvest"] },
+      { q: "Why did families have a lot of eggs at Easter in the Middle Ages?", options: ["*They weren't allowed to eat eggs during Lent.", "Hens laid more eggs in spring.", "They bought them at the market."] },
+      { q: "What is Lent?", options: ["*The forty days before Easter", "A kind of Easter cake", "The day after Easter"] },
+      { q: "Where does the Easter hare come from?", options: ["*Germany", "Britain", "America"] },
+      { q: "How did the hare get to America?", options: ["*German families took the tradition there.", "A chocolate company sent it.", "It appeared in a film."] },
+      { q: "What were the first chocolate eggs like?", options: ["*Small and solid", "Big and hollow", "Painted and boiled"] },
+      { q: "What did Fry's do in 1873?", options: ["*It made the first hollow chocolate egg in Britain.", "It invented the Easter Bunny.", "It opened a shop in Germany."] },
+      { q: "How many chocolate eggs do people in the UK buy every Easter?", options: ["*About 80 million", "About 8 million", "About 800,000"] },
+      { q: "Why can Easter fall on different dates?", options: ["*It depends on the first full moon of spring.", "Each church chooses its own date.", "It changed in 1873."] }
+    ],
+    vocab: [
+      ["chick", "a baby chicken"],
+      ["ancient", "very, very old"],
+      ["symbol", "a thing that represents an idea"],
+      ["the Middle Ages", "the time in Europe from about 500 to 1500"],
+      ["lay", "(about a bird) produce an egg"],
+      ["emigrate", "leave your country to live in another one"],
+      ["hollow", "empty inside"],
+      ["unwrap", "take the paper off something"]
+    ],
+    gaps: [
+      "People [had celebrated/'d celebrated](celebrate) spring long before Christianity.",
+      "Christians [weren't allowed/were not allowed](not allow) to eat eggs during Lent.",
+      "Decorating eggs [has become/'s become](become) a real art.",
+      "The first chocolate eggs [were made](make) in France and Germany.",
+      "[Have you ever wondered](you / ever / wonder) why Easter moves around?",
+      "If Easter [falls](fall) in March, the weather is often cold.",
+      "If I [had](have) a chocolate egg now, I would eat it immediately.",
+      "While we [were painting](paint) eggs, the cat knocked over the water.",
+      "Hollow eggs are much [lighter](light) than solid ones."
+    ],
+    writing: "Write a blog post (100 to 130 words) about how your family celebrates Easter. Describe one tradition and explain where you think it comes from."
+  },
+  {
+    id: "easter-b2",
+    audio: "audio/uk/easter-b2.mp3",
+    audioUS: "audio/us/easter-b2.mp3",
+    title: "Easter",
+    level: "B2",
+    topic: "Celebrations & Culture",
+    grammar: ["Present Perfect", "Past Perfect", "Conditionals", "Articles"],
+    intro: "Crime novels, flying pots and a giant omelette: Easter's most surprising traditions.",
+    text: `Ask most people what they associate with Easter and they'll probably mention chocolate eggs, bunnies and perhaps a big family lunch. Look a little further, though, and you'll find that communities around the world have come up with some gloriously strange ways of marking the festival.
+
+Take Norway, for instance. Every Easter, thousands of Norwegians head to mountain cabins, where they ski during the day and, curiously, read crime novels in the evenings. Bookshops set up special 'Easter crime' displays, and TV channels show detective series. The tradition is thought to date back to 1923, when a publisher advertised a new crime novel on the front page of a national newspaper. The advert looked so much like a real news story that many readers believed a robbery had actually taken place. The book sold out, and a habit was born.
+
+On the Greek island of Corfu, the morning of Holy Saturday is surprisingly noisy. At eleven o'clock, people throw large clay pots full of water from their balconies, and they smash on the streets below. Some say the custom welcomes spring and the new crops; others believe it chases away bad luck. Either way, the crowds love it.
+
+In Florence, Italy, a tall wooden cart packed with fireworks is pulled through the city by white oxen. During the Easter service, a rocket shaped like a dove shoots along a wire from inside the cathedral and sets the cart alight. If everything goes smoothly, the city can look forward to a good harvest, or so the legend says. The ritual has been performed for hundreds of years.
+
+Meanwhile, in the small French town of Bessières, volunteers crack around fifteen thousand eggs every Easter Monday to cook a giant omelette in a pan four metres wide. It is then shared free with anyone who turns up.
+
+And in Bermuda, Easter means kites. Families build colourful six-sided kites from wood and tissue paper and fly them on Good Friday, filling the sky with colour.
+
+What all these customs have in common is that they bring people together at the end of winter. Had that Norwegian publisher not come up with such a clever advert a century ago, millions of people might now be spending their Easter evenings doing something entirely different. Traditions, it seems, often start by accident, but the ones that survive are those that give people a reason to celebrate side by side.`,
+    questions: [
+      { q: "What do many Norwegians do in the evenings at Easter?", options: ["*They read crime novels.", "They paint eggs.", "They fly kites."] },
+      { q: "Why did readers in 1923 think a crime had happened?", options: ["*An advert looked like a real news story.", "The police announced it on the radio.", "A famous bank had been robbed."] },
+      { q: "According to the legend, what does a successful cart explosion in Florence mean?", options: ["*A good harvest", "A cold summer", "A new cathedral"] },
+      { q: "What do people in Corfu throw from their balconies?", options: ["*Clay pots full of water", "Chocolate eggs", "Flowers"] },
+      { q: "Why do people in Corfu throw the pots?", options: ["*Opinions differ: to welcome spring or to chase away bad luck.", "To clean the streets.", "Because the pots are old and broken."] },
+      { q: "What happened to the crime novel advertised in 1923?", options: ["*It sold out.", "It was banned.", "Nobody bought it."] },
+      { q: "What pulls the cart through Florence?", options: ["*White oxen", "Horses", "A tractor"] },
+      { q: "How is the cart set alight?", options: ["*A dove-shaped rocket flies to it from the cathedral.", "The mayor lights it with a candle.", "Children throw fireworks at it."] },
+      { q: "Who can eat the omelette in Bessières?", options: ["*Anyone who comes", "Only the volunteers", "People who buy a ticket"] },
+      { q: "How many eggs go into the omelette?", options: ["*About fifteen thousand", "About fifteen hundred", "About fifty thousand"] },
+      { q: "What do families in Bermuda do on Good Friday?", options: ["*They fly home-made kites.", "They have a water fight.", "They read detective stories."] },
+      { q: "What does the writer conclude?", options: ["*Many traditions begin by chance, but they last because they bring people together.", "Most traditions are invented by companies.", "Old traditions are disappearing quickly."] }
+    ],
+    vocab: [
+      ["associate with", "connect one thing with another in your mind"],
+      ["gloriously", "in a wonderful, enjoyable way"],
+      ["cabin", "a small wooden house, often in the mountains"],
+      ["sell out", "be completely sold, with none left"],
+      ["smash", "break into many pieces with a loud noise"],
+      ["crops", "plants that farmers grow for food"],
+      ["alight", "burning; on fire"],
+      ["legend", "an old story that may not be true"],
+      ["ritual", "something done in the same way every time, often in a ceremony"],
+      ["turn up", "arrive somewhere"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The tradition [is thought](think) to date back to 1923.",
+      "Many readers believed a robbery [had taken/'d taken](take) place.",
+      "The ritual [has been performed](perform) for hundreds of years.",
+      "[Had](have) the publisher not come up with the advert, Easter in Norway might be very different.",
+      "If the cart [hadn't exploded/had not exploded](not explode), people [would have worried/'d have worried](worry) about the harvest.",
+      "The omelette [is cooked](cook) in a pan four metres wide.",
+      "By the time the fireworks started, we [had been waiting/'d been waiting](wait) for two hours.",
+      "[The](a / the / –) Greek island of Corfu is famous for [–](a / the / –) flying pots.",
+      "Norwegians are used to [reading](read) crime novels at Easter.",
+      "The more people come, the [bigger](big) the omelette has to be."
+    ],
+    writing: "Write an article (150 to 200 words) for an international student magazine about an unusual tradition in your country. Explain how it started and why people still do it. Use at least one passive form and one third conditional."
+  },
+  {
+    id: "esports-a1",
+    audio: "audio/uk/esports-a1.mp3",
+    audioUS: "audio/us/esports-a1.mp3",
+    title: "E-sports as a Career",
+    level: "A1",
+    topic: "Technology & Life",
+    grammar: ["Present Simple", "Present Continuous", "Imperatives"],
+    intro: "Can you play video games as a job? Some people do!",
+    text: `Jakub is thirteen, and he loves video games. He plays for one hour every day after school. His dream? He wants to be an e-sports player.
+
+What is e-sports? It's video game competitions. Players play in teams, and they try to win big prizes. Some competitions are in big stadiums. Thousands of fans watch in the stadium, and millions watch online.
+
+Top players practise for eight or ten hours every day. It's a real job! But it's not easy. Only a few players are good enough.
+
+Good players also do sport, eat well and sleep a lot. Their eyes and hands need a rest.
+
+Right now, Jakub isn't playing. He is doing his homework. Then he is going to play football with his friends. Smart player!`,
+    questions: [
+      { q: "How old is Jakub?", options: ["*Thirteen", "Ten", "Fifteen"] },
+      { q: "How long does Jakub play every day?", options: ["*One hour", "Ten hours", "Five minutes"] },
+      { q: "What is e-sports?", options: ["*Video game competitions", "Football on TV", "A sports shop"] },
+      { q: "Where are some competitions?", options: ["*In big stadiums", "At school", "In parks"] },
+      { q: "How many people watch online?", options: ["*Millions", "Ten", "A hundred"] },
+      { q: "How long do top players practise every day?", options: ["*Eight or ten hours", "One hour", "Twenty hours"] },
+      { q: "What do good players also do?", options: ["*Sport, eat well and sleep", "Play all night", "Eat sweets"] },
+      { q: "What is Jakub doing right now?", options: ["*His homework", "Playing a game", "Watching a competition"] }
+    ],
+    vocab: [
+      ["dream", "something you really want in the future"],
+      ["competition", "an event where people try to win"],
+      ["prize", "something you get when you win"],
+      ["stadium", "a very big place for sport and concerts"],
+      ["fan", "a person who loves a team, a sport or a star"],
+      ["practise", "do something again and again to get better"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Jakub [loves](love) video games.",
+      "Players [play](play) in teams.",
+      "Thousands of fans [watch](watch) in the stadium.",
+      "Top players [practise](practise) every day.",
+      "Right now, Jakub [isn't playing/is not playing](not play).",
+      "He [is doing/'s doing](do) his homework.",
+      "[Don't play/Do not play](not play) games all night!"
+    ],
+    writing: "Write 4 to 6 sentences about video games. Do you play? Which games do you like? How long do you play every day?"
+  },
+  {
+    id: "esports-a2",
+    audio: "audio/uk/esports-a2.mp3",
+    audioUS: "audio/us/esports-a2.mp3",
+    title: "E-sports as a Career",
+    level: "A2",
+    topic: "Technology & Life",
+    grammar: ["Past Simple", "Present Simple", "Future", "Comparatives & Superlatives"],
+    intro: "Filip went to his first big e-sports final. Now he has a plan.",
+    text: `Last summer, my cousin Filip went to an e-sports final in Berlin. Two teams played a video game on a huge stage. Ten thousand fans watched them in the stadium. Millions more watched online. The winners got a big silver cup and a lot of prize money.
+
+"It was louder than a football match!" Filip told me. "Everybody screamed when the players won."
+
+E-sports is a real business today. The best players earn a lot of money, and big companies pay teams to wear their logos. At the Asian Games in 2022, e-sports players even won medals, like athletes.
+
+But it isn't an easy career. Top players practise for eight hours or more every day. They need very fast reactions, and many of them stop playing at about twenty-five. Too much screen time can also hurt your eyes, your back and your wrists.
+
+There are other jobs in e-sports too. Some people are coaches. Some are commentators, and they describe the games for fans. Others organise big events or make videos.
+
+So what is Filip's plan? He is going to study computer science. He still plays games, but only after his homework. "And I go running every morning," he says. "Good players need a healthy body too!"`,
+    questions: [
+      { q: "Where did Filip go last summer?", options: ["*To an e-sports final in Berlin", "To a football match", "To a computer shop"] },
+      { q: "How many fans watched in the stadium?", options: ["*Ten thousand", "One million", "A hundred"] },
+      { q: "What did the winners get?", options: ["*A silver cup and prize money", "A new computer", "Free games"] },
+      { q: "What did Filip say about the final?", options: ["*It was louder than a football match.", "It was boring.", "It was very quiet."] },
+      { q: "Why do companies pay teams?", options: ["*To wear their logos", "To lose games", "To sell tickets"] },
+      { q: "What happened at the Asian Games in 2022?", options: ["*E-sports players won medals.", "E-sports was banned.", "Filip played in a team."] },
+      { q: "At what age do many top players stop?", options: ["*About twenty-five", "About forty", "About fifteen"] },
+      { q: "Which is NOT a problem from too much screen time?", options: ["*Stronger legs", "Hurt eyes", "Back problems"] },
+      { q: "What do commentators do?", options: ["*They describe the games for fans.", "They train the players.", "They build computers."] },
+      { q: "What is Filip going to study?", options: ["*Computer science", "Sport", "Music"] }
+    ],
+    vocab: [
+      ["final", "the last and most important game of a competition"],
+      ["stage", "a high area where people perform"],
+      ["logo", "a small picture that shows a company's name"],
+      ["athlete", "a person who is very good at sport"],
+      ["reaction", "how fast you do something when something happens"],
+      ["wrist", "the part of your body between your hand and your arm"],
+      ["coach", "a person who trains players"],
+      ["commentator", "a person who describes a game as it happens"]
+    ],
+    gaps: [
+      "Last summer, Filip [went](go) to an e-sports final.",
+      "Ten thousand fans [watched](watch) the game in the stadium.",
+      "The final was [louder](loud) than a football match.",
+      "Top players [practise](practise) for eight hours every day.",
+      "Many players [stop](stop) at about twenty-five.",
+      "Filip [is going to study/'s going to study](study) computer science.",
+      "He [doesn't play/does not play](not play) before his homework.",
+      "It was [the most exciting](exciting) day of his life.",
+      "Too [much](much / many) screen time can hurt your eyes."
+    ],
+    writing: "Do you want a job in e-sports? Write 50 to 80 words. Which job is the best for you: player, coach, commentator or organiser? Why?"
+  },
+  {
+    id: "esports-b1",
+    audio: "audio/uk/esports-b1.mp3",
+    audioUS: "audio/us/esports-b1.mp3",
+    title: "E-sports as a Career",
+    level: "B1",
+    topic: "Technology & Life",
+    grammar: ["Present Perfect", "Conditionals", "Future", "Passive"],
+    intro: "Huge prizes, packed stadiums and very short careers: is professional gaming a real option?",
+    text: `If someone had told your grandparents that one day people would fill stadiums to watch other people play video games, they probably would have laughed. Today, e-sports is a global industry. The biggest tournaments are watched by millions of fans online, top teams are sponsored by major brands, and some prize pools have reached tens of millions of dollars. In 2022, e-sports was even included as a medal event at the Asian Games in China.
+
+So could gaming be your future job? For a tiny number of players, the answer is yes. The best professionals become celebrities, with huge numbers of followers and salaries that most people can only dream of. Some universities, especially in the United States, now offer scholarships to talented gamers.
+
+But behind the glamour, the reality is tough. Professional players often train for eight to ten hours a day, six days a week, analysing their own mistakes and studying their opponents. Many live together in 'gaming houses', where the schedule is strict. Because reaction times start to slow down in the mid-twenties, careers are short: many players have already retired by the age they would finish university. Long hours in front of a screen can also lead to back pain, wrist injuries, eye strain and poor sleep, which is why top teams now employ fitness coaches and psychologists.
+
+The good news is that you don't have to be a world-class player to work in e-sports. The industry needs coaches, analysts, commentators, event organisers, video editors, marketing experts and software developers. Many of these jobs require skills that you can learn at school: communication, maths, languages and teamwork.
+
+If you're thinking about a career in gaming, experts suggest keeping your options open. Enjoy playing, but keep studying, look after your health and try different roles, such as organising a school tournament. That way, if the dream of becoming a pro doesn't come true, you'll still have plenty of ways to stay in the game.`,
+    questions: [
+      { q: "How would the writer's readers' grandparents probably have reacted to e-sports?", options: ["*They would have laughed.", "They would have joined in.", "They would have been angry."] },
+      { q: "What happened at the Asian Games in 2022?", options: ["*E-sports was a medal event.", "E-sports was banned.", "The first video game was played."] },
+      { q: "What do some American universities offer gamers?", options: ["*Scholarships", "Free consoles", "Jobs as teachers"] },
+      { q: "How long do professional players often train?", options: ["*Eight to ten hours a day", "Two hours a day", "Only at weekends"] },
+      { q: "What do players do in training, apart from playing?", options: ["*Analyse mistakes and study opponents", "Sell games", "Teach children"] },
+      { q: "Why are e-sports careers short?", options: ["*Reaction times start to slow down in the mid-twenties.", "Players get bored.", "Games change every year."] },
+      { q: "Why do top teams employ fitness coaches and psychologists?", options: ["*Long screen time can harm players' health.", "Players need to learn new games.", "The law says they must."] },
+      { q: "Which job in e-sports is NOT mentioned?", options: ["*Doctor", "Commentator", "Video editor"] },
+      { q: "Which school skills are useful in e-sports jobs?", options: ["*Communication, maths, languages and teamwork", "Only computer science", "Only art"] },
+      { q: "What do experts advise young people who dream of gaming careers?", options: ["*Keep studying and keep their options open", "Leave school early", "Play as much as possible"] }
+    ],
+    vocab: [
+      ["tournament", "a competition with many games"],
+      ["sponsor", "give money to a team in exchange for advertising"],
+      ["prize pool", "the total money that winners can get"],
+      ["scholarship", "money given to a student to pay for their studies"],
+      ["glamour", "the exciting, attractive side of something"],
+      ["opponent", "the person or team you play against"],
+      ["eye strain", "tired, painful eyes from looking at something too long"],
+      ["keep your options open", "avoid deciding too early so you have more choices"]
+    ],
+    gaps: [
+      "The biggest tournaments [are watched](watch) by millions of fans.",
+      "Some prize pools [have reached/'ve reached](reach) tens of millions of dollars.",
+      "In 2022, e-sports [was included](include) at the Asian Games.",
+      "Many players [have already retired/'ve already retired](already retire) by their mid-twenties.",
+      "If someone [had told/'d told](tell) my grandparents about e-sports, they would have laughed.",
+      "If the dream doesn't come true, you [will still have/'ll still have](still have) other options.",
+      "If I [were/was](be) a pro player, I would train every day.",
+      "Reaction times get [slower](slow) as you get older.",
+      "Players spend [a lot of/lots of](many / a lot of) time in front of a screen."
+    ],
+    writing: "Write an article for your school magazine (100 to 130 words): 'Should students dream of becoming pro gamers?' Give arguments for and against and your own opinion."
+  },
+  {
+    id: "esports-b2",
+    audio: "audio/uk/esports-b2.mp3",
+    audioUS: "audio/us/esports-b2.mp3",
+    title: "E-sports as a Career",
+    level: "B2",
+    topic: "Technology & Life",
+    grammar: ["Passive", "Present Perfect", "Conditionals", "Articles"],
+    intro: "Is competitive gaming a real sport? The arguments on both sides.",
+    text: `When e-sports was included as a medal event at the 2022 Asian Games in Hangzhou, it marked a remarkable shift. Only two decades earlier, competitive gaming had been a niche hobby, played in bedrooms and internet cafés. Now it was sharing a stage with athletics and swimming. The decision reignited an argument that has divided fans, athletes and officials for years: is e-sports really a sport?
+
+Those who say yes point to the extraordinary demands placed on players. Top professionals can make several hundred precise actions per minute, often with split-second timing, while constantly reading the strategy of their opponents. Studies of players during matches have recorded heart rates comparable to those of some traditional athletes under pressure. Like footballers, e-sports teams train for many hours a day, work with coaches and analysts, and travel the world for tournaments watched by audiences that rival major sporting events. If chess, which involves almost no physical effort, can be recognised as a sport by the International Olympic Committee, why not e-sports?
+
+Sceptics are unconvinced. For them, sport requires significant physical exertion, and sitting in a chair, however intensely, doesn't qualify. They also raise a practical objection: unlike football or tennis, every major e-sport is owned by a private company, which can change the rules, update the game or simply shut it down. A sport whose very existence depends on a business decision, they argue, is fundamentally different from one that belongs to everyone. Others worry about the message it sends to young people at a time when many already spend too long in front of screens.
+
+Interestingly, the players themselves often care less about the label than about the conditions. Careers are short, with many professionals retiring in their mid-twenties as their reaction times begin to slow. Burnout, repetitive strain injuries and poor sleep are common, which is why leading teams have started employing physiotherapists, nutritionists and sports psychologists, exactly as football clubs do. Had the industry taken these risks seriously earlier, some talented players might have enjoyed longer careers.
+
+Perhaps the question 'Is it a sport?' matters less than 'Is it worth doing well?' For the millions who watch and play, the answer is clearly yes. For anyone considering it as a career, the wisest approach may be to treat it like any other competitive field: train hard, protect your health, build skills that will be valuable outside the game, and have a plan for the day the final match ends.`,
+    questions: [
+      { q: "Why was the 2022 Asian Games significant for e-sports?", options: ["*E-sports was a medal event for the first time at such a major event.", "E-sports was banned there.", "It was the first e-sports tournament ever."] },
+      { q: "What did competitive gaming look like two decades earlier?", options: ["*A niche hobby played in bedrooms and cafés", "A major Olympic sport", "A professional career for millions"] },
+      { q: "What evidence do supporters give about players' heart rates?", options: ["*They can be similar to traditional athletes' under pressure.", "They are lower than normal.", "They are never measured."] },
+      { q: "Why do supporters mention chess?", options: ["*It is recognised as a sport despite little physical effort.", "Many e-sports players also play chess.", "Chess is a video game."] },
+      { q: "What is the sceptics' main definition of sport?", options: ["*It requires significant physical exertion.", "It must be played outside.", "It must be watched on TV."] },
+      { q: "What practical objection do sceptics raise?", options: ["*Each e-sport is owned by a private company.", "E-sports are too expensive to watch.", "Players are too young."] },
+      { q: "Why does ownership by a company matter to sceptics?", options: ["*The company can change or end the game.", "Companies don't pay players.", "Companies don't allow fans."] },
+      { q: "What do players often care about more than the label?", options: ["*Their working conditions", "Winning medals", "Becoming famous"] },
+      { q: "Why have leading teams hired physiotherapists and psychologists?", options: ["*To deal with injuries, burnout and stress", "To attract sponsors", "To design new games"] },
+      { q: "What does the writer suggest might have happened if the industry had acted earlier?", options: ["*Some players might have had longer careers.", "E-sports would be an Olympic sport.", "Fewer people would watch."] },
+      { q: "Which question does the writer think matters more?", options: ["*Is it worth doing well?", "Is it a sport?", "Is it profitable?"] },
+      { q: "What is the writer's advice for those considering an e-sports career?", options: ["*Treat it like any competitive field and plan for the future.", "Give up school to focus on gaming.", "Avoid e-sports completely."] }
+    ],
+    vocab: [
+      ["niche", "interesting to only a small number of people"],
+      ["reignite", "make an argument or feeling start again"],
+      ["split-second", "extremely fast"],
+      ["rival", "be as good or as big as something else"],
+      ["sceptic", "a person who doubts that something is true"],
+      ["exertion", "physical or mental effort"],
+      ["objection", "a reason for disagreeing"],
+      ["fundamentally", "in a basic and important way"],
+      ["burnout", "extreme tiredness caused by working too hard for too long"],
+      ["repetitive strain injury", "pain caused by doing the same movement again and again"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "E-sports [was included](include) as a medal event in 2022.",
+      "Only two decades earlier, competitive gaming [had been/'d been](be) a niche hobby.",
+      "The question [has divided/'s divided](divide) fans for years.",
+      "Had the industry taken these risks seriously, some players [might have enjoyed](might / enjoy) longer careers.",
+      "If chess [can](can) be recognised as a sport, why not e-sports?",
+      "Tournaments [are watched](watch) by audiences that rival major sporting events.",
+      "Leading teams [have started/'ve started](start) employing physiotherapists.",
+      "[–](a / the / –) Burnout is common among [–](a / the / –) professional players.",
+      "Players are used to [training](train) for many hours a day.",
+      "The older players get, the [slower](slow) their reactions become."
+    ],
+    writing: "Write an opinion essay (150 to 200 words): 'E-sports should be part of the Olympic Games.' Use arguments from the text and include at least one third or mixed conditional."
+  },
+  {
+    id: "fashion-a1",
+    audio: "audio/uk/fashion-a1.mp3",
+    audioUS: "audio/us/fashion-a1.mp3",
+    title: "Fast vs Slow Fashion",
+    level: "A1",
+    topic: "Environment",
+    grammar: ["Present Simple", "There is / There are", "Imperatives"],
+    intro: "Where does your old T-shirt go?",
+    text: `Lena buys a new T-shirt. It's only five euros. She wears it two times. Then she doesn't like it any more. She puts it in a clothes bin.
+
+Where does the T-shirt go? It goes on a big ship to Ghana, in Africa. In a big market there, people sell old clothes from Europe. But there are too many clothes. Every week, about fifteen million old clothes arrive in Ghana! Nobody wants a lot of them.
+
+Some old clothes go into the sea. On some beaches, there are mountains of clothes in the sand. Volunteers clean the beaches, but it's very hard work.
+
+What can we do? Buy fewer clothes. Buy good clothes and wear them a lot. Swap clothes with your friends. This is slow fashion!`,
+    questions: [
+      { q: "How much is Lena's T-shirt?", options: ["*Five euros", "Fifty euros", "Fifteen euros"] },
+      { q: "How many times does Lena wear it?", options: ["*Two times", "Ten times", "Every day"] },
+      { q: "Where does Lena put the T-shirt?", options: ["*In a clothes bin", "In the sea", "In her bag"] },
+      { q: "Where does the T-shirt go?", options: ["*To Ghana", "To a shop in Europe", "To Lena's friend"] },
+      { q: "How many old clothes arrive in Ghana every week?", options: ["*About fifteen million", "About fifteen thousand", "About fifty"] },
+      { q: "What is on some beaches?", options: ["*Mountains of clothes", "Big ships", "Clothes shops"] },
+      { q: "Who cleans the beaches?", options: ["*Volunteers", "Lena", "Tourists"] },
+      { q: "Which is slow fashion?", options: ["*Swapping clothes with friends", "Buying a new T-shirt every week", "Wearing clothes two times"] }
+    ],
+    vocab: [
+      ["wear", "have clothes on your body"],
+      ["bin", "a container for things you don't want"],
+      ["ship", "a big boat"],
+      ["arrive", "come to a place"],
+      ["volunteer", "a person who works for free to help"],
+      ["swap", "give something and get something different back"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Lena [buys](buy) a new T-shirt.",
+      "She [wears](wear) it two times.",
+      "She [doesn't like/does not like](not like) it any more.",
+      "[There are](there / be) too many old clothes in Ghana.",
+      "Volunteers [clean](clean) the beaches.",
+      "[Buy](buy) fewer clothes.",
+      "[Swap](swap) clothes with your friends."
+    ],
+    writing: "Write 4 to 6 sentences about your clothes. What is your favourite piece of clothing? How old is it? What do you do with old clothes?"
+  },
+  {
+    id: "fashion-a2",
+    audio: "audio/uk/fashion-a2.mp3",
+    audioUS: "audio/us/fashion-a2.mp3",
+    title: "Fast vs Slow Fashion",
+    level: "A2",
+    topic: "Environment",
+    grammar: ["Present Simple", "Past Simple", "Comparatives & Superlatives", "Countability"],
+    intro: "Cheap clothes, a big market in Ghana and a school clothes swap.",
+    text: `What's the difference between fast fashion and slow fashion? Fast fashion is cheap clothes that companies make very quickly. New styles come into the shops every week. Slow fashion means buying fewer, better clothes and wearing them for a long time.
+
+Fast fashion has a big problem. Today, the world makes about twice as many clothes as in the year 2000. Many of them contain plastic. People wear them a few times, and then they throw them away or give them away.
+
+A lot of old clothes from Europe and the USA go to Ghana, in West Africa. About fifteen million pieces arrive there every week. Traders at the huge Kantamanto market in Accra sell many of them. But about forty per cent are rubbish. Some end up in the sea, and the waves bring them back to the beaches. In the sand, the old clothes look like long tentacles.
+
+In 2024, a group of volunteers spent four hours on a beach in Accra. They collected twenty tonnes of rubbish!
+
+Last month, our class decided to try slow fashion. We organised a clothes swap at school. Everybody brought clothes they didn't wear any more. I took home a great jacket, and it was free!
+
+How many clothes do you really need?`,
+    questions: [
+      { q: "What is fast fashion?", options: ["*Cheap clothes that companies make very quickly", "Clothes for running", "Old clothes from markets"] },
+      { q: "What does slow fashion mean?", options: ["*Buying fewer, better clothes and wearing them for a long time", "Buying clothes online", "Wearing clothes only once"] },
+      { q: "How is clothes production different from the year 2000?", options: ["*The world makes about twice as many clothes.", "The world makes fewer clothes.", "It's the same."] },
+      { q: "What do many fast fashion clothes contain?", options: ["*Plastic", "Wood", "Paper"] },
+      { q: "Where is Kantamanto market?", options: ["*In Accra, Ghana", "In London", "In the USA"] },
+      { q: "How much of the clothing in Ghana is rubbish?", options: ["*About forty per cent", "About four per cent", "All of it"] },
+      { q: "How do old clothes come back to the beaches?", options: ["*The waves bring them back.", "Tourists leave them there.", "Ships bring them."] },
+      { q: "What did the volunteers collect in four hours?", options: ["*Twenty tonnes of rubbish", "Twenty old jackets", "Two tonnes of fish"] },
+      { q: "What did the writer's class organise?", options: ["*A clothes swap", "A fashion show", "A beach clean"] },
+      { q: "How much did the writer's new jacket cost?", options: ["*Nothing", "Five euros", "Twenty euros"] }
+    ],
+    vocab: [
+      ["style", "a particular design of clothes"],
+      ["throw away", "put something in the bin"],
+      ["piece", "one thing, for example one shirt"],
+      ["trader", "a person who buys and sells things"],
+      ["huge", "very big"],
+      ["end up", "finally be in a place"],
+      ["tentacle", "a long, thin arm of an animal like an octopus"],
+      ["organise", "plan and prepare something"]
+    ],
+    gaps: [
+      "New styles [come](come) into the shops every week.",
+      "People [throw](throw) clothes away after a few weeks.",
+      "Traders [sell](sell) many of the old clothes.",
+      "In 2024, the volunteers [collected](collect) twenty tonnes of rubbish.",
+      "Our class [organised](organise) a clothes swap.",
+      "Everybody [brought](bring) old clothes.",
+      "Slow fashion clothes are often [better](good) than fast fashion clothes.",
+      "How [many](much / many) clothes do you really need?",
+      "There is too [much](much / many) rubbish on the beach."
+    ],
+    writing: "Write a poster text for a clothes swap at your school (50 to 80 words). When and where is it? What can people bring? Why is it a good idea?"
+  },
+  {
+    id: "fashion-b1",
+    audio: "audio/uk/fashion-b1.mp3",
+    audioUS: "audio/us/fashion-b1.mp3",
+    title: "Fast vs Slow Fashion",
+    level: "B1",
+    topic: "Environment",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Countability"],
+    intro: "Your old T-shirt may travel further than you have. Where do unwanted clothes really go?",
+    text: `Have you ever bought a T-shirt, worn it twice and then forgotten about it? You're not alone. Over the last twenty-five years, the amount of clothing produced around the world has roughly doubled, while the time we keep each item has fallen. This is the world of fast fashion: cheap clothes, new collections every few weeks and a constant feeling that we need something new.
+
+But what happens to the clothes we no longer want? Many people put them in donation bins, believing they'll go to someone in need. Some of them do, but huge numbers are sold abroad. One of the biggest destinations is Ghana, in West Africa. According to the Or Foundation, a charity in Accra, around fifteen million second-hand garments arrive there every week.
+
+Most of them end up at Kantamanto, one of the largest second-hand clothing markets in the world, where about thirty thousand people buy, repair and resell clothes. Traders buy large bales without knowing exactly what's inside. Unfortunately, about forty per cent of what arrives is too damaged or too poor in quality to sell. It's thrown away, and much of it ends up on open dumps or in the ocean.
+
+The result can be seen on Accra's beaches, where long 'tentacles' of tangled clothes are buried in the sand. Volunteers have organised beach cleans to tackle the problem. During one recent clean, a group collected twenty tonnes of waste in just four hours. Fish and turtles are affected too: local fishermen say they have to go further out to sea to find fish.
+
+So what's the alternative? Slow fashion means buying less, choosing better quality and making clothes last. If everyone wore their clothes for twice as long, the waste would be dramatically reduced. Before you buy something, try the '30 wears test': ask yourself whether you'll really wear it at least thirty times. Repair what you can, swap with friends and shop second-hand.
+
+Next time you're tempted by a bargain, remember that cheap clothes often have a very expensive journey.`,
+    questions: [
+      { q: "What has happened to clothing production over the last twenty-five years?", options: ["*It has roughly doubled.", "It has fallen.", "It has stayed the same."] },
+      { q: "What do many people believe about donation bins?", options: ["*The clothes will go to people in need.", "The clothes will be burned.", "The clothes will be sold in fashion shops."] },
+      { q: "What is the Or Foundation?", options: ["*A charity in Accra", "A fashion company", "A clothes shop in Europe"] },
+      { q: "What happens at Kantamanto?", options: ["*People buy, repair and resell second-hand clothes.", "New clothes are made.", "Clothes are burned."] },
+      { q: "Why is buying a bale risky for traders?", options: ["*They don't know exactly what's inside.", "Bales are very heavy.", "Bales are only sold at night."] },
+      { q: "What happens to the forty per cent of clothes that can't be sold?", options: ["*They are thrown away.", "They are sent back to Europe.", "They are given to schools."] },
+      { q: "What can be seen on Accra's beaches?", options: ["*Long tentacles of clothes in the sand", "New clothes shops", "Fashion shows"] },
+      { q: "How have local fishermen been affected?", options: ["*They have to go further out to sea.", "They catch more fish.", "They have stopped fishing."] },
+      { q: "What is the '30 wears test'?", options: ["*Asking if you'll wear something at least thirty times", "Wearing new clothes thirty times a month", "Washing clothes thirty times"] },
+      { q: "What does the last sentence mean?", options: ["*Cheap clothes can have a high cost for the environment.", "Cheap clothes are expensive to post.", "You should travel to buy clothes."] }
+    ],
+    vocab: [
+      ["roughly", "about; not exactly"],
+      ["collection", "a group of new clothes that a company makes for a season"],
+      ["donation", "something you give to help others"],
+      ["garment", "a piece of clothing"],
+      ["bale", "a large, tightly tied pack of clothes or other material"],
+      ["dump", "a place where rubbish is left"],
+      ["tackle", "try to deal with a problem"],
+      ["bargain", "something you buy for a low price"]
+    ],
+    gaps: [
+      "[Have you ever bought](you / ever / buy) a T-shirt and forgotten about it?",
+      "The amount of clothing [has roughly doubled](roughly / double).",
+      "Fifteen million garments [are sent](send) to Ghana every week.",
+      "About forty per cent of the clothes [are thrown](throw) away.",
+      "Volunteers [have organised/'ve organised](organise) beach cleans.",
+      "If everyone [wore](wear) their clothes for longer, there would be less waste.",
+      "If you [repair](repair) your jeans, they will last for years.",
+      "There are too [many](much / many) clothes and too [much](much / many) waste.",
+      "Second-hand clothes are often [cheaper](cheap) than new ones."
+    ],
+    writing: "Write an email to your head teacher (100 to 130 words) suggesting a slow fashion project at your school. Explain the problem and give two practical ideas."
+  },
+  {
+    id: "fashion-b2",
+    audio: "audio/uk/fashion-b2.mp3",
+    audioUS: "audio/us/fashion-b2.mp3",
+    title: "Fast vs Slow Fashion",
+    level: "B2",
+    topic: "Environment",
+    grammar: ["Passive", "Present Perfect", "Conditionals", "Articles"],
+    intro: "Who is responsible for the mountains of clothing on West Africa's beaches?",
+    text: `Walk along certain stretches of beach in Accra, Ghana's capital, and you may find yourself stepping over what look like enormous grey ropes half buried in the sand. Look closer and you'll realise they are clothes: jeans, jumpers and sports shirts, twisted together by the tide into tangled 'tentacles' metres long. Many still carry the labels of well-known European and American high-street brands.
+
+How did they get there? The story begins in our wardrobes. Over the past two decades, global clothing production has roughly doubled, driven by brands that release new styles every few weeks at prices so low that clothes have almost become disposable. When we tire of them, many of us drop them into donation bins with a clear conscience. A fraction are resold locally, but a large proportion are compressed into bales and shipped abroad.
+
+Ghana is one of the world's biggest importers of second-hand clothing. Around fifteen million garments arrive every week, most of them destined for Kantamanto market in Accra, where some thirty thousand people make a living by sorting, repairing, restyling and reselling them. It is, in many ways, a remarkable example of a circular economy. The problem is volume. Because traders buy bales unseen, they have no control over quality, and roughly forty per cent of what they receive cannot be sold. Much of it is dumped, burned or washed by heavy rain into gutters and out to sea, only to be washed back onto the shore.
+
+Environmental groups have also raised concerns about what the clothes are made of. A 2024 Greenpeace investigation found that the vast majority of garments it sampled at dumpsites contained synthetic fibres, essentially plastic, which can take centuries to break down.
+
+Beach cleans by local volunteers have removed tonnes of textiles, but campaigners point out that cleaning up only treats the symptoms. The Or Foundation, a charity based in Accra, argues that brands should take financial responsibility for what happens to their products at the end of their life, a principle known as extended producer responsibility. Had such rules been introduced twenty years ago, the beaches of Accra might look very different today.
+
+None of this means that donating clothes is wrong, or that second-hand trade should stop. But it does suggest that the most effective solution starts long before the donation bin, at the moment we decide whether to buy something at all. Slow fashion is less about what you wear than about how long you wear it.`,
+    questions: [
+      { q: "What do the 'grey ropes' on Accra's beaches turn out to be?", options: ["*Clothes twisted together by the sea", "Old fishing nets", "Plastic pipes"] },
+      { q: "Why does the writer call some clothes 'almost disposable'?", options: ["*They are so cheap that people throw them away easily.", "They fall apart after one wash.", "They are made of paper."] },
+      { q: "What happens to most donated clothes, according to the text?", options: ["*A large proportion are shipped abroad.", "They are all given to local people.", "They are recycled into new clothes."] },
+      { q: "Why does the writer describe Kantamanto as 'a remarkable example of a circular economy'?", options: ["*Clothes are repaired and given a new life there.", "The market is round.", "All clothes there are new."] },
+      { q: "What is the main problem at Kantamanto?", options: ["*The volume of clothes is too large.", "There aren't enough traders.", "The clothes are too expensive."] },
+      { q: "Why do traders have no control over quality?", options: ["*They buy bales without seeing what's inside.", "The government chooses the clothes.", "They can't afford good clothes."] },
+      { q: "How do unwanted clothes reach the sea?", options: ["*Rain washes them through gutters.", "Ships dump them on purpose.", "Tourists throw them in."] },
+      { q: "What did the Greenpeace investigation find?", options: ["*Most sampled clothes contained synthetic fibres.", "Most clothes were made of cotton.", "The clothes came from Africa."] },
+      { q: "What do campaigners mean by 'cleaning up only treats the symptoms'?", options: ["*It doesn't solve the cause of the problem.", "It makes volunteers ill.", "It is the best possible solution."] },
+      { q: "What is extended producer responsibility?", options: ["*Brands paying for what happens to their products after use", "Producers making clothes last longer", "Customers repairing their own clothes"] },
+      { q: "What is the writer's view on donating clothes?", options: ["*It isn't wrong, but the real solution is buying less.", "It should be banned.", "It solves the problem completely."] },
+      { q: "What does the final sentence suggest?", options: ["*Keeping clothes for longer matters more than style.", "Slow fashion is about wearing old-fashioned clothes.", "Fashion is not important."] }
+    ],
+    vocab: [
+      ["stretch", "an area of land or water"],
+      ["tide", "the regular rise and fall of the sea"],
+      ["wardrobe", "a cupboard for clothes; all the clothes you own"],
+      ["disposable", "made to be thrown away after use"],
+      ["with a clear conscience", "without feeling guilty"],
+      ["destined for", "going to a particular place"],
+      ["volume", "the amount or number of something"],
+      ["gutter", "a channel at the side of a road that takes away rainwater"],
+      ["synthetic", "made artificially, not from natural materials"],
+      ["symptom", "a sign of a problem, not its cause"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Many garments [are compressed](compress) into bales and shipped abroad.",
+      "Global clothing production [has roughly doubled](roughly / double) over the past two decades.",
+      "Had such rules [been introduced](introduce) twenty years ago, the beaches might look different.",
+      "If brands [paid](pay) for their waste, they would produce less.",
+      "By the time the volunteers finished, they [had collected/'d collected](collect) tonnes of textiles.",
+      "Tonnes of textiles [have been removed](remove) by local volunteers.",
+      "Synthetic fibres can take [–](a / the / –) centuries to break down.",
+      "Kantamanto is one of [the](a / the / –) biggest second-hand markets in [the](a / the / –) world.",
+      "We're so used to [buying](buy) cheap clothes that we rarely think about it.",
+      "The longer you wear your clothes, the [less](little) waste you create."
+    ],
+    writing: "Write an opinion essay (150 to 200 words): 'Fashion brands, not customers, should pay to solve the problem of clothing waste.' Use evidence from the text and include at least one passive form and one third conditional."
+  },
+  {
+    id: "futurejobs-a1",
+    audio: "audio/uk/futurejobs-a1.mp3",
+    audioUS: "audio/us/futurejobs-a1.mp3",
+    title: "Jobs in the Future",
+    level: "A1",
+    topic: "Work & Future",
+    grammar: ["Present Simple", "Present Continuous", "There is / There are"],
+    intro: "It's the year 2045. Meet three people with brand-new jobs.",
+    text: `Imagine it's the year 2045. Robots and computers do a lot of jobs. They drive buses and work in shops. But people have new and exciting jobs too!
+
+Meet Sara. She is a drone traffic controller. There are thousands of drones in the sky over her city. They carry food and parcels. Sara watches them on big screens, and she stops crashes.
+
+This is Tom. He is a robot teacher. He doesn't teach children. He teaches robots! He shows them how to be kind and polite to people.
+
+And this is Ana. She is a farmer, but her farm isn't in the country. It's in a tall building in the city. There are vegetables on every floor.
+
+What job do you want in 2045?`,
+    questions: [
+      { q: "What year is it in the text?", options: ["*2045", "2025", "2054"] },
+      { q: "What do robots do in 2045?", options: ["*They drive buses and work in shops.", "They teach children.", "They grow vegetables."] },
+      { q: "What do the drones carry?", options: ["*Food and parcels", "People", "Robots"] },
+      { q: "Where does Sara watch the drones?", options: ["*On big screens", "From a plane", "From her window"] },
+      { q: "What does Sara stop?", options: ["*Crashes", "Buses", "Robots"] },
+      { q: "Who does Tom teach?", options: ["*Robots", "Children", "Farmers"] },
+      { q: "What does Tom teach them?", options: ["*To be kind and polite", "To drive buses", "To fly"] },
+      { q: "Where is Ana's farm?", options: ["*In a tall building in the city", "In the country", "On a boat"] }
+    ],
+    vocab: [
+      ["robot", "a machine that can do work like a person"],
+      ["drone", "a small flying machine with no pilot"],
+      ["parcel", "a box or package that you send"],
+      ["crash", "when two things hit each other"],
+      ["polite", "with good manners"],
+      ["floor", "one level of a building"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Robots [drive](drive) buses.",
+      "Sara [watches](watch) the drones on big screens.",
+      "She [stops](stop) crashes.",
+      "Tom [doesn't teach/does not teach](not teach) children.",
+      "[There are](there / be) vegetables on every floor.",
+      "Look! A drone [is flying/'s flying](fly) over our school.",
+      "Ana's farm [is](be) in a tall building."
+    ],
+    writing: "Write 4 to 6 sentences. What job do you want? Why? Can a robot do this job?"
+  },
+  {
+    id: "futurejobs-a2",
+    audio: "audio/uk/futurejobs-a2.mp3",
+    audioUS: "audio/us/futurejobs-a2.mp3",
+    title: "Jobs in the Future",
+    level: "A2",
+    topic: "Work & Future",
+    grammar: ["Present Simple", "Present Continuous", "Future", "Comparatives & Superlatives"],
+    intro: "AI is changing the world of work. Here are three new jobs that we invented.",
+    text: `Computers and robots are getting smarter every year. AI can already write texts, translate languages and make pictures. So what jobs are people going to do in the future? Nobody knows for sure, but here are some ideas.
+
+Some jobs are disappearing. In many supermarkets, you already pay at a machine, not at a checkout. Other jobs are changing. Doctors, for example, use AI to look at X-rays. But patients still want a real person to talk to.
+
+There are new jobs too. Here are three jobs that we invented.
+
+A memory keeper helps old people save their family stories. She records their voices, collects old photos and makes a digital family book.
+
+A digital detox coach helps people who spend too much time online. He takes groups into the mountains for a week with no phones.
+
+A robot vet repairs home robots when they break. People love their robots, so they get very sad when the robots stop working!
+
+AI is good at many things. But it isn't very good at kindness, new ideas or understanding people's feelings. So these skills are very important for your future.
+
+Which new job do you like best?`,
+    questions: [
+      { q: "What can AI already do?", options: ["*Write texts, translate and make pictures", "Cook dinner and clean the house", "Teach in every school"] },
+      { q: "Where do people pay at a machine?", options: ["*In many supermarkets", "At the doctor's", "In the mountains"] },
+      { q: "What do doctors use AI for?", options: ["*To look at X-rays", "To talk to patients", "To drive to work"] },
+      { q: "What do patients still want?", options: ["*A real person to talk to", "A robot doctor", "More machines"] },
+      { q: "Who invented the three new jobs?", options: ["*The writers of the text", "A famous company", "A robot"] },
+      { q: "What does a memory keeper make?", options: ["*A digital family book", "A new phone", "A film for the cinema"] },
+      { q: "What does a digital detox coach do?", options: ["*Takes people into the mountains with no phones", "Repairs phones", "Sells computers"] },
+      { q: "What does a robot vet do?", options: ["*Repairs home robots", "Looks after animals", "Builds new robots"] },
+      { q: "Why do people get sad when their robots break?", options: ["*They love their robots.", "Robots are very expensive.", "They can't cook."] },
+      { q: "What is AI NOT very good at?", options: ["*Understanding people's feelings", "Translating languages", "Making pictures"] }
+    ],
+    vocab: [
+      ["AI", "computer programs that can think a little like people"],
+      ["translate", "change words into a different language"],
+      ["disappear", "go away so that people can't see it any more"],
+      ["checkout", "the place in a shop where you pay"],
+      ["X-ray", "a photo of the inside of your body"],
+      ["invent", "make something new for the first time"],
+      ["record", "keep sounds or pictures to use later"],
+      ["skill", "something that you can do well"]
+    ],
+    gaps: [
+      "Robots [are getting/'re getting](get) smarter every year.",
+      "What jobs [are people going to do](people / do) in the future?",
+      "Doctors [use](use) AI to look at X-rays.",
+      "We [invented](invent) three new jobs.",
+      "A memory keeper [collects](collect) old photos.",
+      "AI [isn't/is not](not be) very good at kindness.",
+      "Kindness is [more important](important) than speed.",
+      "Last year, my grandma [told](tell) me lots of family stories.",
+      "Which job is [the best](good) for you?"
+    ],
+    writing: "Invent a new job for the future (50 to 80 words). What is it called? What does the person do every day? Why can't a robot do it?"
+  },
+  {
+    id: "futurejobs-b1",
+    audio: "audio/uk/futurejobs-b1.mp3",
+    audioUS: "audio/us/futurejobs-b1.mp3",
+    title: "Jobs in the Future",
+    level: "B1",
+    topic: "Work & Future",
+    grammar: ["Future", "Present Perfect", "Conditionals", "Passive"],
+    intro: "Will AI take your future job? What experts say, and some jobs that may soon exist.",
+    text: `Imagine waking up in 2040. Your breakfast has been delivered by drone, your car drives itself and an AI assistant has already planned your day. But what about your job? Will you even have one?
+
+Every big new technology has changed the world of work. When machines arrived in factories two hundred years ago, many workers lost their jobs, but completely new ones appeared, from train drivers to telephone operators. Most experts believe that AI will do the same, only much faster.
+
+According to the World Economic Forum's Future of Jobs Report 2025, around 92 million jobs could disappear worldwide by 2030, while about 170 million new ones may be created. Jobs that involve repeating the same tasks, such as entering data or working at a checkout, are most at risk. Other jobs won't disappear, but they will change. Teachers, doctors and lawyers are already using AI to save time on paperwork, so that they can spend more time with people.
+
+So which new jobs might appear? Here are a few ideas. Some already exist; others are our own guesses.
+
+An AI trainer teaches computer programs to give better, fairer answers. A drone traffic controller makes sure that thousands of delivery drones don't crash into each other above our cities. A digital detox coach helps people who can't put their phones down. And a climate adapter might help towns get ready for floods and heatwaves by planting trees and redesigning streets.
+
+What skills will you need? Interestingly, the most useful ones aren't technical. Employers say they will be looking for creative thinking, curiosity, flexibility and the ability to work well with others: things that machines still find hard.
+
+If you could design your dream job of the future, what would it be? Whatever you choose, remember that many of the jobs you'll do one day haven't been invented yet.`,
+    questions: [
+      { q: "What happened when machines arrived in factories?", options: ["*Some jobs were lost, but new ones appeared.", "Everybody lost their jobs.", "Nothing changed."] },
+      { q: "What do most experts think AI will do?", options: ["*Change work in a similar way, but faster", "Stop all work completely", "Have no effect on jobs"] },
+      { q: "How many new jobs may be created by 2030, according to the report?", options: ["*About 170 million", "About 92 million", "About 17 million"] },
+      { q: "Which jobs are most at risk?", options: ["*Jobs where people repeat the same tasks", "Jobs where people help others", "Creative jobs"] },
+      { q: "How are teachers and doctors using AI?", options: ["*To save time on paperwork", "To replace their students and patients", "To find new jobs"] },
+      { q: "What does an AI trainer do?", options: ["*Teaches computer programs to give better answers", "Trains people to use phones", "Repairs robots"] },
+      { q: "What does a drone traffic controller do?", options: ["*Stops delivery drones from crashing", "Delivers parcels", "Builds drones"] },
+      { q: "How might a climate adapter help towns?", options: ["*By planting trees and redesigning streets", "By selling air conditioners", "By moving towns to the mountains"] },
+      { q: "What kind of skills will employers look for?", options: ["*Skills that machines still find hard", "Mainly technical skills", "Only computer skills"] },
+      { q: "What does the writer say about the jobs you will do?", options: ["*Many of them don't exist yet.", "They are all well known today.", "They will all be done by robots."] }
+    ],
+    vocab: [
+      ["deliver", "take something to the place where it is needed"],
+      ["expert", "someone who knows a lot about a subject"],
+      ["at risk", "in danger"],
+      ["paperwork", "writing reports, filling in forms and similar work"],
+      ["fair", "treating everyone in an equal way"],
+      ["heatwave", "a period of very hot weather"],
+      ["employer", "a company or person that gives people jobs"],
+      ["flexibility", "being able to change easily"]
+    ],
+    gaps: [
+      "Your breakfast [has been delivered](deliver) by drone.",
+      "Every big new technology [has changed/'s changed](change) the world of work.",
+      "About 170 million new jobs may [be created](create) by 2030.",
+      "Some jobs won't disappear, but they [will change/'ll change](change).",
+      "If you [could](can) design your dream job, what would it be?",
+      "Many future jobs [haven't been invented/have not been invented](not invent) yet.",
+      "Teachers [are already using/'re already using](already use) AI.",
+      "If robots [do](do) the boring work, people will have more time.",
+      "Creative skills are [harder](hard) for machines than repeating tasks."
+    ],
+    writing: "Write a short article (100 to 130 words) for your school magazine: 'My job in 2040'. Describe the job, say what a normal day will be like and explain why AI can't do it."
+  },
+  {
+    id: "futurejobs-b2",
+    audio: "audio/uk/futurejobs-b2.mp3",
+    audioUS: "audio/us/futurejobs-b2.mp3",
+    title: "Jobs in the Future",
+    level: "B2",
+    topic: "Work & Future",
+    grammar: ["Future", "Passive", "Conditionals", "Past Simple"],
+    intro: "From knocker-uppers to deepfake detectives: what history tells us about work in the age of AI.",
+    text: `In the early twentieth century, a worker called a 'knocker-upper' walked the streets of British industrial towns before dawn, tapping on bedroom windows with a long stick to wake factory workers in time for their shifts. The job vanished once cheap alarm clocks became widespread. Lamplighters, ice cutters and telephone switchboard operators went the same way. Even the word 'computer' once referred to a person: in the 1950s and 60s, NASA employed teams of women, known as human computers, to carry out by hand the calculations that sent astronauts into space.
+
+History, then, suggests that technology rarely destroys work altogether; instead, it reshapes it. The question is whether artificial intelligence will follow the same pattern. Unlike earlier machines, which mostly replaced muscle, AI can perform tasks that were once thought to require a human brain: writing reports, translating, spotting illnesses on scans and even composing music. Some economists warn that millions of office jobs could be transformed within a decade, and that the change may be faster than anything we have seen before.
+
+Yet there are reasons for optimism. AI tends to automate tasks rather than entire jobs. A doctor who uses AI to spot problems in X-rays is not replaced; she is freed to spend more time with her patients. Meanwhile, entirely new careers are emerging, and many more will follow. Here are a few that may well appear on job sites by the time you leave university.
+
+Synthetic media detectives will investigate whether a viral video or voice recording is genuine or a deepfake. Memory architects will help families turn decades of photos, messages and recordings into interactive life stories. Rewilding managers will turn abandoned car parks and empty offices into green spaces full of wildlife. Human and AI team coaches will help people and machines work together fairly. And as more daily tasks are handled by machines, connection coaches may be needed to make sure that people still spend time with each other.
+
+What do these imaginary jobs have in common? They rely on qualities that AI still struggles with: judgement, empathy, creativity and the ability to earn people's trust. If you're wondering what to study, the safest bet may not be a particular subject but a mindset: being curious, adaptable and willing to keep learning long after you've left school. After all, the knocker-uppers who did best weren't those who clung to their sticks, but those who learned a new trade.`,
+    questions: [
+      { q: "Why did the job of knocker-upper disappear?", options: ["*Cheap alarm clocks became common.", "Factories closed at night.", "Workers moved to the countryside."] },
+      { q: "What lesson does the writer draw from the history of jobs?", options: ["*Technology usually changes work rather than ending it.", "Technology always destroys more jobs than it creates.", "Old jobs always come back."] },
+      { q: "What were NASA's 'human computers'?", options: ["*Women who did complex calculations by hand", "The first electronic computers", "Astronauts who trained on computers"] },
+      { q: "How is AI different from earlier machines?", options: ["*It can do tasks that seemed to need a human brain.", "It only does physical work.", "It is much cheaper than factory machines."] },
+      { q: "What does 'AI tends to automate tasks rather than entire jobs' mean?", options: ["*AI takes over parts of a job, not the whole job.", "AI does every job completely.", "AI can't do any useful work."] },
+      { q: "According to the text, how does AI help the doctor?", options: ["*She has more time for patients.", "She no longer needs to see patients.", "She earns less money."] },
+      { q: "What would a synthetic media detective do?", options: ["*Check whether videos and recordings are real", "Make films with AI", "Investigate crimes on the street"] },
+      { q: "What would a rewilding manager do?", options: ["*Turn empty buildings and car parks into green spaces", "Look after wild animals in zoos", "Manage a team of robots"] },
+      { q: "Why might connection coaches be needed?", options: ["*People may spend less time with each other.", "Phones will stop working.", "Machines will need friends."] },
+      { q: "What do the imaginary jobs have in common?", options: ["*They need human qualities that AI finds hard.", "They are all technical jobs.", "They are all very well paid."] },
+      { q: "What does the writer suggest is the 'safest bet'?", options: ["*Being curious and willing to keep learning", "Studying computer science", "Choosing a traditional job"] },
+      { q: "What is the point of the last sentence?", options: ["*People who adapt to change do better.", "Knocker-uppers were very successful.", "Old tools are still useful today."] }
+    ],
+    vocab: [
+      ["dawn", "the time of day when the sun comes up"],
+      ["shift", "a period of time when a group of people work"],
+      ["widespread", "common in many places or among many people"],
+      ["reshape", "change the form or structure of something"],
+      ["automate", "make a machine do something that people did before"],
+      ["emerge", "appear or start to exist"],
+      ["genuine", "real, not fake"],
+      ["empathy", "the ability to understand other people's feelings"],
+      ["mindset", "a way of thinking"],
+      ["cling to", "hold on tightly to something; refuse to give it up"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The job [vanished](vanish) once cheap alarm clocks became widespread.",
+      "These tasks [were once thought](once / think) to require a human brain.",
+      "Millions of office jobs could [be transformed](transform) within a decade.",
+      "By the time you leave university, many new jobs [will have appeared](appear).",
+      "If the knocker-uppers [hadn't learned/had not learned](not learn) new trades, they would have struggled.",
+      "More and more daily tasks [are being handled](handle) by machines.",
+      "Synthetic media detectives [will investigate/'ll investigate](investigate) whether videos are genuine.",
+      "[–](a / the / –) AI still struggles with [–](a / the / –) empathy.",
+      "Keep learning long after you [have left/'ve left](leave) school.",
+      "This change may be [faster](fast) than anything we have seen before."
+    ],
+    writing: "Write an essay (150 to 200 words): 'AI will create more jobs than it destroys.' Do you agree? Use ideas from the text and invent one new job of your own."
+  },
+  {
+    id: "halloween-a1",
+    audio: "audio/uk/halloween-a1.mp3",
+    audioUS: "audio/us/halloween-a1.mp3",
+    title: "Halloween",
+    level: "A1",
+    topic: "Celebrations & Culture",
+    grammar: ["Present Simple", "Present Continuous", "There is / There are"],
+    intro: "Costumes, pumpkins and a funny apple game. It's Halloween!",
+    text: `It's 31 October. Tonight is Halloween! Mia is ten, and she lives in Manchester, in England. She is wearing a black hat and a long black dress. She is a witch! Her brother Leo is a skeleton.
+
+There is a big orange pumpkin at the door. It has a scary face, and there is a candle inside it.
+
+At six o'clock, the children go out with their dad. They knock on doors and say, "Trick or treat!" People give them sweets. One old man gives them apples.
+
+At home, they play a game. There are apples in a bowl of water. You can't use your hands. You catch an apple with your teeth! Mia's face is all wet, but she is laughing.
+
+Happy Halloween!`,
+    questions: [
+      { q: "When is Halloween?", options: ["*On 31 October", "On 1 November", "On 24 December"] },
+      { q: "Where does Mia live?", options: ["*In Manchester", "In London", "In Prague"] },
+      { q: "What is Mia tonight?", options: ["*A witch", "A skeleton", "A cat"] },
+      { q: "What is Leo?", options: ["*A skeleton", "A witch", "A pumpkin"] },
+      { q: "What is inside the pumpkin?", options: ["*A candle", "Sweets", "An apple"] },
+      { q: "What do the children say at the doors?", options: ["*Trick or treat!", "Happy birthday!", "Good morning!"] },
+      { q: "What does the old man give them?", options: ["*Apples", "Sweets", "Money"] },
+      { q: "How do you catch an apple in the game?", options: ["*With your teeth", "With your hands", "With a spoon"] }
+    ],
+    vocab: [
+      ["witch", "a woman in stories who can do magic"],
+      ["skeleton", "all the bones of a body"],
+      ["pumpkin", "a big, round, orange vegetable"],
+      ["candle", "a stick of wax that gives light"],
+      ["scary", "making you afraid"],
+      ["knock", "hit a door with your hand so people know you are there"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Mia [is wearing/'s wearing](wear) a black hat.",
+      "[There is/There's](there / be) a big pumpkin at the door.",
+      "The children [go](go) out at six o'clock.",
+      "People [give](give) them sweets.",
+      "[There are](there / be) apples in a bowl of water.",
+      "You [can't use/cannot use](not can use) your hands.",
+      "Mia's face is wet, but she [is laughing/'s laughing](laugh)."
+    ],
+    writing: "Write 4 to 6 sentences. What do you want to be for Halloween? What do you do on 31 October?"
+  },
+  {
+    id: "halloween-a2",
+    audio: "audio/uk/halloween-a2.mp3",
+    audioUS: "audio/us/halloween-a2.mp3",
+    title: "Halloween",
+    level: "A2",
+    topic: "Celebrations & Culture",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Articles"],
+    intro: "Tereza from Brno has her first real Halloween in Ireland, where it all started.",
+    text: `Last October, Tereza from Brno spent a week with her cousin Aoife in Dublin, in Ireland. On 31 October, she had her first real Halloween.
+
+"Halloween started here in Ireland," Aoife told her. About two thousand years ago, people called the Celts had a festival at the end of summer. They believed that on this night, ghosts came back to visit. So people wore masks and made big fires.
+
+In the afternoon, the girls made a jack-o'-lantern. Today people use pumpkins, but in the past, Irish children used turnips. "Turnips are much harder to cut," said Aoife's grandma. "I know because I tried!"
+
+In the evening, Tereza dressed up as a vampire, and Aoife was a zombie. They went from house to house with Aoife's little brother. At every door, they said "Trick or treat!" and got sweets. After that, they watched fireworks in the park.
+
+At home in the Czech Republic, Tereza's family doesn't celebrate Halloween in the same way. On 2 November, they go to the cemetery. They light candles for family members who are not with them any more. It's a quiet day, but it's beautiful too.
+
+"Next year, I'm going to make a turnip lantern," says Tereza.`,
+    questions: [
+      { q: "Where did Tereza spend a week?", options: ["*In Dublin", "In Brno", "In London"] },
+      { q: "Where did Halloween start?", options: ["*In Ireland", "In America", "In the Czech Republic"] },
+      { q: "When did the Celts have their festival?", options: ["*At the end of summer", "In spring", "At Christmas"] },
+      { q: "What did the Celts believe?", options: ["*Ghosts came back on this night.", "Witches lived in the forest.", "Summer never ended."] },
+      { q: "What did Irish children use for lanterns in the past?", options: ["*Turnips", "Pumpkins", "Apples"] },
+      { q: "What does Aoife's grandma say about turnips?", options: ["*They are harder to cut.", "They are tastier.", "They are bigger."] },
+      { q: "What was Tereza for Halloween?", options: ["*A vampire", "A zombie", "A witch"] },
+      { q: "What did the girls do after 'trick or treat'?", options: ["*They watched fireworks.", "They went to bed.", "They made a lantern."] },
+      { q: "What does Tereza's family do on 2 November?", options: ["*They light candles at the cemetery.", "They eat a lot of sweets.", "They have a big party."] },
+      { q: "What is Tereza going to do next year?", options: ["*Make a turnip lantern", "Visit America", "Be a zombie"] }
+    ],
+    vocab: [
+      ["festival", "a special day or time when people celebrate"],
+      ["ghost", "a dead person that some people believe they can see"],
+      ["mask", "something you wear over your face"],
+      ["jack-o'-lantern", "a pumpkin with a face and a light inside"],
+      ["turnip", "a round white or purple vegetable"],
+      ["dress up as", "wear special clothes to look like someone else"],
+      ["cemetery", "a place where people put the bodies of dead people"],
+      ["quiet", "with very little noise"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Last October, Tereza [spent](spend) a week in Dublin.",
+      "The Celts [had](have) a festival at the end of summer.",
+      "People [wore](wear) masks and made big fires.",
+      "Turnips are much [harder](hard) to cut than pumpkins.",
+      "Tereza [dressed](dress) up as a vampire.",
+      "At every door, the children [got](get) sweets.",
+      "Tereza's family [doesn't celebrate/does not celebrate](not celebrate) Halloween in the same way.",
+      "Dublin is the capital of [–](a / the / –) Ireland.",
+      "Next year, I [am going to make/'m going to make](make) a turnip lantern."
+    ],
+    writing: "Write about an autumn festival in your country (50 to 80 words). When is it? What do people do? What did you do last year?"
+  },
+  {
+    id: "halloween-b1",
+    audio: "audio/uk/halloween-b1.mp3",
+    audioUS: "audio/us/halloween-b1.mp3",
+    title: "Halloween",
+    level: "B1",
+    topic: "Celebrations & Culture",
+    grammar: ["Past Simple", "Present Perfect", "Past Perfect", "Conditionals"],
+    intro: "From Celtic fires to carved turnips and American pumpkins: the long story of 31 October.",
+    text: `Every year on 31 October, millions of children around the world put on scary costumes and go out in the dark to collect sweets. But have you ever wondered where Halloween comes from? Its story is much older than you might think.
+
+About two thousand years ago, the Celts, who lived in what is now Ireland, Scotland and parts of France, celebrated a festival called Samhain. It marked the end of the harvest and the start of the dark, cold half of the year. The Celts believed that on this one night, the wall between the world of the living and the world of the dead became thin, and ghosts could walk the earth. To protect themselves, they lit huge fires and wore masks, so that the spirits wouldn't recognise them.
+
+Centuries later, the Christian church made 1 November All Saints' Day, also called All Hallows' Day. The evening before became All Hallows' Eve, which was later shortened to Halloween.
+
+In Ireland and Scotland, children went 'guising'. They dressed up and visited their neighbours, but they had to sing a song or tell a joke before they got any food. They also carved scary faces into turnips and put candles inside. When large numbers of Irish and Scottish people moved to America in the 19th century, they took these traditions with them. There, they discovered pumpkins, which were bigger and much easier to carve. By the 1950s, 'trick or treat' had become a normal part of American childhood.
+
+Thanks to films and TV, Halloween has now spread to many other countries, including the Czech Republic, where it is especially popular with young people. Not everyone is a fan, though. Some people say it has become just another way for shops to make money. Others prefer the quieter Czech tradition of Dušičky on 2 November, when families visit cemeteries and light candles for their relatives.
+
+If you could choose, which would you prefer: a spooky party or a calm evening of candlelight?`,
+    questions: [
+      { q: "Why did the Celts light fires and wear masks?", options: ["*To protect themselves from spirits", "To celebrate a wedding", "To keep warm at a party"] },
+      { q: "What did Samhain mark?", options: ["*The end of the harvest and the start of the dark half of the year", "The beginning of summer", "The new year in spring"] },
+      { q: "What did the Celts believe about that night?", options: ["*The dead could visit the world of the living.", "The sun would never come back.", "Children could do magic."] },
+      { q: "Where does the name 'Halloween' come from?", options: ["*All Hallows' Eve, the evening before All Saints' Day", "A Celtic word for ghost", "An American film"] },
+      { q: "What did children have to do when they went 'guising'?", options: ["*Perform something before they got food", "Pay some money", "Carve a pumpkin for their neighbours"] },
+      { q: "What did people carve before they used pumpkins?", options: ["*Turnips", "Apples", "Pieces of wood"] },
+      { q: "How did Halloween reach America?", options: ["*Irish and Scottish people took their traditions there.", "The church sent it there.", "It started in a film."] },
+      { q: "Why did pumpkins replace turnips?", options: ["*They were bigger and easier to carve.", "They were cheaper.", "Turnips were not allowed."] },
+      { q: "What do some people criticise about Halloween today?", options: ["*It's mainly a way for shops to make money.", "It's too short.", "It's only for adults."] },
+      { q: "What happens on Dušičky?", options: ["*Families light candles for their relatives at cemeteries.", "Children go trick or treating.", "People have spooky parties."] }
+    ],
+    vocab: [
+      ["costume", "clothes you wear to look like someone or something else"],
+      ["harvest", "the time when farmers collect their crops"],
+      ["protect", "keep someone safe from danger"],
+      ["recognise", "know who someone is when you see them"],
+      ["carve", "cut a shape into something"],
+      ["neighbour", "someone who lives near you"],
+      ["spread", "move to more and more places"],
+      ["spooky", "a little scary, often in a fun way"]
+    ],
+    gaps: [
+      "[Have you ever wondered](you / ever / wonder) where Halloween comes from?",
+      "The Celts [believed](believe) that ghosts could walk the earth.",
+      "They wore masks so that the spirits [wouldn't recognise/would not recognise](not recognise) them.",
+      "All Hallows' Eve [was shortened](shorten) to Halloween.",
+      "By the 1950s, trick or treat [had become/'d become](become) a normal part of childhood.",
+      "Halloween [has spread/'s spread](spread) to many other countries.",
+      "Pumpkins are much [easier](easy) to carve than turnips.",
+      "If you [could](can) choose, which would you prefer?",
+      "While we [were carving](carve) the pumpkin, the lights went out."
+    ],
+    writing: "Write a short article for your school magazine (100 to 130 words): 'Halloween or Dušičky?' Compare the two traditions and say which one you prefer and why."
+  },
+  {
+    id: "halloween-b2",
+    audio: "audio/uk/halloween-b2.mp3",
+    audioUS: "audio/us/halloween-b2.mp3",
+    title: "Halloween",
+    level: "B2",
+    topic: "Celebrations & Culture",
+    grammar: ["Present Perfect", "Past Perfect", "Conditionals", "Articles"],
+    intro: "Why do millions of people pay to be frightened? The science of 'safe fear'.",
+    text: `Every Halloween, people queue for hours, and often pay quite a lot of money, for the privilege of being chased through dark corridors by actors in blood-stained masks. Horror films top the cinema charts, and haunted house attractions draw millions of visitors. At first sight, this makes no sense. Fear evolved to keep us away from danger, so why on earth would anyone go looking for it?
+
+Part of the answer lies in what happens inside our bodies. When we sense a threat, a small almond-shaped area of the brain called the amygdala sounds the alarm, and within a fraction of a second, the body is flooded with adrenaline. Our heart races, our breathing speeds up and our muscles get ready to fight or run. Crucially, the thinking part of the brain catches up a moment later and checks whether the danger is real. When it realises that the 'zombie' is just a student earning some extra money, the fear turns into something closer to excitement, and we are left with a pleasant rush of relief.
+
+Researchers at the Recreational Fear Lab at Aarhus University in Denmark have spent years studying this effect, partly by wiring up visitors to a haunted house. They discovered that there is a 'sweet spot': if an experience isn't scary enough, it's boring, but if it's too frightening, people stop enjoying it. The most fun comes from being scared just enough.
+
+There may be benefits beyond the thrill. Some psychologists believe that safe fear works like a rehearsal, letting us practise staying calm under pressure. One study carried out during the coronavirus pandemic even suggested that fans of horror films had coped with the stress slightly better than other people, perhaps because they had had plenty of practice at facing their fears from the safety of the sofa.
+
+Being scared together also seems to bring people closer. Anyone who has screamed and then laughed with friends on a ghost train knows the feeling. The American sociologist Margee Kerr, who has studied visitors to haunted attractions, found that many of them left feeling more confident and in a better mood than when they had arrived.
+
+Of course, not everyone enjoys fear, and that's perfectly normal. Our sweet spot depends on personality, age and past experience. But if you find yourself hiding behind a cushion this Halloween, unable to look away from the screen, you can reassure yourself that your brain knows exactly what it's doing.`,
+    questions: [
+      { q: "Why does the writer say that the popularity of horror 'makes no sense' at first?", options: ["*Fear developed to help us avoid danger.", "Horror films are usually badly made.", "Haunted houses are too expensive."] },
+      { q: "According to Kerr's research, how did many visitors feel after a haunted attraction?", options: ["*More confident and in a better mood", "Exhausted and anxious", "Bored and disappointed"] },
+      { q: "What is the role of the amygdala?", options: ["*It detects danger and starts the body's reaction.", "It helps us remember films.", "It controls our breathing all the time."] },
+      { q: "What happens when the thinking part of the brain realises the danger isn't real?", options: ["*The fear changes into excitement and relief.", "The fear becomes stronger.", "We immediately fall asleep."] },
+      { q: "How did the Aarhus researchers study visitors?", options: ["*They connected them to equipment inside a haunted house.", "They interviewed them years later.", "They showed them photos in a lab."] },
+      { q: "What is the 'sweet spot'?", options: ["*A level of fear that is exciting but not too much", "The scariest part of a film", "A safe place to hide in a haunted house"] },
+      { q: "What does the word 'rehearsal' suggest about safe fear?", options: ["*It lets us practise staying calm.", "It is only for actors.", "It is always unpleasant."] },
+      { q: "What did the pandemic study suggest?", options: ["*Horror fans dealt with the stress a little better.", "Horror films caused more stress.", "Nobody watched horror films during the pandemic."] },
+      { q: "Why might horror fans have coped better?", options: ["*They were used to facing fear in a safe way.", "They stayed at home more.", "They didn't watch the news."] },
+      { q: "What does the writer say about screaming on a ghost train with friends?", options: ["*It can make people feel closer.", "It often ends friendships.", "It is only fun for children."] },
+      { q: "What decides each person's sweet spot?", options: ["*Personality, age and past experience", "The price of the ticket", "The time of year"] },
+      { q: "What is the main message of the last paragraph?", options: ["*Whether you enjoy fear or not, your reaction is natural.", "Everybody should watch horror films.", "Hiding behind a cushion is childish."] }
+    ],
+    vocab: [
+      ["queue", "wait in a line"],
+      ["privilege", "a special chance that not everyone gets"],
+      ["chase", "run after someone to catch them"],
+      ["threat", "something that could cause harm or danger"],
+      ["be flooded with", "suddenly be filled with a large amount of something"],
+      ["crucially", "in a way that is extremely important"],
+      ["relief", "the good feeling when something bad stops or doesn't happen"],
+      ["thrill", "a strong feeling of excitement"],
+      ["cope with", "deal successfully with a difficult situation"],
+      ["reassure", "make someone feel less worried"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Researchers [have spent/'ve spent](spend) years studying recreational fear.",
+      "If an experience [isn't/is not](not be) scary enough, it's boring.",
+      "If I [hadn't gone/had not gone](not go) to the haunted house, I [wouldn't have met/would not have met](not meet) my best friend.",
+      "By the time we got out, we [had been screaming/'d been screaming](scream) for twenty minutes.",
+      "The study, which [was carried out](carry out) during the pandemic, looked at horror fans.",
+      "Visitors left in a better mood than when they [had arrived/'d arrived](arrive).",
+      "If she [were/was](be) less nervous, she would enjoy horror films.",
+      "[The](a / the / –) amygdala is a small part of [the](a / the / –) brain.",
+      "I'm not used to [watching](watch) horror films alone.",
+      "The [more](much) frightened you are, the [greater](great) the relief afterwards."
+    ],
+    writing: "Write an opinion essay (150 to 200 words): 'Being scared can be good for you.' Use ideas from the text and include at least one third or mixed conditional."
+  },
+  {
+    id: "kpop-a1",
+    audio: "audio/uk/kpop-a1.mp3",
+    audioUS: "audio/us/kpop-a1.mp3",
+    title: "The K-pop Phenomenon",
+    level: "A1",
+    topic: "Music & Culture",
+    grammar: ["Present Simple", "Present Continuous", "There is / There are"],
+    intro: "Mina loves K-pop. What is it, and why do so many people love it?",
+    text: `Mina is twelve, and she lives in Ostrava. She loves K-pop! K-pop is pop music from South Korea.
+
+K-pop groups have four, five, seven or more singers. They sing, and they dance at the same time. Their dances are very difficult. Their clothes are colourful, and their music videos are amazing.
+
+Mina's favourite group has seven members. She knows all their songs, and she watches their videos every day. Right now, she is learning a new dance from a video. She is practising in her bedroom with her friend Ela.
+
+Mina is also learning Korean. She can say "annyeonghaseyo". It means "hello"!
+
+There are K-pop fans in every country in the world. Do you like K-pop?`,
+    questions: [
+      { q: "Where does Mina live?", options: ["*In Ostrava", "In Seoul", "In Prague"] },
+      { q: "Where is K-pop from?", options: ["*South Korea", "Japan", "China"] },
+      { q: "What do K-pop singers do at the same time?", options: ["*Sing and dance", "Sing and cook", "Dance and swim"] },
+      { q: "What are their clothes like?", options: ["*Colourful", "Black", "Old"] },
+      { q: "How many members are in Mina's favourite group?", options: ["*Seven", "Four", "Two"] },
+      { q: "What is Mina doing right now?", options: ["*Learning a new dance", "Singing at a concert", "Writing a song"] },
+      { q: "What language is Mina learning?", options: ["*Korean", "Japanese", "Spanish"] },
+      { q: "What does 'annyeonghaseyo' mean?", options: ["*Hello", "Goodbye", "Thank you"] }
+    ],
+    vocab: [
+      ["group", "a few people who sing or play music together"],
+      ["at the same time", "together, not one after the other"],
+      ["colourful", "with lots of bright colours"],
+      ["amazing", "very, very good"],
+      ["member", "a person in a group"],
+      ["fan", "a person who loves a singer, group or team"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Mina [loves](love) K-pop.",
+      "K-pop singers [dance](dance) and sing.",
+      "Mina [watches](watch) their videos every day.",
+      "Right now, she [is learning/'s learning](learn) a new dance.",
+      "Mina and Ela [are practising/'re practising](practise) in the bedroom.",
+      "[There are](there / be) K-pop fans in every country.",
+      "Mina [doesn't speak/does not speak](not speak) Korean very well yet."
+    ],
+    writing: "Write 4 to 6 sentences about your favourite music. What is it? Who is your favourite singer or group? Why do you like them?"
+  },
+  {
+    id: "kpop-a2",
+    audio: "audio/uk/kpop-a2.mp3",
+    audioUS: "audio/us/kpop-a2.mp3",
+    title: "The K-pop Phenomenon",
+    level: "A2",
+    topic: "Music & Culture",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives"],
+    intro: "From a small country to the top of the world's charts: the story of K-pop.",
+    text: `Thirty years ago, very few people outside Korea knew Korean songs. Today, K-pop is one of the most popular kinds of music in the world.
+
+K-pop started in South Korea in the 1990s. Music companies looked for talented teenagers. They trained them for years in singing, dancing and languages. Then they put them in groups. The groups made colourful music videos with amazing dances.
+
+In 2012, a funny song called "Gangnam Style" by the singer PSY became a big hit. It was the first video on YouTube with one billion views! Suddenly, people everywhere knew K-pop.
+
+Then came BTS. This boy band started in 2013. In 2018, they gave a speech at the United Nations in New York. They told young people, "Love yourself." In 2020, their song "Dynamite" was number one in the USA. They were the first Korean group with a number one song there.
+
+In 2025, the animated film "KPop Demon Hunters" was a huge hit on Netflix. It's about a K-pop girl group. Its songs went to the top of the charts too.
+
+Today, millions of fans learn Korean, eat Korean food and copy K-pop dances. My little sister watches K-pop dance videos every day. She can do the "Gangnam Style" dance better than me!`,
+    questions: [
+      { q: "When did K-pop start?", options: ["*In the 1990s", "In the 1960s", "In 2012"] },
+      { q: "What did music companies teach the teenagers?", options: ["*Singing, dancing and languages", "Maths and science", "Cooking"] },
+      { q: "What was special about 'Gangnam Style'?", options: ["*It was the first YouTube video with one billion views.", "It was the first Korean song.", "It was a sad song."] },
+      { q: "When did BTS start?", options: ["*In 2013", "In 2018", "In 2020"] },
+      { q: "Where did BTS give a speech?", options: ["*At the United Nations", "At a school in Seoul", "On Netflix"] },
+      { q: "What did BTS tell young people?", options: ["*Love yourself.", "Learn Korean.", "Dance every day."] },
+      { q: "What happened with 'Dynamite' in 2020?", options: ["*It was number one in the USA.", "It was a film.", "It was BTS's first song."] },
+      { q: "What is 'KPop Demon Hunters'?", options: ["*An animated film", "A boy band", "A dance school"] },
+      { q: "Which is NOT something fans do?", options: ["*Move to Korea", "Learn Korean", "Copy K-pop dances"] },
+      { q: "What can the writer's sister do?", options: ["*Do the 'Gangnam Style' dance", "Speak perfect Korean", "Sing with BTS"] }
+    ],
+    vocab: [
+      ["talented", "very good at something"],
+      ["train", "teach someone a skill over a long time"],
+      ["hit", "a very successful song or film"],
+      ["view", "one time that someone watches a video"],
+      ["band", "a music group"],
+      ["speech", "a talk to a group of people"],
+      ["charts", "lists of the most popular songs every week"],
+      ["copy", "do the same thing as someone else"]
+    ],
+    gaps: [
+      "K-pop [started](start) in the 1990s.",
+      "Music companies [trained](train) teenagers for years.",
+      "In 2012, \"Gangnam Style\" [became](become) a big hit.",
+      "In 2018, BTS [gave](give) a speech at the United Nations.",
+      "K-pop is one of [the most popular](popular) kinds of music in the world.",
+      "Millions of fans [learn](learn) Korean.",
+      "My sister [watches](watch) dance videos every day.",
+      "She can dance [better](good) than me.",
+      "Thirty years ago, people [didn't know/did not know](not know) Korean songs."
+    ],
+    writing: "Write about your favourite singer or band (50 to 80 words). Where are they from? When did they start? What is their best song? Why do you like them?"
+  },
+  {
+    id: "kpop-b1",
+    audio: "audio/uk/kpop-b1.mp3",
+    audioUS: "audio/us/kpop-b1.mp3",
+    title: "The K-pop Phenomenon",
+    level: "B1",
+    topic: "Music & Culture",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Past Simple"],
+    intro: "Years of training, perfect dances and a worldwide army of fans: how K-pop conquered the world.",
+    text: `If you had told someone in Europe in the 1990s that Korean pop songs would one day top the charts in London and Los Angeles, they would probably have laughed. Yet K-pop has become one of the most successful cultural exports of the twenty-first century.
+
+The secret lies partly in the way K-pop stars are made. Big entertainment companies hold auditions for talented children and teenagers, some as young as eleven or twelve. Those who are chosen become 'trainees'. For several years, often while they're still at school, they take daily lessons in singing, dancing, acting and foreign languages. Only a small number of trainees ever make their debut in a group. When they do, they've usually been preparing for years, which explains the extraordinary precision of their dance routines.
+
+The internet has also played a huge role. In 2012, PSY's 'Gangnam Style' became the first video on YouTube to be watched a billion times. A few years later, BTS used social media to talk directly to fans around the world, sharing behind-the-scenes videos and messages. Their fans, known as ARMY, have organised charity campaigns and translated lyrics into dozens of languages. In 2018, BTS were invited to speak at the United Nations, and in 2020, their song 'Dynamite' became the first by a Korean group to reach number one in the US charts.
+
+The 'Korean wave', as it's sometimes called, has spread far beyond music. Korean TV dramas, films, food and beauty products have become hugely popular, and Korean is now one of the fastest-growing languages on learning apps. In 2025, the animated film 'KPop Demon Hunters' became one of the most-watched films ever on Netflix.
+
+Not everything about the industry is glamorous, though. Trainees often work extremely long hours, and stars face pressure to look perfect and behave perfectly in public. Some have spoken openly about stress and exhaustion, and fans increasingly ask companies to treat young performers better.
+
+Whether you love it or not, K-pop has shown that global pop culture no longer has to come from the English-speaking world.`,
+    questions: [
+      { q: "How would people in the 1990s probably have reacted to the idea of K-pop's success?", options: ["*They would have laughed.", "They would have expected it.", "They would have been worried."] },
+      { q: "Who can take part in K-pop auditions?", options: ["*Talented children and teenagers", "Only adults", "Only Korean university students"] },
+      { q: "What do trainees learn?", options: ["*Singing, dancing, acting and languages", "Only singing", "Business and marketing"] },
+      { q: "Why are K-pop dance routines so precise?", options: ["*Performers have prepared for years.", "Computers control the dancers.", "The dances are very easy."] },
+      { q: "What record did 'Gangnam Style' set?", options: ["*The first YouTube video watched a billion times", "The best-selling album ever", "The longest music video"] },
+      { q: "How did BTS use social media?", options: ["*To talk directly to fans around the world", "To sell tickets only", "To advertise phones"] },
+      { q: "What have ARMY fans done?", options: ["*Organised charity campaigns and translated lyrics", "Started their own band", "Built a theatre"] },
+      { q: "What is the 'Korean wave'?", options: ["*The spread of Korean culture around the world", "A dance move", "A type of weather in Korea"] },
+      { q: "What problem in the industry does the text mention?", options: ["*Pressure, stress and long working hours", "Low ticket prices", "Too few fans"] },
+      { q: "What has K-pop shown, according to the writer?", options: ["*Global pop culture can come from outside the English-speaking world.", "Only Korean music is good.", "English songs are no longer popular."] }
+    ],
+    vocab: [
+      ["export", "a product sold to another country"],
+      ["audition", "a short performance to show if you are good enough for a role"],
+      ["trainee", "a person who is learning to do a job"],
+      ["debut", "the first public performance"],
+      ["precision", "being exact and accurate"],
+      ["behind-the-scenes", "showing what happens in private, not on stage"],
+      ["lyrics", "the words of a song"],
+      ["exhaustion", "the state of being extremely tired"]
+    ],
+    gaps: [
+      "K-pop [has become/'s become](become) one of the most successful cultural exports.",
+      "Those who [are chosen](choose) become trainees.",
+      "When they debut, they [have usually been preparing/'ve usually been preparing](usually / prepare) for years.",
+      "In 2018, BTS [were invited](invite) to speak at the United Nations.",
+      "If you [had told/'d told](tell) someone in the 1990s, they would have laughed.",
+      "If I [could](can) meet any K-pop star, I'd ask about their training.",
+      "Some stars [have spoken/'ve spoken](speak) openly about stress.",
+      "Korean is one of [the fastest-growing](fast-growing) languages on learning apps.",
+      "Only a [few](few / little) trainees ever make their debut."
+    ],
+    writing: "Write a review (100 to 130 words) of a song or music video you like. Describe it, say what makes it special and who you would recommend it to."
+  },
+  {
+    id: "kpop-b2",
+    audio: "audio/uk/kpop-b2.mp3",
+    audioUS: "audio/us/kpop-b2.mp3",
+    title: "The K-pop Phenomenon",
+    level: "B2",
+    topic: "Music & Culture",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Soft power, superfans and the price of perfection: the global rise of K-pop.",
+    text: `In the late 1990s, as South Korea recovered from a severe financial crisis, its government made a decision that would reshape global pop culture: it began to invest heavily in the creative industries. Music, television and film were seen not only as sources of income but as a form of 'soft power', a way of increasing a country's influence by making its culture attractive to the rest of the world. Few at the time could have predicted how spectacularly the strategy would pay off.
+
+K-pop's success rests on a highly organised system. Entertainment companies scout talented young people, sometimes barely into their teens, and put them through years of intensive training in singing, dancing, languages and media skills. Only a fraction of these trainees ever debut. Those who do are launched as carefully designed groups, each with distinct roles, a recognisable visual style and choreography rehearsed until it is flawless. The result is a product of remarkable consistency and polish.
+
+Technology did the rest. K-pop arrived just as YouTube and social media were dissolving the old barriers of geography and language. PSY's 'Gangnam Style' became, in 2012, the first video to pass a billion views, but it was BTS who demonstrated the industry's long-term potential. By sharing seemingly unfiltered glimpses of their lives and engaging directly with fans, they built an intensely loyal global following known as ARMY. Fans translate lyrics within hours of a release, organise mass streaming campaigns and raise money for charity in their idols' names. In 2020, 'Dynamite' became the first song by a Korean act to top the US Billboard Hot 100, and in 2025 the animated Netflix film 'KPop Demon Hunters' carried the genre's sound to an even wider audience.
+
+Yet the industry has faced growing criticism. Former trainees have described punishing schedules, strict diets and contracts that once lasted more than a decade. Performers are expected to maintain a flawless public image, and online abuse can be relentless. After many public debates, regulations have been tightened, and contracts are now limited in length. Many fans argue that had these protections been introduced earlier, much suffering might have been avoided.
+
+What K-pop ultimately reveals is that cultural influence no longer flows in only one direction. For most of the twentieth century, global pop culture was dominated by the United States and Britain. Today, a teenager in Brno may learn Korean phrases from a song, while a teenager in Seoul discovers Czech animation online. Whether that exchange is driven by art, business or national strategy, it has made the world's playlist a great deal more varied.`,
+    questions: [
+      { q: "What did the South Korean government decide in the late 1990s?", options: ["*To invest heavily in the creative industries", "To ban foreign music", "To close music companies"] },
+      { q: "What is 'soft power'?", options: ["*Influence gained by making a country's culture attractive", "Military strength", "Cheap electricity"] },
+      { q: "What does 'pay off' mean in the first paragraph?", options: ["*Be successful", "Cost a lot of money", "Be forgotten"] },
+      { q: "What happens to most trainees?", options: ["*They never debut.", "They all become stars.", "They become teachers."] },
+      { q: "What qualities does the writer say K-pop groups have?", options: ["*Consistency and polish", "Spontaneity and chaos", "Simplicity and silence"] },
+      { q: "How did technology help K-pop?", options: ["*It removed barriers of geography and language.", "It made music cheaper to record.", "It replaced the singers."] },
+      { q: "How did BTS build their following?", options: ["*By sharing their lives and engaging directly with fans", "By refusing interviews", "By singing only in English"] },
+      { q: "Which is NOT mentioned as something ARMY fans do?", options: ["*Write songs for BTS", "Translate lyrics", "Raise money for charity"] },
+      { q: "What criticism have former trainees made?", options: ["*Punishing schedules, strict diets and long contracts", "Not enough training", "Too much free time"] },
+      { q: "What has changed in the industry recently?", options: ["*Regulations have been tightened and contracts limited.", "Trainees no longer exist.", "All groups have been closed."] },
+      { q: "What does K-pop reveal about cultural influence?", options: ["*It no longer flows in only one direction.", "It only comes from the USA.", "It is controlled by governments."] },
+      { q: "What is the writer's final point?", options: ["*Global music has become more varied.", "K-pop will soon disappear.", "Business is more important than art."] }
+    ],
+    vocab: [
+      ["severe", "very serious or bad"],
+      ["scout", "look for talented people"],
+      ["intensive", "involving a lot of work in a short time"],
+      ["choreography", "the planned steps and movements of a dance"],
+      ["flawless", "perfect; without mistakes"],
+      ["polish", "a high quality that comes from a lot of work"],
+      ["dissolve", "make something disappear"],
+      ["glimpse", "a short look at something"],
+      ["relentless", "never stopping"],
+      ["tighten", "make rules stricter"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Music and film [were seen](see) as a form of soft power.",
+      "Few people [could have predicted](could / predict) how successful it would be.",
+      "Choreography is rehearsed until it [is](be) flawless.",
+      "Regulations [have been tightened](tighten) in recent years.",
+      "Had these protections been introduced earlier, much suffering [might have been avoided](might / avoid).",
+      "If performers [had](have) more free time, they might feel less stressed.",
+      "Fans translate lyrics within hours of [–](a / the / –) release.",
+      "[The](a / the / –) United States dominated [–](a / the / –) global pop culture for decades.",
+      "K-pop stars are used to [performing](perform) in front of huge crowds.",
+      "The more fans a group has, the [greater](great) the pressure on its members."
+    ],
+    writing: "Write an essay (150 to 200 words): 'The price of fame is too high for young performers.' Do you agree? Use ideas from the text and include at least one third or mixed conditional."
+  },
+  {
+    id: "learningstyles-a1",
+    audio: "audio/uk/learningstyles-a1.mp3",
+    audioUS: "audio/us/learningstyles-a1.mp3",
+    title: "Learning Styles",
+    level: "A1",
+    topic: "School & Learning",
+    grammar: ["Present Simple", "Comparatives & Superlatives"],
+    intro: "Who is the smartest? Maybe everybody!",
+    text: `Is your friend good at maths? Is your sister good at music? A scientist called Howard Gardner says that people are smart in different ways.
+
+Meet five friends. Ela loves words. She reads a lot of books, and she writes stories. Petr is good with numbers. He likes puzzles and computer games. Max is musical. He plays the guitar, and he sings all day. Lucy is good at sport. She learns new dances very fast. And Adam loves nature. He knows the names of all the birds in the park.
+
+Who is the smartest? All of them! They are smart in different ways.
+
+And you? Maybe you are good with people. Maybe you are good at drawing. Everyone is good at something!`,
+    questions: [
+      { q: "Who is Howard Gardner?", options: ["*A scientist", "A singer", "A teacher at Ela's school"] },
+      { q: "What does Howard Gardner say?", options: ["*People are smart in different ways.", "Only maths is important.", "Music is for everybody."] },
+      { q: "What does Ela love?", options: ["*Words", "Numbers", "Birds"] },
+      { q: "What does Petr like?", options: ["*Puzzles and computer games", "Dancing", "Singing"] },
+      { q: "What does Max play?", options: ["*The guitar", "Football", "The piano"] },
+      { q: "What does Lucy learn very fast?", options: ["*New dances", "New words", "New songs"] },
+      { q: "What does Adam know?", options: ["*The names of all the birds in the park", "All the songs on the radio", "Every country in the world"] },
+      { q: "Who is the smartest?", options: ["*All of them", "Petr", "Ela"] }
+    ],
+    vocab: [
+      ["smart", "clever; good at learning"],
+      ["scientist", "a person who studies the world and does experiments"],
+      ["puzzle", "a game where you must find the answer"],
+      ["musical", "good at music"],
+      ["fast", "quickly"],
+      ["nature", "plants, animals and the world outside"]
+    ],
+    gapBank: true,
+    gaps: [
+      "People [are](be) smart in different ways.",
+      "Ela [reads](read) a lot of books.",
+      "Petr [likes](like) puzzles.",
+      "Max [plays](play) the guitar.",
+      "Lucy [learns](learn) new dances very fast.",
+      "Adam [doesn't like/does not like](not like) maths, but he loves nature.",
+      "Who is [the smartest](smart)?"
+    ],
+    writing: "Write 4 to 6 sentences about you. What are you good at? What do you love? How are you smart?"
+  },
+  {
+    id: "learningstyles-a2",
+    audio: "audio/uk/learningstyles-a2.mp3",
+    audioUS: "audio/us/learningstyles-a2.mp3",
+    title: "Learning Styles",
+    level: "A2",
+    topic: "School & Learning",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives"],
+    intro: "Word smart, picture smart, nature smart: Howard Gardner's eight ways to be clever.",
+    text: `Are you smart? Many people think that a smart person is good at maths and languages. But in 1983, an American scientist called Howard Gardner had a new idea. He said that there are many ways to be smart. He called them 'multiple intelligences'.
+
+Gardner described eight kinds of intelligence.
+
+Word smart people like reading, writing and telling stories.
+Number smart people enjoy maths, puzzles and experiments.
+Picture smart people think in pictures. They are good at drawing and reading maps.
+Music smart people remember songs easily. They often play an instrument.
+Body smart people learn by moving. They are good at sport, dancing or making things.
+People smart people understand others, and they work well in teams.
+Self smart people know their own feelings well. They like quiet time to think.
+Nature smart people notice plants, animals and the weather.
+
+Most of us have a mix of all eight, but some are stronger than others.
+
+Gardner's idea changed lessons in some schools. Teachers started to use songs, games, pictures and group work. So more students had a chance to show their talents.
+
+Last week, our class did a quiz about it. I'm picture smart and nature smart. My best friend is music smart. Our teacher is people smart, of course!
+
+Which kinds are your strongest?`,
+    questions: [
+      { q: "What do many people think about smart people?", options: ["*They are good at maths and languages.", "They are good at sport.", "They are good at music."] },
+      { q: "When did Gardner have his new idea?", options: ["*In 1983", "In 1938", "Last week"] },
+      { q: "How many kinds of intelligence did Gardner describe?", options: ["*Eight", "Five", "Ten"] },
+      { q: "What do word smart people like?", options: ["*Reading, writing and telling stories", "Puzzles and experiments", "Plants and animals"] },
+      { q: "Who is good at reading maps?", options: ["*Picture smart people", "Music smart people", "Self smart people"] },
+      { q: "How do body smart people learn?", options: ["*By moving", "By listening to music", "By reading"] },
+      { q: "What do people smart people do well?", options: ["*Work in teams", "Play instruments", "Draw pictures"] },
+      { q: "What do self smart people like?", options: ["*Quiet time to think", "Big parties", "Loud music"] },
+      { q: "How did Gardner's idea change some schools?", options: ["*Teachers used songs, games, pictures and group work.", "Students stopped doing maths.", "Schools had longer lessons."] },
+      { q: "What kind of smart is the writer?", options: ["*Picture smart and nature smart", "Music smart", "People smart"] }
+    ],
+    vocab: [
+      ["intelligence", "the ability to learn and understand things"],
+      ["describe", "say what something is like"],
+      ["experiment", "a test that scientists do to learn something"],
+      ["instrument", "something you play to make music"],
+      ["notice", "see something and pay attention to it"],
+      ["mix", "a group of different things together"],
+      ["talent", "a natural ability to do something well"],
+      ["quiz", "a short test, often for fun"]
+    ],
+    gaps: [
+      "In 1983, Howard Gardner [had](have) a new idea.",
+      "He [said](say) that there are many ways to be smart.",
+      "Picture smart people [think](think) in pictures.",
+      "Music smart people [don't forget/do not forget](not forget) songs.",
+      "Some intelligences are [stronger](strong) than others.",
+      "Teachers [started](start) to use more songs and games.",
+      "Last week, our class [did](do) a quiz.",
+      "My best friend is [the most musical](musical) person in our class.",
+      "Look! Adam [is drawing/'s drawing](draw) a map of the park."
+    ],
+    writing: "Write about your two strongest kinds of intelligence (50 to 80 words). What do you do well? How do you like to learn new things?"
+  },
+  {
+    id: "learningstyles-b1",
+    audio: "audio/uk/learningstyles-b1.mp3",
+    audioUS: "audio/us/learningstyles-b1.mp3",
+    title: "Learning Styles",
+    level: "B1",
+    topic: "School & Learning",
+    grammar: ["Past Simple", "Present Perfect", "Conditionals", "Passive"],
+    intro: "Gardner's multiple intelligences, the popular idea of learning styles, and what really helps you learn.",
+    text: `Think about the cleverest person in your class. Who did you think of? Probably someone who gets top marks in maths or languages. But is that the only way to be intelligent?
+
+In 1983, the American psychologist Howard Gardner, a professor at Harvard University, published a book called Frames of Mind. In it, he argued that traditional IQ tests measure only a small part of what people can do. Instead of one general intelligence, he suggested that we all have several different ones. He first described seven and later added an eighth: linguistic (words), logical-mathematical (numbers and reasoning), spatial (pictures and space), musical, bodily (movement), interpersonal (understanding others), intrapersonal (understanding yourself) and naturalist (the natural world).
+
+Gardner's ideas were quickly taken up by teachers around the world. If students had different strengths, they reasoned, lessons should give them different ways in. A history topic, for example, could be explored through a story, a timeline, a song, a role-play or a class debate.
+
+Around the same time, another idea became popular: 'learning styles'. Many students have done quizzes that tell them whether they are visual, auditory or kinaesthetic learners, in other words, whether they learn best by seeing, hearing or doing. It's an attractive idea, but scientists have found very little evidence that teaching people in their 'favourite' style actually helps them learn more. Interestingly, Gardner himself has said that multiple intelligences and learning styles are not the same thing.
+
+So what can you take from all this? First, if you're not top of the class in maths, it doesn't mean you aren't clever. You might be brilliant at understanding people, building things or writing music. Second, don't limit yourself to one way of learning. Most topics are easier to remember if you combine methods: draw a diagram, explain it out loud and then test yourself.
+
+Which of Gardner's intelligences do you think are your strongest?`,
+    questions: [
+      { q: "Who does the writer think most people imagine as 'the cleverest person'?", options: ["*Someone with top marks in maths or languages", "The best footballer", "The most popular student"] },
+      { q: "What did Gardner say about traditional IQ tests?", options: ["*They measure only a small part of what people can do.", "They are the best way to measure intelligence.", "They are too difficult."] },
+      { q: "How many intelligences did Gardner describe at first?", options: ["*Seven", "Eight", "Three"] },
+      { q: "What does 'intrapersonal' intelligence mean?", options: ["*Understanding yourself", "Understanding other people", "Understanding nature"] },
+      { q: "How did teachers use Gardner's ideas?", options: ["*They offered different ways into a topic.", "They stopped teaching maths.", "They tested students' IQ."] },
+      { q: "What do learning-style quizzes tell students?", options: ["*Whether they learn best by seeing, hearing or doing", "Which job they should do", "How intelligent they are"] },
+      { q: "What have scientists found about learning styles?", options: ["*There is little evidence that they help.", "They are very effective.", "They work only for visual learners."] },
+      { q: "What has Gardner said about learning styles?", options: ["*They are different from multiple intelligences.", "They were his idea.", "They are the same as his theory."] },
+      { q: "What does the writer say about students who are not good at maths?", options: ["*They can still be very clever.", "They should study harder.", "They have low intelligence."] },
+      { q: "What learning advice does the writer give?", options: ["*Combine different methods.", "Use only your favourite style.", "Study only with pictures."] }
+    ],
+    vocab: [
+      ["psychologist", "a scientist who studies the mind and behaviour"],
+      ["argue", "give reasons why you think something is true"],
+      ["reasoning", "thinking about something in a logical way"],
+      ["take up", "start using an idea"],
+      ["visual", "connected with seeing"],
+      ["auditory", "connected with hearing"],
+      ["evidence", "facts that show something is true"],
+      ["limit", "stop something from growing or going further"]
+    ],
+    gaps: [
+      "In 1983, Gardner [published](publish) a book called Frames of Mind.",
+      "His ideas [were quickly taken up](quickly / take up) by teachers.",
+      "Many students [have done/'ve done](do) learning-style quizzes.",
+      "Scientists [have found/'ve found](find) very little evidence for learning styles.",
+      "If students have different strengths, lessons [should give](should / give) them different ways in.",
+      "If I [were/was](be) a teacher, I would use more music in lessons.",
+      "Most topics are [easier](easy) to remember if you combine methods.",
+      "While I [was drawing](draw) the diagram, I suddenly understood the topic.",
+      "There isn't [much](much / many) evidence that learning styles work."
+    ],
+    writing: "Write a short article (100 to 130 words) for your school website: 'How I learn best'. Describe two methods you use and say which of Gardner's intelligences you think are your strongest."
+  },
+  {
+    id: "learningstyles-b2",
+    audio: "audio/uk/learningstyles-b2.mp3",
+    audioUS: "audio/us/learningstyles-b2.mp3",
+    title: "Learning Styles",
+    level: "B2",
+    topic: "School & Learning",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Multiple intelligences or learning styles? Separating a powerful idea from a popular myth.",
+    text: `Few ideas in education have spread as quickly, or been as widely misunderstood, as Howard Gardner's theory of multiple intelligences. When the Harvard psychologist published Frames of Mind in 1983, he was challenging a narrow view of intelligence that had dominated psychology for decades: the notion that a single number, measured by an IQ test, could capture what a person is capable of. Gardner proposed instead that humans possess a range of relatively independent abilities, eventually listing eight of them, from linguistic and logical-mathematical to musical, interpersonal and naturalist intelligence.
+
+The theory struck a chord with teachers, many of whom had watched pupils who struggled with written tests come alive in the workshop, on the football pitch or in the school orchestra. Psychologists, on the other hand, have been more cautious. Critics point out that the intelligences are hard to measure separately, and that people who do well in one area often do well in others, which suggests some underlying general ability after all.
+
+Things became more complicated when Gardner's ideas got tangled up with a different concept: learning styles. According to this popular belief, each of us is either a visual, an auditory or a kinaesthetic learner, and we learn best when information is presented in 'our' style. Surveys have found that the vast majority of teachers in several countries believe this to be true. Yet when researchers have put it to the test, they have found almost no evidence that matching teaching to a student's preferred style improves learning. A major review published in 2008 concluded that the widespread use of learning-style tests in schools was simply not justified.
+
+Gardner himself has tried to set the record straight, insisting that an intelligence is not the same as a style. Being musically intelligent, for example, does not mean you should learn chemistry through songs. If anything, the research points the other way: the best method depends far more on the content than on the learner. Geography is best learned with maps, pronunciation by listening, and a forward roll by actually doing one.
+
+So should schools abandon Gardner's ideas? Not necessarily. The theory's lasting value may lie less in its scientific precision than in its message: that ability takes many forms, and that a student who is not top of the class in maths might be exceptional at understanding people, designing objects or composing music. Had that message never reached classrooms, many young people might not have discovered what they were good at. The trick is to celebrate different strengths without boxing anyone in.`,
+    questions: [
+      { q: "What view of intelligence was Gardner challenging?", options: ["*That one IQ number shows what a person can do", "That intelligence cannot be measured", "That music is more important than maths"] },
+      { q: "Why did the theory 'strike a chord' with teachers?", options: ["*They had seen weak test-takers succeed in other areas.", "It made their lessons shorter.", "It was supported by every psychologist."] },
+      { q: "Which criticism of the theory does the text mention?", options: ["*People good in one area are often good in others too.", "Gardner described too few intelligences.", "The theory is too old."] },
+      { q: "What does the belief in learning styles claim?", options: ["*People learn best when teaching matches their style.", "Everyone learns in the same way.", "Only visual learners can succeed."] },
+      { q: "What did the 2008 review conclude?", options: ["*Using learning-style tests in schools wasn't justified.", "Learning styles improve results a lot.", "More research was not necessary."] },
+      { q: "What do surveys show about teachers?", options: ["*Most believe in learning styles.", "Most have never heard of learning styles.", "Most reject Gardner's theory."] },
+      { q: "According to Gardner, what is the relationship between intelligences and styles?", options: ["*They are different things.", "They are the same thing.", "Styles are a type of intelligence."] },
+      { q: "What does the research suggest the best teaching method depends on?", options: ["*Mainly the content being learned", "Mainly the learner's style", "Mainly the teacher's personality"] },
+      { q: "Why does the writer mention a forward roll?", options: ["*Some skills are best learned by doing them.", "PE is the most important subject.", "Kinaesthetic learners are the best."] },
+      { q: "Where does the writer think the theory's lasting value lies?", options: ["*In its message that ability takes many forms", "In its scientific accuracy", "In its use of IQ tests"] },
+      { q: "What does 'boxing anyone in' mean in the last sentence?", options: ["*Limiting someone to one label", "Making someone do sport", "Giving someone a present"] },
+      { q: "What is the writer's overall attitude to Gardner's theory?", options: ["*Appreciative of its message but aware of its weaknesses", "Completely negative", "Completely uncritical"] }
+    ],
+    vocab: [
+      ["dominate", "be the most important or powerful"],
+      ["notion", "an idea or belief"],
+      ["possess", "have or own"],
+      ["strike a chord", "seem familiar or important to people"],
+      ["cautious", "careful to avoid problems or mistakes"],
+      ["underlying", "real but not immediately obvious"],
+      ["tangled up with", "mixed up with something in a confusing way"],
+      ["justified", "having a good reason"],
+      ["set the record straight", "correct a wrong idea that people have"],
+      ["precision", "being exact and accurate"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The notion of a single intelligence [had dominated/'d dominated](dominate) psychology for decades.",
+      "Information should [be presented](present) in the learner's preferred style, according to the myth.",
+      "Researchers [have found/'ve found](find) almost no evidence for learning styles.",
+      "Had that message never reached classrooms, many students [might not have discovered](might / not / discover) their talents.",
+      "If teachers [matched](match) lessons to the content, students would learn more.",
+      "Gardner's book [was published](publish) in 1983.",
+      "Being musically intelligent doesn't mean you should learn chemistry [through](by / through) songs.",
+      "[–](a / the / –) Geography is best learned with [–](a / the / –) maps.",
+      "Many teachers are used to [giving](give) learning-style quizzes.",
+      "The more methods you combine, the [better](good) you remember."
+    ],
+    writing: "Write an essay (150 to 200 words): 'Schools should test students to find out their learning style.' Do you agree? Use evidence from the text and include at least one third or mixed conditional."
+  },
+  {
+    id: "money-a1",
+    audio: "audio/uk/money-a1.mp3",
+    audioUS: "audio/us/money-a1.mp3",
+    title: "Can Money Buy Happiness?",
+    level: "A1",
+    topic: "Life & Goals",
+    grammar: ["Present Simple", "Past Simple", "Comparatives & Superlatives"],
+    intro: "Two friends, the same money, two different choices.",
+    text: `Ella and Max are friends. They are eleven. Last Saturday, their grandma gave them twenty euros each.
+
+Max went to a shop and bought a new phone case. It was cool. He was happy for one day. Then he forgot about it.
+
+Ella did something different. She bought two cinema tickets and some popcorn. She went to the cinema with her best friend. They laughed a lot. With the last two euros, she bought a small cake for her grandma.
+
+A week later, Ella still talks about the film. And she is still happy.
+
+Scientists say that things don't make us happy for a long time. But good times with friends and presents for other people make us happier.
+
+What do you do with your money?`,
+    questions: [
+      { q: "How old are Ella and Max?", options: ["*Eleven", "Twelve", "Twenty"] },
+      { q: "Who gave them money?", options: ["*Their grandma", "Their teacher", "Their mum"] },
+      { q: "How much money did they get each?", options: ["*Twenty euros", "Two euros", "Ten euros"] },
+      { q: "What did Max buy?", options: ["*A phone case", "Cinema tickets", "A cake"] },
+      { q: "How long was Max happy?", options: ["*One day", "One week", "One year"] },
+      { q: "Where did Ella go?", options: ["*To the cinema", "To a phone shop", "To school"] },
+      { q: "What did Ella buy for her grandma?", options: ["*A small cake", "Popcorn", "A phone case"] },
+      { q: "What makes us happier, according to scientists?", options: ["*Good times with friends and presents for others", "New things", "More money in the bank"] }
+    ],
+    vocab: [
+      ["each", "for every person"],
+      ["phone case", "a cover for your phone"],
+      ["cool", "very good; fashionable"],
+      ["forget", "not remember"],
+      ["ticket", "a piece of paper that lets you go into a cinema or travel"],
+      ["scientist", "a person who studies the world"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Their grandma [gave](give) them twenty euros.",
+      "Max [bought](buy) a phone case.",
+      "Ella [went](go) to the cinema.",
+      "They [laughed](laugh) a lot.",
+      "Ella still [talks](talk) about the film.",
+      "Things [don't make/do not make](not make) us happy for long.",
+      "Good times with friends make us [happier](happy)."
+    ],
+    writing: "Write 4 to 6 sentences. What did you buy last month? Did it make you happy? What makes you happy?"
+  },
+  {
+    id: "money-a2",
+    audio: "audio/uk/money-a2.mp3",
+    audioUS: "audio/us/money-a2.mp3",
+    title: "Can Money Buy Happiness?",
+    level: "A2",
+    topic: "Life & Goals",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Countability"],
+    intro: "Scientists gave people money and told them how to spend it. Here's what happened.",
+    text: `Does money make people happy? Scientists in Canada did an interesting experiment to find out.
+
+They gave people in the street an envelope with some money in it. Some people got five dollars, and some got twenty. Then the scientists told them how to spend it. Half of the people had to spend the money on themselves. They bought a coffee or a T-shirt, for example. The other half had to spend it on someone else. They bought presents for friends or gave money to charity.
+
+In the evening, the scientists called everyone and asked, "How happy are you today?" The people who spent the money on others were happier! And it didn't matter much if they had five dollars or twenty.
+
+Other studies show similar things. A new phone or new trainers make us happy, but only for a short time. Soon we get used to them, and we want something new. But experiences make us happy for longer. A trip, a concert or a day at the lake with friends are experiences. We remember them and talk about them for years.
+
+Of course, money is important. People need money for food, a home and a good life. But after that, more money doesn't always mean more happiness.
+
+What makes you happy?`,
+    questions: [
+      { q: "Where did the scientists do the experiment?", options: ["*In Canada", "In the USA", "In the Czech Republic"] },
+      { q: "What did the scientists give people?", options: ["*An envelope with money", "A coffee", "A T-shirt"] },
+      { q: "How much money did people get?", options: ["*Five or twenty dollars", "One hundred dollars", "Fifty dollars"] },
+      { q: "What did half of the people have to do?", options: ["*Spend the money on someone else", "Save the money", "Give it back"] },
+      { q: "When did the scientists call everyone?", options: ["*In the evening", "The next week", "In the morning"] },
+      { q: "Who was happier?", options: ["*People who spent money on others", "People who spent money on themselves", "People with twenty dollars"] },
+      { q: "Was the amount of money important?", options: ["*Not very much", "Yes, very important", "Only for children"] },
+      { q: "Why do new things make us happy for only a short time?", options: ["*We get used to them.", "They break quickly.", "They are expensive."] },
+      { q: "Which is an experience?", options: ["*A day at the lake with friends", "New trainers", "A new phone"] },
+      { q: "What does the writer say about money?", options: ["*We need it, but more isn't always better.", "It is not important at all.", "It always makes us happy."] }
+    ],
+    vocab: [
+      ["experiment", "a test to find out something new"],
+      ["envelope", "a paper cover for a letter"],
+      ["spend", "use money to buy things"],
+      ["charity", "an organisation that helps people in need"],
+      ["matter", "be important"],
+      ["get used to", "start to feel that something is normal"],
+      ["experience", "something that happens to you, like a trip or a concert"],
+      ["happiness", "the feeling of being happy"]
+    ],
+    gaps: [
+      "The scientists [did](do) an interesting experiment.",
+      "They [gave](give) people some money.",
+      "Some people [bought](buy) presents for friends.",
+      "The people who spent money on others [were](be) happier.",
+      "We soon [get](get) used to new things.",
+      "Experiences make us happy for [longer](long).",
+      "That trip was [the best](good) day of my life.",
+      "I don't have [much](much / many) money.",
+      "How [many](much / many) presents did you buy?"
+    ],
+    writing: "Imagine you have fifty euros (50 to 80 words). How do you spend it? Do you buy a thing, an experience or a present for someone? Why?"
+  },
+  {
+    id: "money-b1",
+    audio: "audio/uk/money-b1.mp3",
+    audioUS: "audio/us/money-b1.mp3",
+    title: "Can Money Buy Happiness?",
+    level: "B1",
+    topic: "Life & Goals",
+    grammar: ["Present Perfect", "Conditionals", "Past Simple", "Comparatives & Superlatives"],
+    intro: "Lottery winners, new trainers and five-dollar experiments: what science says about money and happiness.",
+    text: `If you won a million euros tomorrow, would you be happier? Most people say yes without thinking. But psychologists who have studied the question have found that the answer is more complicated.
+
+In a famous study from 1978, researchers interviewed people who had won large sums in the lottery and compared them with people who hadn't. A year or so later, the winners weren't much happier than anyone else. Even more surprisingly, they took less pleasure in everyday things, like chatting with friends or eating breakfast.
+
+The reason is something psychologists call 'hedonic adaptation'. We get used to good things very quickly. When you buy new trainers, you feel great for a few days. Then they simply become your trainers, and you start wanting the next thing.
+
+So is money useless for happiness? Not at all. Having enough money for food, a safe home and healthcare makes a huge difference, and research suggests that for most people, happiness continues to rise as income grows. But how you spend money may matter as much as how much you have.
+
+In one well-known experiment in Canada, researchers gave people envelopes containing either five or twenty dollars. Some were told to spend it on themselves, and others on someone else. By the evening, those who had spent it on others felt happier, whatever the amount.
+
+Other studies have shown that spending on experiences, such as a trip, a concert or a meal with friends, brings longer-lasting happiness than spending on things. Experiences are often shared with others, they become part of who we are, and we enjoy remembering them. Some researchers have also found that people who use money to buy time, for example by paying someone to do jobs they hate, report feeling more satisfied with life.
+
+So next time you have some money to spend, ask yourself: will this still make me happy in a month? If the answer is no, maybe a day out with friends is the better choice.`,
+    questions: [
+      { q: "What do most people believe about winning a lot of money?", options: ["*It would make them happier.", "It would make them sad.", "It would change nothing."] },
+      { q: "What did the 1978 study find about lottery winners?", options: ["*They weren't much happier than other people.", "They were much happier.", "They had all lost their money."] },
+      { q: "What else did the winners experience?", options: ["*Less pleasure in everyday things", "More pleasure in eating", "More friends"] },
+      { q: "What is 'hedonic adaptation'?", options: ["*Getting used to good things quickly", "Learning to save money", "Feeling sad after shopping"] },
+      { q: "What does research suggest about income and happiness?", options: ["*For most people, happiness rises as income grows.", "Income has no effect on happiness.", "Rich people are always unhappy."] },
+      { q: "What happened in the Canadian experiment?", options: ["*People who spent money on others felt happier.", "People who spent twenty dollars felt happier.", "Nobody felt happier."] },
+      { q: "Why do experiences bring longer-lasting happiness?", options: ["*They are shared, become part of us and we remember them.", "They are cheaper than things.", "They last for years."] },
+      { q: "What does 'buying time' mean in the text?", options: ["*Paying someone to do jobs you hate", "Buying a new watch", "Working more hours"] },
+      { q: "Which question does the writer suggest asking?", options: ["*Will this still make me happy in a month?", "Is this the cheapest option?", "Do my friends have this?"] },
+      { q: "What is the writer's main idea?", options: ["*How you spend money matters for happiness.", "Money is useless.", "You should never buy things."] }
+    ],
+    vocab: [
+      ["complicated", "not simple"],
+      ["sum", "an amount of money"],
+      ["lottery", "a game where people buy tickets and can win money"],
+      ["take pleasure in", "enjoy"],
+      ["adaptation", "the process of changing to fit a new situation"],
+      ["income", "money that you earn"],
+      ["long-lasting", "continuing for a long time"],
+      ["satisfied", "pleased because you have what you wanted"]
+    ],
+    gaps: [
+      "If you [won](win) a million euros, would you be happier?",
+      "Psychologists who [have studied/'ve studied](study) the question found it complicated.",
+      "The researchers interviewed people who [had won/'d won](win) the lottery.",
+      "Those who [had spent/'d spent](spend) money on others felt happier.",
+      "If you [spend](spend) money on experiences, you will remember them for years.",
+      "Experiences bring [longer-lasting](long-lasting) happiness than things.",
+      "I [have never won/'ve never won](never win) anything in my life.",
+      "If I [had](have) more free time, I would travel more.",
+      "We get used to new things very [quickly](quick)."
+    ],
+    writing: "Write a short article (100 to 130 words) for a teen magazine: 'How to be happy with your pocket money'. Use ideas from the text and give three tips."
+  },
+  {
+    id: "money-b2",
+    audio: "audio/uk/money-b2.mp3",
+    audioUS: "audio/us/money-b2.mp3",
+    title: "Can Money Buy Happiness?",
+    level: "B2",
+    topic: "Life & Goals",
+    grammar: ["Present Perfect", "Conditionals", "Passive", "Articles"],
+    intro: "Does happiness stop rising at a certain income? How two rival studies found common ground.",
+    text: `For years, one of the most quoted findings in the science of happiness was a precise figure: seventy-five thousand dollars. In 2010, the Nobel Prize-winning psychologist Daniel Kahneman and the economist Angus Deaton analysed hundreds of thousands of responses from American adults and concluded that, while people's overall satisfaction with life kept rising with income, their day-to-day emotional well-being levelled off at around that annual income. Beyond it, extra money seemed to buy little extra joy.
+
+The idea was immensely appealing. It suggested that once our basic needs were met, chasing a higher salary was largely pointless. Then, in 2021, a young researcher named Matthew Killingsworth challenged it. Using a smartphone app that asked tens of thousands of people how they felt at random moments of the day, he found no plateau at all: happiness continued to rise steadily with income, well beyond seventy-five thousand dollars.
+
+Rather than fighting it out in academic journals, the rivals did something unusual. Together with a third psychologist, Barbara Mellers, acting as a neutral referee, they reanalysed Killingsworth's data and published a joint paper in 2023. Their conclusion reconciled both positions. For most people, happiness does keep increasing with income. But for the least happy fifth of the population, it rises up to about a hundred thousand dollars and then stops, presumably because their unhappiness stems from problems, such as illness or loss, that money cannot fix.
+
+Other research has focused less on how much we earn than on how we spend it. Experiments have found that people who spend money on others report greater happiness than those who spend the same amount on themselves. Experiences tend to provide longer-lasting satisfaction than possessions, partly because they are shared and partly because they resist comparison: your holiday cannot easily be measured against your neighbour's in the way a car can. And there is growing evidence that using money to buy time, by paying to avoid tasks we hate, is linked with greater life satisfaction.
+
+Relative wealth matters too. Studies suggest that people often judge their income less by what it can buy than by how it compares with those around them, which may explain why rising national wealth does not always produce happier citizens.
+
+So can money buy happiness? Up to a point, and for most people, beyond it. But had Kahneman and Killingsworth simply dismissed each other's work, we might still believe in a magic number. Their collaboration offers a lesson of its own: sometimes the most satisfying answers come from people who are willing to admit they might be wrong.`,
+    questions: [
+      { q: "What did Kahneman and Deaton conclude in 2010?", options: ["*Day-to-day happiness levelled off at around $75,000.", "Money has no effect on happiness.", "Happiness keeps rising forever."] },
+      { q: "Why was the $75,000 idea so appealing?", options: ["*It suggested that chasing more money was pointless after a point.", "It was easy to earn that amount.", "It proved that rich people are unhappy."] },
+      { q: "How did Killingsworth collect his data?", options: ["*Through an app asking people how they felt at random moments", "By interviewing lottery winners", "By studying tax records"] },
+      { q: "What did Killingsworth find in 2021?", options: ["*Happiness kept rising with income.", "Happiness stopped at $75,000.", "Happiness fell as income rose."] },
+      { q: "What was unusual about how the rivals dealt with their disagreement?", options: ["*They worked together with a neutral referee.", "They took each other to court.", "They refused to discuss it."] },
+      { q: "What did the 2023 joint paper conclude about most people?", options: ["*Their happiness keeps increasing with income.", "Their happiness stops at $100,000.", "Their happiness depends only on health."] },
+      { q: "What happens for the least happy fifth of people?", options: ["*Happiness stops rising at about $100,000.", "Happiness never rises.", "Happiness rises without limit."] },
+      { q: "Why might money not help the least happy group beyond a point?", options: ["*Their unhappiness comes from problems money can't solve.", "They spend money badly.", "They don't earn enough."] },
+      { q: "Why do experiences 'resist comparison'?", options: ["*They are hard to measure against other people's.", "They are always more expensive.", "Nobody talks about them."] },
+      { q: "What does research say about 'buying time'?", options: ["*It is linked with greater life satisfaction.", "It makes people lazy.", "It has no effect."] },
+      { q: "Why might richer countries not always have happier citizens?", options: ["*People compare their income with others around them.", "Rich countries have worse weather.", "Money loses value over time."] },
+      { q: "What lesson does the writer draw from the collaboration?", options: ["*Good answers can come from admitting you might be wrong.", "Scientists should never work together.", "The magic number is still correct."] }
+    ],
+    vocab: [
+      ["level off", "stop rising and stay at the same level"],
+      ["appealing", "attractive and interesting"],
+      ["plateau", "a period when something stops increasing"],
+      ["rival", "a person competing with another"],
+      ["referee", "a neutral person who makes sure that something is fair"],
+      ["reconcile", "find a way for two different ideas to agree"],
+      ["stem from", "be caused by"],
+      ["possessions", "things that you own"],
+      ["relative", "compared with something else"],
+      ["dismiss", "decide that something is not worth considering"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "The figure of $75,000 [was quoted](quote) for years.",
+      "Researchers [have found/'ve found](find) that experiences bring more lasting joy.",
+      "Had the rivals dismissed each other's work, we [might still believe](might / still / believe) in a magic number.",
+      "If they [hadn't worked/had not worked](not work) together, the question would still be open.",
+      "The data [was reanalysed/were reanalysed](reanalyse) by all three researchers.",
+      "Once basic needs [are met](meet), extra money matters less, the theory said.",
+      "If I [had](have) a million euros, I'd give some of it away.",
+      "[–](a / the / –) Money can't fix every problem in [–](a / the / –) life.",
+      "People are used to [comparing](compare) themselves with their neighbours.",
+      "The richer people become, the [more](much) they tend to compare."
+    ],
+    writing: "Write an opinion essay (150 to 200 words): 'Money can buy happiness, but only if you spend it wisely.' Use evidence from the text and include at least one third or mixed conditional."
+  },
+  {
+    id: "uniforms-a1",
+    audio: "audio/uk/uniforms-a1.mp3",
+    audioUS: "audio/us/uniforms-a1.mp3",
+    title: "School Uniforms",
+    level: "A1",
+    topic: "School & Learning",
+    grammar: ["Present Simple", "Present Continuous", "Comparatives & Superlatives"],
+    intro: "Emma wears a uniform to school. Petr doesn't. Who is happier?",
+    text: `Emma is twelve, and she lives in Bristol, in England. Every morning, she puts on her school uniform: a white shirt, a blue jumper, a grey skirt and black shoes. All the students at her school wear the same clothes.
+
+Petr is twelve too, and he lives in Brno, in the Czech Republic. Czech schools don't have uniforms. Today, Petr is wearing jeans, a green hoodie and trainers.
+
+Emma likes her uniform. "It's easy," she says. "I don't think about clothes in the morning. And everybody looks the same, so it's fair."
+
+Petr likes his clothes better. "I can wear my favourite things," he says. "My clothes show who I am."
+
+What about you? Do you want a school uniform?`,
+    questions: [
+      { q: "Where does Emma live?", options: ["*In Bristol", "In Brno", "In London"] },
+      { q: "What colour is Emma's jumper?", options: ["*Blue", "Grey", "Green"] },
+      { q: "Who wears the same clothes at Emma's school?", options: ["*All the students", "Only the girls", "Only the teachers"] },
+      { q: "Do Czech schools have uniforms?", options: ["*No, they don't.", "Yes, they do.", "Only on Mondays."] },
+      { q: "What is Petr wearing today?", options: ["*Jeans, a green hoodie and trainers", "A white shirt and a grey skirt", "A blue jumper"] },
+      { q: "Why does Emma like her uniform?", options: ["*It's easy and fair.", "It's very cheap.", "Its colour is green."] },
+      { q: "Why does Petr like his clothes?", options: ["*He can wear his favourite things.", "They are new.", "His mum chooses them."] },
+      { q: "What do Petr's clothes show?", options: ["*Who he is", "His age", "His school"] }
+    ],
+    vocab: [
+      ["uniform", "special clothes that all people in a group wear"],
+      ["put on", "start to wear clothes"],
+      ["jumper", "a warm piece of clothing for the top of your body"],
+      ["hoodie", "a jumper with a hood for your head"],
+      ["the same", "not different"],
+      ["fair", "equal for everybody"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Emma [puts](put) on her uniform every morning.",
+      "All the students [wear](wear) the same clothes.",
+      "Czech schools [don't have/do not have](not have) uniforms.",
+      "Today, Petr [is wearing/'s wearing](wear) jeans.",
+      "Emma [likes](like) her uniform.",
+      "Petr likes his own clothes [better](good).",
+      "Look! The students [are walking/'re walking](walk) to school."
+    ],
+    writing: "Write 4 to 6 sentences. What do you wear to school? Do you want a uniform? Why or why not?"
+  },
+  {
+    id: "uniforms-a2",
+    audio: "audio/uk/uniforms-a2.mp3",
+    audioUS: "audio/us/uniforms-a2.mp3",
+    title: "School Uniforms",
+    level: "A2",
+    topic: "School & Learning",
+    grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Articles"],
+    intro: "Yellow socks, sailor collars and a class vote: school uniforms around the world.",
+    text: `In many countries, students wear school uniforms. In the UK, Ireland, Australia, Japan and India, most schools have one. In other countries, like the Czech Republic, Germany and France, students usually wear their own clothes.
+
+Uniforms are not new. Christ's Hospital, a school near London, opened in 1552. Its students still wear the same uniform today: a long blue coat, a white collar and bright yellow socks! A few years ago, the students voted about it. Most of them wanted to keep it.
+
+In Japan, some girls wear sailor uniforms with a big collar. A navy uniform was the idea for this style about a hundred years ago. In India, uniforms are often bright colours, and every school has its own colour.
+
+So are uniforms a good idea? Some people say yes. Everybody looks the same, so rich and poor students feel equal. Mornings are easier, and students feel part of a team. Other people say no. Uniforms can be expensive, and students can't show their own style.
+
+Last month, our English class had a debate about it. At the end, we voted. Twelve students wanted a uniform, and fourteen students didn't. But we all agreed on one thing: comfortable shoes are the most important!`,
+    questions: [
+      { q: "In which country do students usually NOT wear uniforms?", options: ["*Germany", "Japan", "Australia"] },
+      { q: "When did Christ's Hospital open?", options: ["*In 1552", "In 1952", "In 1855"] },
+      { q: "What colour are the socks at Christ's Hospital?", options: ["*Yellow", "Blue", "White"] },
+      { q: "What did the students at Christ's Hospital vote for?", options: ["*To keep the old uniform", "To stop wearing uniforms", "New red socks"] },
+      { q: "Where did the idea for Japanese sailor uniforms come from?", options: ["*A navy uniform", "A football team", "A film"] },
+      { q: "What is special about uniforms in India?", options: ["*They are often bright colours.", "They are always black.", "Students make them."] },
+      { q: "Why do some people think uniforms are fair?", options: ["*Rich and poor students look the same.", "They are free.", "Teachers wear them too."] },
+      { q: "What is one argument against uniforms?", options: ["*They can be expensive.", "They are too warm.", "They are too easy."] },
+      { q: "How many students in the writer's class wanted a uniform?", options: ["*Twelve", "Fourteen", "Twenty-six"] },
+      { q: "What did everybody agree on?", options: ["*Comfortable shoes are the most important.", "Uniforms are the best.", "Yellow socks are great."] }
+    ],
+    vocab: [
+      ["collar", "the part of a shirt or coat around your neck"],
+      ["bright", "strong and easy to see (about colours)"],
+      ["vote", "choose something by putting up your hand or writing on paper"],
+      ["sailor", "a person who works on a ship"],
+      ["navy", "the part of an army that works on ships"],
+      ["equal", "the same in value or importance"],
+      ["debate", "a discussion where people give different opinions"],
+      ["comfortable", "nice to wear; not hurting"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Christ's Hospital [opened](open) in 1552.",
+      "The students [voted](vote) to keep their uniform.",
+      "Students in [the](a / the / –) UK usually wear uniforms.",
+      "Students in [–](a / the / –) Germany usually wear their own clothes.",
+      "Uniforms can be [more expensive](expensive) than normal clothes.",
+      "Students [can't show/cannot show](not can show) their own style.",
+      "Last month, our class [had](have) a debate.",
+      "Fourteen students [didn't want/did not want](not want) a uniform.",
+      "Comfortable shoes are [the most important](important)!"
+    ],
+    writing: "Write about your perfect school clothes (50 to 80 words). Do you want a uniform? What colours? What clothes? Why?"
+  },
+  {
+    id: "uniforms-b1",
+    audio: "audio/uk/uniforms-b1.mp3",
+    audioUS: "audio/us/uniforms-b1.mp3",
+    title: "School Uniforms",
+    level: "B1",
+    topic: "School & Learning",
+    grammar: ["Present Perfect", "Conditionals", "Passive", "Comparatives & Superlatives"],
+    intro: "Do uniforms make schools fairer, or do they just make families poorer? Both sides of the debate.",
+    text: `Few school topics cause as many arguments as uniforms. In countries such as the UK, Japan and Australia, they're seen as completely normal. In others, including the Czech Republic, most students have never worn one. So which system is better?
+
+Supporters of uniforms usually start with fairness. If everyone wears the same clothes, they say, nobody can be judged for wearing cheap or unfashionable things, and pressure to follow expensive trends disappears, at least during the school day. Uniforms can also create a sense of belonging, the feeling of being part of a team. Many parents like them for practical reasons: there's no morning argument about what to wear, and it's easy to see who belongs on the school grounds.
+
+Opponents have strong arguments too. The first is cost. In England, families have often complained that uniforms with school logos, which can only be bought from one shop, are far more expensive than ordinary clothes. In 2021, a new law was passed to make uniforms more affordable. Critics also say that uniforms limit students' freedom to express their personality, and that teenagers learn more about responsibility if they're allowed to make their own choices.
+
+What about the claim that uniforms improve behaviour and grades? Surprisingly, research has found little evidence. One large American study, published in 2021, compared thousands of children in schools with and without uniforms and found no clear difference in behaviour or attendance. Some students in uniform schools actually reported a weaker sense of belonging.
+
+Some schools have found a middle way. Instead of a strict uniform, they have a simple dress code, for example plain colours and no offensive slogans. Others let students help design their own uniform, or allow trousers and skirts for everyone.
+
+If your school introduced a uniform tomorrow, how would you feel? And if you could design it yourself, what would it look like?`,
+    questions: [
+      { q: "How are uniforms seen in the UK and Japan?", options: ["*As completely normal", "As old-fashioned", "As a punishment"] },
+      { q: "What is the main argument of supporters?", options: ["*Uniforms make things fairer.", "Uniforms are cheaper.", "Uniforms look fashionable."] },
+      { q: "What is a 'sense of belonging'?", options: ["*The feeling of being part of a group", "The feeling of owning things", "The feeling of being tired"] },
+      { q: "Why do many parents like uniforms?", options: ["*There are no morning arguments about clothes.", "Children grow more slowly.", "They are always free."] },
+      { q: "Why are some uniforms in England expensive?", options: ["*Items with logos can only be bought from one shop.", "They are made of silk.", "They change every month."] },
+      { q: "What did the law of 2021 try to do?", options: ["*Make uniforms more affordable", "Ban uniforms", "Make all uniforms blue"] },
+      { q: "What do critics say uniforms limit?", options: ["*Students' freedom to express their personality", "Students' grades", "Students' sport"] },
+      { q: "What did the 2021 American study find?", options: ["*No clear difference in behaviour or attendance", "Much better behaviour with uniforms", "Much worse grades with uniforms"] },
+      { q: "What is a 'dress code'?", options: ["*Simple rules about what to wear", "A secret password", "A school uniform shop"] },
+      { q: "Which 'middle way' is NOT mentioned?", options: ["*Wearing uniforms only on Fridays", "A simple dress code", "Letting students design the uniform"] }
+    ],
+    vocab: [
+      ["judge", "form an opinion about someone, often unfairly"],
+      ["unfashionable", "not popular or modern"],
+      ["trend", "a new fashion or style that many people follow"],
+      ["sense of belonging", "the feeling of being part of a group"],
+      ["affordable", "not too expensive"],
+      ["express", "show what you think or feel"],
+      ["attendance", "how often students go to school"],
+      ["offensive", "rude or likely to upset people"]
+    ],
+    gaps: [
+      "Most Czech students [have never worn/'ve never worn](never wear) a uniform.",
+      "In the UK, uniforms [are seen](see) as normal.",
+      "In 2021, a new law [was passed](pass).",
+      "If everyone [wears](wear) the same clothes, nobody can be judged.",
+      "If my school [introduced](introduce) a uniform, I would be unhappy.",
+      "If I [could](can) design my uniform, I would choose dark green.",
+      "Uniforms with logos are far [more expensive](expensive) than ordinary clothes.",
+      "Some schools [have found/'ve found](find) a middle way.",
+      "There is [little](little / few) evidence that uniforms improve grades."
+    ],
+    writing: "Write a for-and-against essay (100 to 130 words): 'Should Czech schools introduce uniforms?' Give two arguments for, two against and your own opinion."
+  },
+  {
+    id: "uniforms-b2",
+    audio: "audio/uk/uniforms-b2.mp3",
+    audioUS: "audio/us/uniforms-b2.mp3",
+    title: "School Uniforms",
+    level: "B2",
+    topic: "School & Learning",
+    grammar: ["Passive", "Present Perfect", "Conditionals", "Articles"],
+    intro: "Equality, identity and the price of a blazer: what the evidence says about uniforms.",
+    text: `At Christ's Hospital, a boarding school in the south of England, pupils still wear essentially the same outfit as they did in the sixteenth century: a long blue coat, knee breeches and bright yellow socks. When students were asked a few years ago whether they wanted to keep it, an overwhelming majority voted yes. It is an extreme example, but it illustrates something important: uniforms are rarely just about clothes. They are bound up with tradition, identity and ideas about what school is for.
+
+The case in favour rests largely on equality. In a uniform, the argument goes, the child whose family can afford designer trainers and the child whose family cannot are indistinguishable, which protects the latter from teasing and relieves everyone of the pressure to keep up with fashion. Head teachers also argue that uniforms set a purposeful tone, signalling that school is a place of work, much as a suit might in an office.
+
+Yet the evidence that uniforms actually change behaviour or results is surprisingly thin. A large study published in 2021, which followed thousands of American pupils, found no significant effect on behaviour, attendance or a range of social skills. If anything, pupils in uniform schools reported a slightly weaker sense of belonging. Researchers have suggested that any improvement seen after a school introduces a uniform is often the result of other changes introduced at the same time, such as new leadership or stricter rules.
+
+Cost has become a particularly heated issue in Britain. Uniforms carrying a school logo, which can typically be bought from only one supplier, have been criticised for pushing up prices, and charities have warned that the expense places a real burden on low-income families. In response, legislation was passed in 2021 requiring schools in England to keep uniforms affordable, and limits on the number of branded items have since been introduced. Ironically, a measure designed to hide inequality had in some cases made it worse.
+
+Meanwhile, debates about gender have prompted many schools to rethink rules that once required girls to wear skirts. Increasingly, uniform policies allow all pupils to choose between trousers and skirts, a change that would have been unthinkable a generation ago.
+
+Perhaps the most sensible conclusion is that uniforms are neither the miracle their supporters claim nor the oppression their critics fear. What matters more is how a school treats its students. Had schools spent as much energy on building genuine belonging as on regulating the length of skirts, the debate might never have become so heated.`,
+    questions: [
+      { q: "What does the example of Christ's Hospital illustrate?", options: ["*Uniforms are connected with tradition and identity.", "Uniforms are always unpopular.", "Old uniforms are cheaper."] },
+      { q: "According to supporters, how do uniforms protect poorer pupils?", options: ["*Nobody can see who has expensive clothes.", "They receive free trainers.", "They get better grades."] },
+      { q: "Why do head teachers compare uniforms to office suits?", options: ["*Both signal a serious place of work.", "Both are expensive.", "Both are uncomfortable."] },
+      { q: "How does the writer describe the evidence for uniforms improving behaviour?", options: ["*Surprisingly weak", "Very strong", "Completely unknown"] },
+      { q: "What did the 2021 study find about belonging?", options: ["*Pupils in uniform schools felt slightly less belonging.", "Uniforms greatly increased belonging.", "Belonging was not studied."] },
+      { q: "Why might schools seem to improve after introducing uniforms?", options: ["*Other changes are often made at the same time.", "Uniforms make students cleverer.", "Teachers give higher marks."] },
+      { q: "Why have logo uniforms been criticised in Britain?", options: ["*They push up prices because there is only one supplier.", "The logos are offensive.", "They wear out quickly."] },
+      { q: "What did the 2021 legislation require?", options: ["*Schools must keep uniforms affordable.", "All schools must have uniforms.", "Uniforms must be blue."] },
+      { q: "What is 'ironic' about expensive uniforms?", options: ["*A measure meant to hide inequality sometimes increased it.", "Rich families prefer cheap uniforms.", "Uniforms were invented by fashion designers."] },
+      { q: "How have uniform rules changed regarding gender?", options: ["*All pupils can increasingly choose trousers or skirts.", "Girls must now wear trousers.", "Boys must now wear skirts."] },
+      { q: "What is the writer's overall conclusion?", options: ["*How a school treats students matters more than uniforms.", "Uniforms should be banned.", "Every school needs a uniform."] },
+      { q: "What does the writer suggest in the final sentence?", options: ["*Schools have focused on the wrong things.", "Skirts should be longer.", "The debate is not important."] }
+    ],
+    vocab: [
+      ["boarding school", "a school where students live during term"],
+      ["overwhelming", "very large; much more than others"],
+      ["be bound up with", "be closely connected with"],
+      ["indistinguishable", "impossible to tell apart"],
+      ["tease", "laugh at someone in an unkind way"],
+      ["purposeful", "showing a clear aim; serious"],
+      ["supplier", "a company that provides goods"],
+      ["burden", "something difficult or worrying that you have to deal with"],
+      ["legislation", "a law or group of laws"],
+      ["oppression", "cruel and unfair control over people"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "When students [were asked](ask) whether they wanted to keep it, most voted yes.",
+      "Logo uniforms [have been criticised](criticise) for pushing up prices.",
+      "Legislation [was passed](pass) in 2021.",
+      "Limits on branded items [have since been introduced](since / introduce).",
+      "A measure designed to hide inequality [had made/'d made](make) it worse in some cases.",
+      "Had schools focused on belonging, the debate [might never have become](might / never / become) so heated.",
+      "If pupils [could](can) choose, many would wear trousers.",
+      "[–](a / the / –) Uniforms are rarely just about [–](a / the / –) clothes.",
+      "Pupils at Christ's Hospital are used to [wearing](wear) yellow socks.",
+      "The [more](much) expensive the uniform, the bigger the burden on families."
+    ],
+    writing: "Write an opinion essay (150 to 200 words): 'School uniforms do more harm than good.' Use evidence from the text and include at least one passive form and one third conditional."
+  },
+  {
+    id: "unusualjobs-a1",
+    audio: "audio/uk/unusualjobs-a1.mp3",
+    audioUS: "audio/us/unusualjobs-a1.mp3",
+    title: "Unusual Jobs",
+    level: "A1",
+    topic: "Work & Future",
+    grammar: ["Present Simple", "There is / There are"],
+    intro: "Meet three people with very strange jobs.",
+    text: `Do you want a fun job? Meet three people with very unusual jobs.
+
+Freddie lives in London. He waits in queues for other people! People pay him, and he waits for concert tickets or new trainers. Sometimes he waits for ten hours. He takes a chair, a book and a warm coat.
+
+Rosa is an ice cream taster in the USA. Every day, she tastes new ice creams. She uses a gold spoon, because a gold spoon doesn't change the taste. She doesn't eat all the ice cream. She tastes it, and then she spits it out!
+
+Ken builds big models with Lego bricks. He works at a Lego park in England. His models are houses, ships and animals. One model has two hundred thousand bricks!
+
+Which job do you like?`,
+    questions: [
+      { q: "Where does Freddie live?", options: ["*In London", "In the USA", "In Japan"] },
+      { q: "What does Freddie do?", options: ["*He waits in queues for other people.", "He sells tickets.", "He makes trainers."] },
+      { q: "What does Freddie take with him?", options: ["*A chair, a book and a warm coat", "A bed and a TV", "Ice cream"] },
+      { q: "What is Rosa's job?", options: ["*Ice cream taster", "Cook", "Teacher"] },
+      { q: "What kind of spoon does Rosa use?", options: ["*A gold spoon", "A plastic spoon", "A big spoon"] },
+      { q: "Does Rosa eat all the ice cream?", options: ["*No, she spits it out.", "Yes, every day.", "Yes, but only on Fridays."] },
+      { q: "What does Ken build?", options: ["*Models with Lego bricks", "Real houses", "Ships for the sea"] },
+      { q: "How many bricks has one of Ken's models got?", options: ["*Two hundred thousand", "Two hundred", "Two thousand"] }
+    ],
+    vocab: [
+      ["unusual", "different and strange"],
+      ["queue", "a line of people who are waiting"],
+      ["trainers", "sports shoes"],
+      ["taste", "try food to see what it is like"],
+      ["spit out", "push food out of your mouth"],
+      ["brick", "a small block for building"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Freddie [lives](live) in London.",
+      "People [pay](pay) him to wait.",
+      "Rosa [tastes](taste) new ice creams every day.",
+      "She [doesn't eat/does not eat](not eat) all the ice cream.",
+      "Ken [works](work) at a Lego park.",
+      "[There are](there / be) two hundred thousand bricks in one model.",
+      "I [can't wait/cannot wait](not can wait) for ten hours!"
+    ],
+    writing: "Write 4 to 6 sentences about a job you like. What does the person do every day? Why do you like it?"
+  },
+  {
+    id: "unusualjobs-a2",
+    audio: "audio/uk/unusualjobs-a2.mp3",
+    audioUS: "audio/us/unusualjobs-a2.mp3",
+    title: "Unusual Jobs",
+    level: "A2",
+    topic: "Work & Future",
+    grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
+    intro: "A day with a golf ball diver, and a few more jobs you never knew about.",
+    text: `Last summer, I spent a day with Jake. Jake is a golf ball diver in Florida, in the USA.
+
+Golf players often hit their balls into lakes. They don't go in and get them. But Jake does! He puts on his diving clothes and goes into the dark water. He can't see anything, so he finds the balls with his hands. On a good day, he finds about three thousand balls. Then he cleans them and sells them again.
+
+"It isn't an easy job," Jake told me. "The water is cold and dirty. And in Florida, there are sometimes alligators in the lakes!"
+
+Was he scared? "Sometimes," he laughed. "But I love my job. Every day is different, and I'm my own boss."
+
+There are many other unusual jobs. In Tokyo, train pushers help people get into very full trains in the morning. In China, panda nannies look after baby pandas. They feed them, play with them and clean their homes. And some holiday companies pay people to test water slides. They go down the slides all day and write reports!
+
+Right now, I'm writing a report too. It's about my day with Jake. My hands are still cold!
+
+Which job is the best for you?`,
+    questions: [
+      { q: "Where does Jake work?", options: ["*In Florida", "In Tokyo", "In China"] },
+      { q: "What does Jake look for?", options: ["*Golf balls", "Fish", "Old coins"] },
+      { q: "How does Jake find the balls?", options: ["*With his hands", "With his eyes", "With a dog"] },
+      { q: "How many balls does he find on a good day?", options: ["*About three thousand", "About three hundred", "About thirty"] },
+      { q: "What does Jake do with the balls?", options: ["*He cleans them and sells them.", "He throws them away.", "He gives them to children."] },
+      { q: "Which is NOT a problem in Jake's job?", options: ["*The water is too hot.", "The water is cold.", "There are sometimes alligators."] },
+      { q: "Why does Jake love his job?", options: ["*Every day is different and he's his own boss.", "It's very easy.", "He works with his friends."] },
+      { q: "What do train pushers do?", options: ["*They help people get into full trains.", "They drive trains.", "They clean trains."] },
+      { q: "What do panda nannies do?", options: ["*They look after baby pandas.", "They sell toy pandas.", "They take photos for tourists."] },
+      { q: "What is the writer doing right now?", options: ["*Writing a report", "Diving in a lake", "Testing a water slide"] }
+    ],
+    vocab: [
+      ["diver", "a person who swims under water"],
+      ["lake", "a big area of water with land all around it"],
+      ["alligator", "a big animal like a crocodile"],
+      ["scared", "afraid"],
+      ["boss", "the person who tells you what to do at work"],
+      ["nanny", "a person who looks after children"],
+      ["feed", "give food to"],
+      ["report", "a text that tells people about something"]
+    ],
+    gaps: [
+      "Last summer, I [spent](spend) a day with Jake.",
+      "Jake [puts](put) on his diving clothes.",
+      "He [can't see/cannot see](not can see) anything in the water.",
+      "\"It [isn't/is not](not be) an easy job,\" Jake told me.",
+      "Jake [laughed](laugh) at my question.",
+      "Right now, I [am writing/'m writing](write) a report.",
+      "The water in the lake is [colder](cold) than the sea.",
+      "Which job is [the most interesting](interesting)?",
+      "Panda nannies [play](play) with the baby pandas."
+    ],
+    writing: "Write about an unusual job you know about (50 to 80 words). What does the person do? Is it easy or difficult? Do you want this job?"
+  },
+  {
+    id: "unusualjobs-b1",
+    audio: "audio/uk/unusualjobs-b1.mp3",
+    audioUS: "audio/us/unusualjobs-b1.mp3",
+    title: "Unusual Jobs",
+    level: "B1",
+    topic: "Work & Future",
+    grammar: ["Present Perfect", "Past Simple", "Conditionals", "Countability"],
+    intro: "Snake milkers, pet food tasters and panda nannies: would you do any of these jobs?",
+    text: `When you were little, what did you want to be? A doctor, a footballer, a vet? It's unlikely that anyone said 'a snake milker' or 'a professional queuer'. Yet these are real jobs, and the people who do them often love their work.
+
+In London, for example, a few people earn money by standing in queues for others. Customers pay them to wait for concert tickets, limited-edition trainers or a table at a popular restaurant. Some professional queuers have earned around twenty pounds an hour, and they have learned to bring a folding chair, snacks and plenty of patience.
+
+Some unusual jobs are more serious than they sound. Snake milkers carefully hold venomous snakes and collect their venom, which is then used to make medicine for people who have been bitten. It's dangerous work, and many snake milkers have been bitten themselves at least once.
+
+Other jobs need an excellent sense of taste or smell. Pet food tasters check that dog and cat food has the right smell and texture, although they usually spit it out rather than swallow it. Ice cream tasters protect their tongues so carefully that one American taster's taste buds were insured for a million dollars.
+
+Then there are the dream jobs. In 2014, a panda centre in China advertised for 'panda nannies' to look after the animals for a year: feeding them, playing with them and taking photos for the public. Thousands of people applied. Similarly, some hotels and mattress companies have paid people to test beds by sleeping in them.
+
+So what do all these workers have in common? Most of them didn't plan their careers. They noticed an opportunity, tried something new and discovered that they were good at it.
+
+If you had the chance, which of these jobs would you choose? And which would you never do, even if someone offered you a fortune?`,
+    questions: [
+      { q: "Why does the writer mention doctors, footballers and vets?", options: ["*They are typical jobs children dream of.", "They are unusual jobs.", "They are badly paid."] },
+      { q: "What do professional queuers do?", options: ["*They wait in queues for other people.", "They organise concerts.", "They work in restaurants."] },
+      { q: "What have queuers learned to bring?", options: ["*A folding chair, snacks and patience", "A tent and a sleeping bag", "Tickets and money"] },
+      { q: "Why is snake venom collected?", options: ["*To make medicine for people who have been bitten", "To sell to zoos", "To feed other snakes"] },
+      { q: "What is true about many snake milkers?", options: ["*They have been bitten at least once.", "They are afraid of snakes.", "They work only at night."] },
+      { q: "What do pet food tasters check?", options: ["*The smell and texture of the food", "The price of the food", "How much animals eat"] },
+      { q: "What do pet food tasters usually do with the food?", options: ["*They spit it out.", "They swallow it.", "They give it to their pets."] },
+      { q: "What was insured for a million dollars?", options: ["*An ice cream taster's taste buds", "A panda", "A golden spoon"] },
+      { q: "What did the panda nannies have to do?", options: ["*Feed and play with the pandas and take photos", "Build a new panda centre", "Teach children about pandas"] },
+      { q: "What do most of these workers have in common?", options: ["*They didn't plan their careers.", "They studied for many years.", "They all work with animals."] }
+    ],
+    vocab: [
+      ["unlikely", "probably not true or not going to happen"],
+      ["limited edition", "made in small numbers, so hard to get"],
+      ["patience", "being able to wait calmly"],
+      ["venomous", "able to bite and put poison into the body"],
+      ["texture", "how something feels when you touch or eat it"],
+      ["swallow", "make food go down your throat"],
+      ["insure", "pay a company that will give you money if something is lost or damaged"],
+      ["apply", "ask formally for a job"]
+    ],
+    gaps: [
+      "Some queuers [have earned/'ve earned](earn) twenty pounds an hour.",
+      "The venom [is used](use) to make medicine.",
+      "Many snake milkers [have been bitten/'ve been bitten](bite) at least once.",
+      "In 2014, a panda centre [advertised](advertise) for panda nannies.",
+      "If I [had](have) the chance, I would test water slides.",
+      "I [wouldn't milk/would not milk](not milk) a snake, even if you paid me a fortune.",
+      "Pet food tasters spit out the food [rather than](instead) swallow it.",
+      "Queuers need [a lot of/lots of](many / a lot of) patience.",
+      "How [many](much / many) people applied for the job?"
+    ],
+    writing: "Write a job advert (100 to 130 words) for an unusual job that you invent. Say what the person will do, what skills they need and why someone would enjoy it."
+  },
+  {
+    id: "unusualjobs-b2",
+    audio: "audio/uk/unusualjobs-b2.mp3",
+    audioUS: "audio/us/unusualjobs-b2.mp3",
+    title: "Unusual Jobs",
+    level: "B2",
+    topic: "Work & Future",
+    grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
+    intro: "Foley artists, iceberg wranglers and golf ball divers: the hidden jobs behind everyday life.",
+    text: `Ask a group of teenagers what they'd like to do for a living, and you'll probably hear the same handful of answers: doctor, lawyer, game designer, influencer. Yet the world of work is far stranger and more varied than most careers advisers would have you believe. Behind almost every everyday experience, there's someone doing a job you never knew existed.
+
+Consider the films you watch. Many of the sounds in them weren't recorded on set at all. They were created afterwards by Foley artists, named after Jack Foley, who pioneered the technique in Hollywood in the early days of sound film. Working in studios packed with junk, they walk on trays of gravel to imitate footsteps, squeeze bags of cornflour to recreate the crunch of snow and flap old gloves to sound like a bird's wings. If they do their job well, you'll never notice it.
+
+Or think about the morning rush hour in Tokyo, where trains can be so crowded that railway staff, known as oshiya or 'pushers', have traditionally helped squeeze the last passengers inside so that the doors can close. Although they are less common today, the job reveals how a city of millions keeps moving.
+
+Some unusual jobs are surprisingly well paid. Golf ball divers, who search the muddy bottoms of golf-course lakes for lost balls, can collect thousands in a single day. The balls are cleaned and resold, and experienced divers can earn more than many office workers. The downside? Almost zero visibility, cold water and, in Florida, the occasional alligator.
+
+Meanwhile, off the coast of Newfoundland in Canada, iceberg wranglers use ships and enormous ropes to tow icebergs away from oil platforms. Others harvest chunks of ancient ice, which are melted and sold as some of the purest water in the world.
+
+What lessons can we draw from these careers? First, jobs follow needs: wherever there's a problem, someone will eventually be paid to solve it. Second, many of these workers didn't set out to do what they do now. They stumbled into it, and had they insisted on following a conventional path, they might never have found work they love. Finally, unusual doesn't mean unimportant. Without Foley artists, films would sound strangely empty; without iceberg wranglers, oil platforms would be at risk.
+
+So when someone asks what you want to be, it's fine not to know yet. The perfect job for you might be one you haven't even heard of.`,
+    questions: [
+      { q: "What point does the writer make in the first paragraph?", options: ["*There are many more kinds of jobs than most teenagers know about.", "Most teenagers want to be doctors.", "Careers advisers give bad advice on purpose."] },
+      { q: "Why might golf ball divers earn more than office workers?", options: ["*They can collect and resell thousands of balls a day.", "Golf clubs pay them a high salary.", "The job is dangerous, so the government pays extra."] },
+      { q: "When are many film sounds created?", options: ["*After the film has been shot", "Before the actors arrive", "During rehearsals"] },
+      { q: "Who was Jack Foley?", options: ["*A pioneer of creating sound effects for films", "A famous Hollywood actor", "The inventor of the microphone"] },
+      { q: "How do Foley artists imitate snow?", options: ["*By squeezing bags of cornflour", "By walking on gravel", "By freezing water in the studio"] },
+      { q: "What does the writer say about a Foley artist's good work?", options: ["*The audience doesn't notice it.", "It wins prizes every year.", "It is always very loud."] },
+      { q: "What is the job of the oshiya in Tokyo?", options: ["*Helping to push passengers into crowded trains", "Selling tickets at stations", "Driving trains in the rush hour"] },
+      { q: "Which is NOT mentioned as a difficulty for golf ball divers?", options: ["*Strong currents", "Poor visibility", "Alligators"] },
+      { q: "Why do iceberg wranglers tow icebergs?", options: ["*To keep oil platforms safe", "To bring them to warmer countries", "To make films"] },
+      { q: "What happens to the ancient ice that some people harvest?", options: ["*It is melted and sold as very pure water.", "It is sent to museums.", "It is used to cool oil platforms."] },
+      { q: "What does 'stumbled into it' suggest about these workers?", options: ["*They found their job by chance.", "They had an accident at work.", "They planned their career carefully."] },
+      { q: "What is the writer's final message?", options: ["*It's fine not to know your future job yet.", "You should choose a job as early as possible.", "Unusual jobs are only for adventurous people."] }
+    ],
+    vocab: [
+      ["handful", "a small number"],
+      ["on set", "in the place where a film is being made"],
+      ["pioneer", "be one of the first people to develop something"],
+      ["imitate", "copy the way something sounds or looks"],
+      ["visibility", "how far or how well you can see"],
+      ["tow", "pull something along behind a vehicle or ship"],
+      ["harvest", "collect something that grows or exists naturally"],
+      ["chunk", "a thick, solid piece"],
+      ["stumble into", "start doing something by chance"],
+      ["conventional", "normal and traditional"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Many of the sounds [weren't recorded/were not recorded](not record) on set at all.",
+      "The balls [are cleaned](clean) and resold.",
+      "Had they insisted on a conventional path, they [might never have found](might / never / find) work they love.",
+      "If Foley artists [didn't exist/did not exist](not exist), films would sound empty.",
+      "Railway staff [have traditionally helped](traditionally / help) passengers get on.",
+      "By the time the diver came up, he [had collected/'d collected](collect) over a thousand balls.",
+      "Wherever there's a problem, someone will eventually [be paid](pay) to solve it.",
+      "[–](a / the / –) Golf ball divers often work in [–](a / the / –) cold water.",
+      "She's used to [working](work) in the dark.",
+      "Iceberg water is one of [the purest](pure) waters in the world."
+    ],
+    writing: "Write an essay (150 to 200 words): 'The best job is not always the best-paid one.' Do you agree? Use examples from the text and include at least one third or mixed conditional."
   }
 
   /* ← To add a lesson, paste a new block above this line (and put a comma after the } before it). */

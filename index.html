@@ -322,7 +322,7 @@ textarea.write { width: 100%; min-height: 200px; border: 1px solid var(--line); 
     <p class="tagline" id="tagline"></p>
   </header>
   <main id="app"></main>
-  <footer>Read-along recordings were made with Kokoro, a free, open-source computer voice. If a recording can't play, the page uses your device's own English voice. Your scores are saved only on this device.</footer>
+  <footer>Read-along recordings were made with Kokoro, a free, open-source computer voice. If a recording can't play, the page uses your device's own English voice. Your scores are saved only on this device. <a href="sources.html">Sources</a></footer>
 </div>
 </div>
 
@@ -453,7 +453,7 @@ const findTeacher = c => TEACHERS_.find(t => String(t.code).trim().toUpperCase()
 (() => { const m = /[?&]teacher=([^&#]+)/i.exec(location.search); if (m) setPref("teacher", decodeURIComponent(m[1]).toUpperCase()); })();
 let levelFilter = getPref("level", "All");
 let grammarPicked = (() => { try { const v = JSON.parse(getPref("grammar", "[]")); return Array.isArray(v) ? v : []; } catch (e) { return []; } })();
-const GRAMMAR_ORDER = ["Present Simple", "Present Continuous", "There is / There are", "Past Simple", "Past Continuous", "Future", "Present Perfect", "Present Perfect Continuous", "Past Perfect", "Past Perfect Continuous", "Conditionals", "Imperatives", "Countability", "Comparatives & Superlatives", "Articles"];
+const GRAMMAR_ORDER = ["Present Simple", "Present Continuous", "There is / There are", "Past Simple", "Past Continuous", "Future", "Present Perfect", "Present Perfect Continuous", "Past Perfect", "Past Perfect Continuous", "Passive", "Conditionals", "Imperatives", "Countability", "Comparatives & Superlatives", "Articles"];
 const gRank = t => { const i = GRAMMAR_ORDER.indexOf(t); return i < 0 ? 99 : i; };
 const tagsOf = l => Array.isArray(l.grammar) ? l.grammar : (l.grammar ? [l.grammar] : []);
 const tagList = ls => [...new Set(ls.flatMap(tagsOf))].sort((a, b) => gRank(a) - gRank(b) || a.localeCompare(b));
