@@ -10,9 +10,13 @@
 // Texts sent with another code are ignored, so you only get your own students' work.
 const TEACHER_CODE = "VAN";
 
-// true = you also get every text and every result by email, as a PDF and a Word file.
-// false = only the Sheet.
-const EMAIL_ME = true;
+// WHAT HAPPENS TO EACH PIECE OF WORK (for you and for the colleagues below):
+// SAVE_TO_DRIVE: a Google Doc (you can write comments in it) and a PDF are saved in a Drive folder,
+//   "English Reading – student work (CODE)", with one subfolder per class.
+//   A colleague's folder is shared with them, so they find it under "Shared with me".
+// SEND_EMAIL: the same work also arrives by email, as a PDF and a Word file.
+const SAVE_TO_DRIVE = true;
+const SEND_EMAIL = true;
 
 // true = one tab per class (7.A, 8.B ...). false = everything in one tab.
 const ONE_TAB_PER_CLASS = true;
@@ -63,7 +67,7 @@ function doPost(e) {
   sh.appendRow([new Date(), name, cls, account, title, level, words, text, ""]);
   sh.getRange(sh.getLastRow(), 8).setWrap(true);
 
-  if (EMAIL_ME) { try { mailFiles(Session.getEffectiveUser().getEmail(), p, name, cls, title, level, text, account, ""); } catch (err) {} }
+  if (SAVE_TO_DRIVE || SEND_EMAIL) { try { mailFiles(Session.getEffectiveUser().getEmail(), "", TEACHER_CODE, p, name, cls, title, level, text, account, ""); } catch (err) {} }
   return page("Thank you, " + (name || "student") + "!", "Your text was sent to your teacher. You can close this tab now.");
 }
 
@@ -86,7 +90,7 @@ function saveScores(ss, p, name, cls, title, level, account) {
   const show = x => x ? x[0] + "/" + x[1] : "";
   sh.appendRow([new Date(), name, cls, account, title, level, tries, show(parts[0]), show(parts[1]), show(parts[2]),
     got + "/" + max, max ? Math.round(got / max * 100) : "", Number(p.writingWords) || ""]);
-  if (EMAIL_ME) { try { mailFiles(Session.getEffectiveUser().getEmail(), p, name, cls, title, level, "", account, tries); } catch (err) {} }
+  if (SAVE_TO_DRIVE || SEND_EMAIL) { try { mailFiles(Session.getEffectiveUser().getEmail(), "", TEACHER_CODE, p, name, cls, title, level, "", account, tries); } catch (err) {} }
   return page("Thank you, " + (name || "student") + "!", "Your results (" + got + " of " + max + ") were sent to your teacher. You can close this tab now.");
 }
 
@@ -112,7 +116,7 @@ function sendPdf(ss, p, email, code, name, cls, title, level, text, account) {
     sh.appendRow([new Date(), code, name, cls, account, title, level, kind, show(r.parts[0]), show(r.parts[1]), show(r.parts[2]), r.max ? r.got + "/" + r.max : "", writing ? text : ""]);
   }
   try {
-    mailFiles(email, p, name, cls, title, level, text, account, tries);
+    mailFiles(email, email, code, p, name, cls, title, level, text, account, tries);
   } catch (err) {
     return page("Not sent", "Something went wrong. Please tell your teacher, and try again later.");
   }
@@ -125,8 +129,9 @@ function results(p) {
   return { parts, got: parts.reduce((a, x) => a + (x ? x[0] : 0), 0), max: parts.reduce((a, x) => a + (x ? x[1] : 0), 0) };
 }
 
-// Makes a short Google Doc, emails it as PDF + Word, then deletes the Doc.
-function mailFiles(email, p, name, cls, title, level, text, account, tries) {
+// Makes a short Google Doc with the work, then saves it (plus a PDF) in Drive and/or emails it as PDF + Word.
+// shareWith: a colleague's email; their Drive folder is shared with them the first time.
+function mailFiles(email, shareWith, code, p, name, cls, title, level, text, account, tries) {
   const writing = p.kind === "writing", r = results(p);
   const names = ["Reading questions", "Vocabulary matching", "Gap fill"];
   const words = (text.match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
@@ -157,8 +162,14 @@ function mailFiles(email, p, name, cls, title, level, text, account, tries) {
   const pdf = DriveApp.getFileById(id).getAs("application/pdf").setName(file + ".pdf");
   const docx = UrlFetchApp.fetch("https://docs.google.com/document/d/" + id + "/export?format=docx",
     { headers: { Authorization: "Bearer " + ScriptApp.getOAuthToken() } }).getBlob().setName(file + ".docx");
-  DriveApp.getFileById(id).setTrashed(true);
-
+  if (SAVE_TO_DRIVE) {
+    const folder = classFolder(String(code).toUpperCase(), cls, shareWith);
+    DriveApp.getFileById(id).moveTo(folder);
+    folder.createFile(pdf);
+  } else {
+    DriveApp.getFileById(id).setTrashed(true);
+  }
+  if (!SEND_EMAIL) return;
   MailApp.sendEmail({ to: email, subject: file, name: "English Reading",
     body: (name || "A student") + " (" + cls + ") sent " + (writing ? "their writing" : "their results") + " for " + title + " " + level + "." +
       (r.max ? "\nScore: " + r.got + "/" + r.max + "." : "") + "\n\nThe same work is attached twice: as a PDF and as a Word file you can write comments in.",
@@ -187,10 +198,28 @@ function page(title, msg) {
   ).setTitle(title).addMetaTag("viewport", "width=device-width, initial-scale=1");
 }
 
+// One folder per teacher code (remembered, so it is made only once), one subfolder per class.
+function classFolder(code, cls, shareWith) {
+  const lock = LockService.getScriptLock(); lock.waitLock(20000);
+  try {
+    const props = PropertiesService.getScriptProperties(), key = "folder_" + code;
+    let root = null;
+    try { const id = props.getProperty(key); if (id) { root = DriveApp.getFolderById(id); if (root.isTrashed()) root = null; } } catch (err) { root = null; }
+    if (!root) {
+      root = DriveApp.createFolder("English Reading – student work (" + code + ")");
+      if (shareWith) root.addEditor(shareWith);
+      props.setProperty(key, root.getId());
+    }
+    const sub = (cls || "No class").replace(/[\\/]/g, "-");
+    const it = root.getFoldersByName(sub);
+    return it.hasNext() ? it.next() : root.createFolder(sub);
+  } finally { lock.releaseLock(); }
+}
+
 // TEST: choose "testEmail" at the top of the Apps Script editor and click Run.
-// Google asks for permission the first time; then a sample PDF and Word file arrive in your inbox.
+// Google asks for permission the first time; then a sample arrives in your Drive folder and your inbox.
 function testEmail() {
-  mailFiles(Session.getEffectiveUser().getEmail(),
+  mailFiles(Session.getEffectiveUser().getEmail(), "", TEACHER_CODE,
     { kind: "writing", quiz: "9/10", vocab: "8/8", gaps: "7/9" },
     "Test Student", "8.A", "Halloween", "B1",
     "This is a test.\nMy favourite part of Halloween is carving pumpkins with my little brother.", "", 1);

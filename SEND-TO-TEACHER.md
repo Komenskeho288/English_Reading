@@ -28,7 +28,7 @@ Every teacher who wants to collect writing follows Steps 1 to 5 once.
 4. Near the top, change `const TEACHER_CODE = "VAN";` to **your** code, for example `"NOV"`. Use 2 to 6 letters or numbers, different from the other teachers' codes.
 5. Click the **save** icon (💾).
 
-Email: with `const EMAIL_ME = true;` (the default) you also get every text and every result by email, as a **PDF** and a **Word** file you can write comments in. Change it to `false` if the Sheet is enough. To keep all classes in one tab, change `ONE_TAB_PER_CLASS` to `false`.
+Every text and every result is also saved in a Google Drive folder, **English Reading – student work (your code)**, with one subfolder per class: a Google Doc you can write comments in, plus a PDF (`SAVE_TO_DRIVE`). It also arrives by email as a **PDF** and a **Word** file (`SEND_EMAIL`). Change either to `false` if you don't want it. To keep all classes in one tab, change `ONE_TAB_PER_CLASS` to `false`.
 
 ## Step 3. Publish it as a web app
 
@@ -65,7 +65,7 @@ The website remembers the name, class and code on the student's device, so they 
 
 ## Colleagues who only want emails (no Sheet, no script)
 
-One teacher's script can serve colleagues too. Their students' work then arrives in the colleague's inbox as a PDF and a Word file. The colleague doesn't need to set anything up.
+One teacher's script can serve colleagues too. Their students' work then appears in a Drive folder shared with the colleague (under **Shared with me**, one subfolder per class) and arrives in their inbox as a PDF and a Word file. The colleague doesn't need to set anything up.
 
 1. In **your** script, find `const EMAIL_TEACHERS = {` and add one line per colleague with a new code and their school email, for example `"NOV": "novakova@komenskeho288.cz",`. Save.
 2. **Deploy** → **Manage deployments** → ✏️ → Version: **New version** → **Deploy**. The URL stays the same.
@@ -73,7 +73,7 @@ One teacher's script can serve colleagues too. Their students' work then arrives
 
 Their email addresses stay inside your script and never appear on the website. The emails come from your account, and a copy of everything is kept in your Sheet's "Sent to colleagues" tab (set `KEEP_COPY` to `false` to stop that).
 
-To test the emails, choose **testEmail** at the top of the Apps Script editor and click **Run**. A sample PDF and Word file arrive in your inbox.
+To test the emails, choose **testEmail** at the top of the Apps Script editor and click **Run**. A sample appears in your Drive folder and inbox.
 
 ## Good to know
 
