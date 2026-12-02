@@ -139,7 +139,9 @@ function mailFiles(email, shareWith, code, p, name, cls, title, level, text, acc
   const file = ((name || "Student") + ", " + cls + ", " + title + " " + level + (writing ? " (writing)" : " (results)")).replace(/[\\/:*?"<>|]/g, "-");
 
   const doc = DocumentApp.create(file), body = doc.getBody();
-  body.getParagraphs()[0].setText((name || "Student") + " (" + cls + ")").setHeading(DocumentApp.ParagraphHeading.HEADING1);
+  const first = body.getParagraphs()[0];
+  first.setText((name || "Student") + " (" + cls + ")");
+  first.setHeading(DocumentApp.ParagraphHeading.HEADING1);
   body.appendParagraph(title + " " + level + "  ·  " + when);
   const rows = [];
   if (account) rows.push(["School account", account]);
