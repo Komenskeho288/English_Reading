@@ -21,5 +21,7 @@
 
 var TEACHERS = [
   { code: "VAN", name: "Mrs V 🙂", sendTo: "https://script.google.com/a/macros/komenskeho288.cz/s/AKfycbxgTgrrouzJ_VKTOM3148NzRx8ziA0RFEW97ZJztrR0HzBzaJ7Neuf80TNWzxA0irtJQA/exec" },
+  { code: "OSA", name: "Mrs O 🙂", sendTo: "https://script.google.com/a/macros/komenskeho288.cz/s/AKfycbxgTgrrouzJ_VKTOM3148NzRx8ziA0RFEW97ZJztrR0HzBzaJ7Neuf80TNWzxA0irtJQA/exec" },
+  { code: "ERL", name: "Mr Erlebach 🙂", sendTo: "https://script.google.com/a/macros/komenskeho288.cz/s/AKfycbxgTgrrouzJ_VKTOM3148NzRx8ziA0RFEW97ZJztrR0HzBzaJ7Neuf80TNWzxA0irtJQA/exec" },
   // { code: "VAN", name: "Mrs Example", sendTo: "https://script.google.com/macros/s/PASTE-YOUR-ID-HERE/exec" },
 ];
