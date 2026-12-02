@@ -663,7 +663,7 @@ function renderLesson(L) {
           </div>
           <p class="small" id="s-who" aria-live="polite"></p>
           <input type="hidden" name="title" value="${esc(L.title)}"><input type="hidden" name="level" value="${esc(L.level || "")}">
-          <input type="hidden" name="text" id="f-text"><input type="hidden" name="quiz" id="f-quiz"><input type="hidden" name="vocab" id="f-vocab"><input type="hidden" name="gaps" id="f-gaps"><input type="hidden" name="writingWords" id="f-ww">
+          <input type="hidden" name="text" id="f-text"><input type="hidden" name="quiz" id="f-quiz"><input type="hidden" name="vocab" id="f-vocab"><input type="hidden" name="gaps" id="f-gaps"><input type="hidden" name="writingWords" id="f-ww"><input type="hidden" name="detail" id="f-detail">
           <div class="row-btns">
             <button class="btn primary" type="submit" name="kind" value="scores" id="s-send-scores">Send my results</button>
             ${L.writing ? `<button class="btn primary" type="submit" name="kind" value="writing" id="s-send-text">Send my writing</button>` : ""}
@@ -783,11 +783,13 @@ function renderLesson(L) {
   if ($("#ra-accent")) $("#ra-accent").onchange = e => { setPref("accent", e.target.value); const y = window.scrollY; renderLesson(L); window.scrollTo(0, y); };
 
   /* This visit's first-try scores, for "Send my results". */
-  /* Kept on this device, so reloading the page (for example after signing in to Google) loses nothing. */
-  const RES = (() => { try { return Object.assign({ quiz: "", vocab: "", gaps: "" }, JSON.parse(getPref("res-" + L.id, "{}"))); } catch (e) { return { quiz: "", vocab: "", gaps: "" }; } })();
+  /* Kept in this browser tab only (shared school devices), so reloading the page loses nothing,
+     but the next student who opens the site in a new tab starts fresh. d = first-try answers for the teacher. */
+  const resKey = "rd-res-" + L.id;
+  const RES = (() => { const e = { quiz: "", vocab: "", gaps: "", d: {} }; try { return Object.assign(e, JSON.parse(sessionStorage.getItem(resKey) || "{}")); } catch (err) { return e; } })();
   const wordsIn = t => (String(t || "").match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
   function showRes() {
-    setPref("res-" + L.id, JSON.stringify(RES));
+    try { sessionStorage.setItem(resKey, JSON.stringify(RES)); } catch (e) {}
     const box = $("#res"); if (!box) return;
     const ta_ = $("textarea.write");
     const rows = [D.questions.length && ["Questions", RES.quiz], D.vocab.length && ["Words", RES.vocab], D.gaps.length && ["Gaps", RES.gaps], ta_ && ["Writing", wordsIn(ta_.value) ? wordsIn(ta_.value) + " words" : ""]].filter(Boolean);
@@ -800,6 +802,7 @@ function renderLesson(L) {
     const qi = +fs.dataset.q, q = D.questions[qi];
     fs.querySelectorAll(".opt").forEach(b => b.onclick = () => {
       const oi = +b.dataset.o;
+      if (!(qi in answered)) (RES.d.q = RES.d.q || {})[qi] = [q.q, q.options[oi], q.correct >= 0 ? q.options[q.correct] : ""];
       if (oi === q.correct || q.correct < 0) {
         b.classList.add("right"); fs.querySelectorAll(".opt").forEach(x => x.disabled = true);
         if (!(qi in answered)) answered[qi] = true;
@@ -836,6 +839,7 @@ function renderLesson(L) {
     $("#m-check").onclick = () => {
       if (Object.keys(pairs).length < D.vocab.length) { $("#mscore").textContent = `Match all ${D.vocab.length} words first (${Object.keys(pairs).length} done).`; return; }
       let ok = 0;
+      if (!checked) RES.d.v = D.vocab.map((v, d) => [v.def, d in pairs ? D.vocab[pairs[d]].word : "", v.word]);
       mds.forEach(b => { const d = +b.dataset.i, right = pairs[d] === d;
         if (right) { ok++; b.classList.add("right"); b.disabled = true; const w = mws.find(x => +x.dataset.i === d); w.classList.add("right"); w.disabled = true; }
         else { b.classList.add("wrong"); delete pairs[d]; } });
@@ -862,6 +866,14 @@ function renderLesson(L) {
         else inp.classList.add("no");
       });
       if (first && empty === total) { $("#gscore").textContent = "Fill in the gaps first."; return; }
+      if (first) RES.d.g = D.gaps.map((parts, gi) => {
+        let n = 0; const items = [];
+        const sent = parts.map((p, pi) => { if (p.text != null) return p.text;
+          const inp = inputs.find(x => +x.dataset.g === gi && +x.dataset.p === pi), v = inp ? inp.value.trim() : "";
+          items.push([v, p.answers[0], !!v && p.answers.some(a => sameAns(v, a))]); n++;
+          return "___" + (p.hint ? " (" + p.hint + ")" : ""); }).join("");
+        return [sent, items];
+      });
       if (first) { first = false; saveProgress(L.id, "gaps", `${ok}/${total}`); RES.gaps = `${ok}/${total}`; showRes(); $("#g-show").hidden = false; }
       $("#gscore").textContent = ok === total ? `All ${total} right!` : `${ok} of ${total} right. Correct the red gaps and check again, or show the answers.`;
       if (L.gapBank) { const done = inputs.filter(i => i.disabled).map(i => D.gaps[+i.dataset.g][+i.dataset.p].answers[0]); app.querySelectorAll(".bank span").forEach(s => { const k = done.indexOf(s.textContent); if (k >= 0) { s.classList.add("done"); done.splice(k, 1); } else s.classList.remove("done"); }); }
@@ -893,7 +905,7 @@ function renderLesson(L) {
   const form = $("#send-form");
   if (form) {
     showRes();
-    $("#s-name").value = getPref("name", ""); $("#s-cls").value = getPref("class", ""); $("#s-code").value = getPref("teacher", "");
+    $("#s-cls").value = getPref("class", ""); $("#s-code").value = getPref("teacher", "");
     const btns = [...form.querySelectorAll("button[type=submit]")];
     const who = () => { const t = findTeacher($("#s-code").value);
       form.action = t ? t.sendTo : "";
@@ -906,9 +918,9 @@ function renderLesson(L) {
       const ta_ = $("textarea.write"), n = ta_ ? wordsIn(ta_.value) : 0;
       if (kind === "writing" && n < 3) { e.preventDefault(); $("#s-msg").textContent = "Write your text first (step " + num("write") + ")."; ta_.focus(); return; }
       if (kind === "scores" && !RES.quiz && !RES.vocab && !RES.gaps) { e.preventDefault(); $("#s-msg").textContent = "Do at least one task first."; return; }
-      setPref("name", $("#s-name").value.trim()); setPref("class", $("#s-cls").value.trim()); setPref("teacher", t.code.toUpperCase());
+      setPref("class", $("#s-cls").value.trim()); setPref("teacher", t.code.toUpperCase());
       $("#f-text").value = kind === "writing" ? ta_.value : "";
-      $("#f-quiz").value = RES.quiz; $("#f-vocab").value = RES.vocab; $("#f-gaps").value = RES.gaps; $("#f-ww").value = n || "";
+      $("#f-quiz").value = RES.quiz; $("#f-vocab").value = RES.vocab; $("#f-gaps").value = RES.gaps; $("#f-ww").value = n || ""; $("#f-detail").value = JSON.stringify(RES.d || {});
       $("#s-msg").textContent = kind === "writing" ? `Sending ${n} words… Check the new tab.` : "Sending your results… Check the new tab.";
     };
   }

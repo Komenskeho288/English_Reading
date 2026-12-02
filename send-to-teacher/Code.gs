@@ -152,6 +152,39 @@ function mailFiles(email, shareWith, code, p, name, cls, title, level, text, acc
     const t = body.appendTable(rows);
     for (let i = 0; i < rows.length; i++) t.getCell(i, 1).editAsText().setBold(true);
   }
+  // The student's first-try answers, with mistakes in red.
+  let d = {};
+  try { d = JSON.parse(String(p.detail || "{}").slice(0, 30000)) || {}; } catch (err) { d = {}; }
+  const GREEN = "#1e7b34", RED = "#c62828";
+  const line = (label, ok, extra) => {
+    const para = body.appendParagraph(""), t = para.editAsText();
+    t.appendText(label);
+    const start = t.getText().length;
+    t.appendText(extra);
+    if (extra) t.setForegroundColor(start, t.getText().length - 1, ok ? GREEN : RED);
+    return para;
+  };
+  const qs = d.q ? Object.keys(d.q).sort((a, b) => a - b).map(k => d.q[k]) : [];
+  if (qs.length) {
+    body.appendParagraph("Reading questions: first answers").setHeading(DocumentApp.ParagraphHeading.HEADING2);
+    qs.forEach((x, i) => {
+      body.appendParagraph((i + 1) + ". " + x[0]).editAsText().setBold(true);
+      const ok = !x[2] || x[1] === x[2];
+      line("    Answer: ", ok, x[1] + (ok ? "  ✓" : "  ✗   (right: " + x[2] + ")"));
+    });
+  }
+  if (Array.isArray(d.v) && d.v.length) {
+    body.appendParagraph("Vocabulary matching: first try").setHeading(DocumentApp.ParagraphHeading.HEADING2);
+    d.v.forEach((x, i) => { const ok = x[1] === x[2];
+      line((i + 1) + ". " + x[0] + "  →  ", ok, (x[1] || "(nothing)") + (ok ? "  ✓" : "  ✗   (right: " + x[2] + ")")); });
+  }
+  if (Array.isArray(d.g) && d.g.length) {
+    body.appendParagraph("Gap fill: first try").setHeading(DocumentApp.ParagraphHeading.HEADING2);
+    d.g.forEach((x, i) => {
+      body.appendParagraph((i + 1) + ". " + x[0]);
+      (x[1] || []).forEach(it => line("    ", it[2], (it[0] || "(empty)") + (it[2] ? "  ✓" : "  ✗   (right: " + it[1] + ")")));
+    });
+  }
   if (writing) {
     body.appendParagraph("Writing (" + words + " words)").setHeading(DocumentApp.ParagraphHeading.HEADING2);
     text.split(/\r?\n/).forEach(line => body.appendParagraph(line).setLineSpacing(1.5));
@@ -222,7 +255,10 @@ function classFolder(code, cls, shareWith) {
 // Google asks for permission the first time; then a sample arrives in your Drive folder and your inbox.
 function testEmail() {
   mailFiles(Session.getEffectiveUser().getEmail(), "", TEACHER_CODE,
-    { kind: "writing", quiz: "9/10", vocab: "8/8", gaps: "7/9" },
+    { kind: "writing", quiz: "1/2", vocab: "1/2", gaps: "1/2",
+      detail: JSON.stringify({ q: { 0: ["Where did Halloween start?", "In Ireland and Britain", "In Ireland and Britain"], 1: ["What is Samhain?", "A Celtic god", "A Celtic festival"] },
+        v: [["the time when crops are gathered", "harvest", "harvest"], ["a big fire outside", "costume", "bonfire"]],
+        g: [["Long ago, the Celts ___ (celebrate) Samhain.", [["celebrated", "celebrated", true]]], ["Children ___ (go) from house to house.", [["goes", "go", false]]]] }) },
     "Test Student", "8.A", "Halloween", "B1",
     "This is a test.\nMy favourite part of Halloween is carving pumpkins with my little brother.", "", 1);
 }
