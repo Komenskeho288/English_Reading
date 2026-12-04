@@ -63,7 +63,7 @@ Second paragraph.`,                 // empty line = new paragraph
 },
 ```
 
-**Short forms are accepted automatically** in the gap fill: if the answer is `was not`, students may also type `wasn't`. For the article gaps, students can type `–`, `-` or `0` for "no article".
+**Short forms are accepted automatically** in the gap fill: if the answer is `was not`, students may also type `wasn't` (and the other way round). Any apostrophe works (' ’ ` ´), and accents don't matter. For the article gaps, students can type `–`, `-` or `0` for "no article".
 
 **Recordings:** a new or changed text has no matching recording. The website then reads it with the student's device voice, and highlighting still works. To keep things tidy, delete the old recording lines (`audio`, `audioUS`) of a text you change.
 

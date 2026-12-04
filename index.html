@@ -421,23 +421,36 @@ function parseLesson(L) {
   return { T, questions, vocab, defOrder, gaps };
 }
 
-/* Comparing typed answers: ignore capitals, curly quotes, extra spaces and short forms. */
-const EXPAND = [[/\bwon't\b/g, "will not"], [/\bcan't\b/g, "cannot"], [/\bshan't\b/g, "shall not"], [/n't\b/g, " not"], [/'ll\b/g, " will"], [/'ve\b/g, " have"], [/'re\b/g, " are"], [/\bi'm\b/g, "i am"], [/'d\b/g, " would/had"]];
-function normAns(s) {
-  let t = String(s).toLowerCase().replace(/[‘’`´]/g, "'").replace(/[.,!?;:"“”]/g, " ").replace(/\s+/g, " ").trim();
-  if (/^(-|–|—|0|x|ø|no article|nothing|none)$/.test(t)) return "–";
-  EXPAND.forEach(([re, r]) => { t = t.replace(re, r); });
-  return t.replace(/\bcan not\b/g, "cannot").replace(/\s+/g, " ").trim();
+/* Comparing typed answers: capitals, accents (é = e) and every kind of apostrophe (' ’ ` ´) don't matter.
+   Short and long forms are both right: I'm = I am, don't = do not, can't = cannot, he's = he is / he has. */
+const APOS_ = /[‘’`´ʼʹ′‛＇]/g;
+const normA_ = s => String(s).replace(APOS_, "'").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9'\s-]/g, " ").replace(/(^|\s)-+|-+(\s|$)/g, " ").replace(/\s+/g, " ").trim();
+const wordsA_ = s => normA_(s).split(" ").filter(Boolean);
+const S_WORDS_ = new Set(["he", "she", "it", "there", "here", "that", "what", "who", "where", "when", "how", "why", "everyone", "everybody", "everything", "nobody", "nothing", "someone", "somebody", "something"]);
+function expandWord(w) {
+  const m = /^(.+)'(m|re|ve|ll|d|s)$/.exec(w);
+  if (w === "won't") return ["will", "not"];
+  if (w === "can't" || w === "cannot") return ["can", "not"];
+  if (w === "shan't") return ["shall", "not"];
+  if (w === "let's") return ["let", "us"];
+  if (/^[a-z]+n't$/.test(w)) return [w.slice(0, -3), "not"];
+  if (!m) return [w];
+  const [, a, b] = m;
+  if (b === "m") return [a, "am"];
+  if (b === "re") return [a, "are"];
+  if (b === "ve") return [a, "have"];
+  if (b === "ll") return [a, "will"];
+  if (b === "d") return [a, "would|had"];
+  return S_WORDS_.has(a) ? [a, "is|has"] : [w];
 }
+const ansWords = s => wordsA_(s).flatMap(expandWord);
+const sameWord = (a, b) => a === b || (a.includes("|") && a.split("|").includes(b)) || (b.includes("|") && b.split("|").includes(a));
+const sameAnswer = (typed, answer) => { const t = ansWords(typed), a = ansWords(answer); return t.length === a.length && t.every((w, i) => sameWord(w, a[i])); };
+const NOART_ = /^(-|–|—|0|x|ø|no article|nothing|none)$/;
 function sameAns(typed, answer) {
-  const a = normAns(answer), t = normAns(typed);
-  if (a === t) return true;
-  /* "'d" can mean "would" or "had". */
-  if (a.includes("would/had") || t.includes("would/had")) {
-    const opts = x => x.includes("would/had") ? [x.replace(/would\/had/g, "would"), x.replace(/would\/had/g, "had")] : [x];
-    return opts(a).some(x => opts(t).includes(x));
-  }
-  return false;
+  const t = String(typed).trim().toLowerCase(), a = String(answer).trim().toLowerCase();
+  if (NOART_.test(a)) return NOART_.test(t);
+  return sameAnswer(typed, answer);
 }
 
 /* ---------- library ---------- */
@@ -633,7 +646,7 @@ function renderLesson(L) {
       ${D.gaps.length ? `
       <section class="step" id="s-gaps" aria-labelledby="h-gaps">
         ${stepHead(num("gaps"), "gaps", "Fill the gaps")}
-        <p class="hint">${L.gapBank ? "Use the words in the box. " : ""}Write the right form of the word in brackets. Short forms (don't, I'm) are fine.${L.gapNote ? " " + esc(L.gapNote) : ""}</p>
+        <p class="hint">${L.gapBank ? "Use the words in the box. " : ""}Write the right form of the word in brackets. Short and long forms are both fine (I'm or I am, don't or do not).${L.gapNote ? " " + esc(L.gapNote) : ""}</p>
         ${L.gapBank ? `<div class="bank" aria-label="Words to use">${shuffleWith(D.gaps.flatMap((g, gi) => g.filter(p => p.answers).map(p => p.answers[0])), seeded(L.id + "-bank")).map(a => `<span>${esc(a)}</span>`).join("")}</div>` : ""}
         <ol class="gaps">${D.gaps.map((g, gi) => `<li>${g.map((p, pi) => p.answers
           ? `<input class="gap" data-g="${gi}" data-p="${pi}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap ${gi + 1}${p.hint ? ", " + esc(p.hint) : ""}" size="${Math.max(...p.answers.map(a => a.length)) <= 4 ? 5 : 15}">${p.hint ? `<span class="ghint">(${esc(p.hint)})</span>` : ""}`

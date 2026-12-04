@@ -4090,9 +4090,9 @@ The question, then, is not only 'What would I do if it happened to me?' but 'Wha
     intro: "Painted eggs, chocolate eggs and a funny animal from Australia.",
     text: `Easter is in spring. It's on a Sunday in March or April. There are eggs everywhere!
 
-Kája lives in a village in the Czech Republic. Today she is painting eggs with her grandma. Her eggs are red, yellow and green. They are beautiful. In Czech, people call these eggs kraslice.
+Katie lives in a village in the Czech Republic. Today she is painting eggs with her grandma. Her eggs are red, yellow and green. They are beautiful. In Czech, people call these eggs kraslice.
 
-Kája's English friend Tom lives in York. On Easter Sunday, he looks for chocolate eggs in the garden. His dad hides them under trees and flowers. Tom finds twelve eggs!
+Katie's English friend Tom lives in York. On Easter Sunday, he looks for chocolate eggs in the garden. His dad hides them under trees and flowers. Tom finds twelve eggs!
 
 Why eggs? An egg is a sign of new life. In spring, there are baby animals and new flowers.
 
@@ -4102,8 +4102,8 @@ Do you like Easter?`,
     questions: [
       { q: "When is Easter?", options: ["*In spring", "In winter", "In summer"] },
       { q: "What day is Easter on?", options: ["*Sunday", "Monday", "Friday"] },
-      { q: "What is Kája doing today?", options: ["*Painting eggs", "Eating eggs", "Looking for eggs"] },
-      { q: "What colours are Kája's eggs?", options: ["*Red, yellow and green", "Blue and white", "Black and brown"] },
+      { q: "What is Katie doing today?", options: ["*Painting eggs", "Eating eggs", "Looking for eggs"] },
+      { q: "What colours are Katie's eggs?", options: ["*Red, yellow and green", "Blue and white", "Black and brown"] },
       { q: "Where does Tom live?", options: ["*In York", "In Prague", "In Australia"] },
       { q: "Where does Tom's dad hide the eggs?", options: ["*Under trees and flowers", "In the kitchen", "In a box"] },
       { q: "What is an egg a sign of?", options: ["*New life", "Money", "Winter"] },
@@ -4119,8 +4119,8 @@ Do you like Easter?`,
     ],
     gaps: [
       "Easter [is](be) in spring.",
-      "Kája [is painting/'s painting](paint) eggs today.",
-      "Kája's grandma [helps](help) her.",
+      "Katie [is painting/'s painting](paint) eggs today.",
+      "Katie's grandma [helps](help) her.",
       "Tom's dad [hides](hide) the eggs in the garden.",
       "Tom [finds](find) twelve eggs.",
       "[There are](there / be) baby animals in spring.",
@@ -5013,29 +5013,29 @@ Happy Halloween!`,
     level: "A2",
     topic: "Celebrations & Culture",
     grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Articles"],
-    intro: "Tereza from Brno has her first real Halloween in Ireland, where it all started.",
-    text: `Last October, Tereza from Brno spent a week with her cousin Aoife in Dublin, in Ireland. On 31 October, she had her first real Halloween.
+    intro: "Tessa from Brno has her first real Halloween in Ireland, where it all started.",
+    text: `Last October, Tessa from Brno spent a week with her cousin Aoife in Dublin, in Ireland. On 31 October, she had her first real Halloween.
 
 "Halloween started here in Ireland," Aoife told her. About two thousand years ago, people called the Celts had a festival at the end of summer. They believed that on this night, ghosts came back to visit. So people wore masks and made big fires.
 
 In the afternoon, the girls made a jack-o'-lantern. Today people use pumpkins, but in the past, Irish children used turnips. "Turnips are much harder to cut," said Aoife's grandma. "I know because I tried!"
 
-In the evening, Tereza dressed up as a vampire, and Aoife was a zombie. They went from house to house with Aoife's little brother. At every door, they said "Trick or treat!" and got sweets. After that, they watched fireworks in the park.
+In the evening, Tessa dressed up as a vampire, and Aoife was a zombie. They went from house to house with Aoife's little brother. At every door, they said "Trick or treat!" and got sweets. After that, they watched fireworks in the park.
 
-At home in the Czech Republic, Tereza's family doesn't celebrate Halloween in the same way. On 2 November, they go to the cemetery. They light candles for family members who are not with them any more. It's a quiet day, but it's beautiful too.
+At home in the Czech Republic, Tessa's family doesn't celebrate Halloween in the same way. On 2 November, they go to the cemetery. They light candles for family members who are not with them any more. It's a quiet day, but it's beautiful too.
 
-"Next year, I'm going to make a turnip lantern," says Tereza.`,
+"Next year, I'm going to make a turnip lantern," says Tessa.`,
     questions: [
-      { q: "Where did Tereza spend a week?", options: ["*In Dublin", "In Brno", "In London"] },
+      { q: "Where did Tessa spend a week?", options: ["*In Dublin", "In Brno", "In London"] },
       { q: "Where did Halloween start?", options: ["*In Ireland", "In America", "In the Czech Republic"] },
       { q: "When did the Celts have their festival?", options: ["*At the end of summer", "In spring", "At Christmas"] },
       { q: "What did the Celts believe?", options: ["*Ghosts came back on this night.", "Witches lived in the forest.", "Summer never ended."] },
       { q: "What did Irish children use for lanterns in the past?", options: ["*Turnips", "Pumpkins", "Apples"] },
       { q: "What does Aoife's grandma say about turnips?", options: ["*They are harder to cut.", "They are tastier.", "They are bigger."] },
-      { q: "What was Tereza for Halloween?", options: ["*A vampire", "A zombie", "A witch"] },
+      { q: "What was Tessa for Halloween?", options: ["*A vampire", "A zombie", "A witch"] },
       { q: "What did the girls do after 'trick or treat'?", options: ["*They watched fireworks.", "They went to bed.", "They made a lantern."] },
-      { q: "What does Tereza's family do on 2 November?", options: ["*They light candles at the cemetery.", "They eat a lot of sweets.", "They have a big party."] },
-      { q: "What is Tereza going to do next year?", options: ["*Make a turnip lantern", "Visit America", "Be a zombie"] }
+      { q: "What does Tessa's family do on 2 November?", options: ["*They light candles at the cemetery.", "They eat a lot of sweets.", "They have a big party."] },
+      { q: "What is Tessa going to do next year?", options: ["*Make a turnip lantern", "Visit America", "Be a zombie"] }
     ],
     vocab: [
       ["festival", "a special day or time when people celebrate"],
@@ -5049,13 +5049,13 @@ At home in the Czech Republic, Tereza's family doesn't celebrate Halloween in th
     ],
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
-      "Last October, Tereza [spent](spend) a week in Dublin.",
+      "Last October, Tessa [spent](spend) a week in Dublin.",
       "The Celts [had](have) a festival at the end of summer.",
       "People [wore](wear) masks and made big fires.",
       "Turnips are much [harder](hard) to cut than pumpkins.",
-      "Tereza [dressed](dress) up as a vampire.",
+      "Tessa [dressed](dress) up as a vampire.",
       "At every door, the children [got](get) sweets.",
-      "Tereza's family [doesn't celebrate/does not celebrate](not celebrate) Halloween in the same way.",
+      "Tessa's family [doesn't celebrate/does not celebrate](not celebrate) Halloween in the same way.",
       "Dublin is the capital of [–](a / the / –) Ireland.",
       "Next year, I [am going to make/'m going to make](make) a turnip lantern."
     ],
@@ -5845,14 +5845,14 @@ So can money buy happiness? Up to a point, and for most people, beyond it. But h
     level: "A1",
     topic: "School & Learning",
     grammar: ["Present Simple", "Present Continuous", "Comparatives & Superlatives"],
-    intro: "Emma wears a uniform to school. Petr doesn't. Who is happier?",
+    intro: "Emma wears a uniform to school. Peter doesn't. Who is happier?",
     text: `Emma is twelve, and she lives in Bristol, in England. Every morning, she puts on her school uniform: a white shirt, a blue jumper, a grey skirt and black shoes. All the students at her school wear the same clothes.
 
-Petr is twelve too, and he lives in Brno, in the Czech Republic. Czech schools don't have uniforms. Today, Petr is wearing jeans, a green hoodie and trainers.
+Peter is twelve too, and he lives in Brno, in the Czech Republic. Czech schools don't have uniforms. Today, Peter is wearing jeans, a green hoodie and trainers.
 
 Emma likes her uniform. "It's easy," she says. "I don't think about clothes in the morning. And everybody looks the same, so it's fair."
 
-Petr likes his clothes better. "I can wear my favourite things," he says. "My clothes show who I am."
+Peter likes his clothes better. "I can wear my favourite things," he says. "My clothes show who I am."
 
 What about you? Do you want a school uniform?`,
     questions: [
@@ -5860,10 +5860,10 @@ What about you? Do you want a school uniform?`,
       { q: "What colour is Emma's jumper?", options: ["*Blue", "Grey", "Green"] },
       { q: "Who wears the same clothes at Emma's school?", options: ["*All the students", "Only the girls", "Only the teachers"] },
       { q: "Do Czech schools have uniforms?", options: ["*No, they don't.", "Yes, they do.", "Only on Mondays."] },
-      { q: "What is Petr wearing today?", options: ["*Jeans, a green hoodie and trainers", "A white shirt and a grey skirt", "A blue jumper"] },
+      { q: "What is Peter wearing today?", options: ["*Jeans, a green hoodie and trainers", "A white shirt and a grey skirt", "A blue jumper"] },
       { q: "Why does Emma like her uniform?", options: ["*It's easy and fair.", "It's very cheap.", "Its colour is green."] },
-      { q: "Why does Petr like his clothes?", options: ["*He can wear his favourite things.", "They are new.", "His mum chooses them."] },
-      { q: "What do Petr's clothes show?", options: ["*Who he is", "His age", "His school"] }
+      { q: "Why does Peter like his clothes?", options: ["*He can wear his favourite things.", "They are new.", "His mum chooses them."] },
+      { q: "What do Peter's clothes show?", options: ["*Who he is", "His age", "His school"] }
     ],
     vocab: [
       ["uniform", "special clothes that all people in a group wear"],
@@ -5877,9 +5877,9 @@ What about you? Do you want a school uniform?`,
       "Emma [puts](put) on her uniform every morning.",
       "All the students [wear](wear) the same clothes.",
       "Czech schools [don't have/do not have](not have) uniforms.",
-      "Today, Petr [is wearing/'s wearing](wear) jeans.",
+      "Today, Peter [is wearing/'s wearing](wear) jeans.",
       "Emma [likes](like) her uniform.",
-      "Petr likes his own clothes [better](good).",
+      "Peter likes his own clothes [better](good).",
       "Look! The students [are walking/'re walking](walk) to school."
     ],
     writing: "Write 4 to 6 sentences. What do you wear to school? Do you want a uniform? Why or why not?"
