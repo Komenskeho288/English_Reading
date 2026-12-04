@@ -3265,24 +3265,24 @@ Friends can help us, too. Adam's friend Tom runs every morning. Now Adam runs wi
     intro: "A class chat, an unkind video and one message that changed everything.",
     text: `Do you sometimes do something just because everyone else does it? Most of us do. When all the people around us do one thing, it's very hard to do something different. That's peer pressure.
 
-Last spring, Ema and her class chatted online. Then someone posted a video of a new girl, Lucy. In the video, Lucy dances alone in the school corridor. She didn't know about the camera. Soon everyone sent laughing faces. Ema wanted to send one too.
+Last spring, Emma and her class chatted online. Then someone posted a video of a new girl, Lucy. In the video, Lucy dances alone in the school corridor. She didn't know about the camera. Soon everyone sent laughing faces. Emma wanted to send one too.
 
-But she stopped. She remembered her first week at a new school, when she didn't know anybody. So she wrote: "She dances better than all of us. Let's delete this." For a few seconds, nobody answered. Then her friend Jakub wrote: "True. I'm deleting it." Soon the video was gone. The next day, Ema sat with Lucy at lunch. Now they are good friends.
+But she stopped. She remembered her first week at a new school, when she didn't know anybody. So she wrote: "She dances better than all of us. Let's delete this." For a few seconds, nobody answered. Then her friend Jacob wrote: "True. I'm deleting it." Soon the video was gone. The next day, Emma sat with Lucy at lunch. Now they are good friends.
 
 One person can make a big difference. When one person says no, it's much easier for other people to say no too.
 
-What can you do when you feel pressure? Ask yourself: "Do I really want to do this?" Say no calmly. When you feel bad, leave the chat or the place. And find a friend like Jakub.
+What can you do when you feel pressure? Ask yourself: "Do I really want to do this?" Say no calmly. When you feel bad, leave the chat or the place. And find a friend like Jacob.
 
 Peer pressure can be good, too. When your friends are kind, you are often kind too.`,
     questions: [
       { q: "What is peer pressure, according to the text?", options: ["*Doing what everyone around you does", "Being a good student", "Chatting online"] },
-      { q: "What did Ema and her class do last spring?", options: ["*They chatted online.", "They danced.", "They had lunch."] },
-      { q: "What did the video show?", options: ["*Lucy dancing alone in the corridor", "Ema at her new school", "A concert"] },
+      { q: "What did Emma and her class do last spring?", options: ["*They chatted online.", "They danced.", "They had lunch."] },
+      { q: "What did the video show?", options: ["*Lucy dancing alone in the corridor", "Emma at her new school", "A concert"] },
       { q: "What did other students send?", options: ["*Laughing faces", "Kind messages", "Photos"] },
-      { q: "Why did Ema stop?", options: ["*She remembered being new at a school.", "Her phone broke.", "A teacher saw it."] },
-      { q: "What did Ema write?", options: ["*That Lucy dances well and they should delete the video", "A laughing face", "Nothing"] },
-      { q: "How did Jakub help?", options: ["*He agreed with Ema.", "He posted another video.", "He told a teacher."] },
-      { q: "What happened the next day?", options: ["*Ema sat with Lucy at lunch.", "Lucy left the school.", "Ema left the chat."] },
+      { q: "Why did Emma stop?", options: ["*She remembered being new at a school.", "Her phone broke.", "A teacher saw it."] },
+      { q: "What did Emma write?", options: ["*That Lucy dances well and they should delete the video", "A laughing face", "Nothing"] },
+      { q: "How did Jacob help?", options: ["*He agreed with Emma.", "He posted another video.", "He told a teacher."] },
+      { q: "What happened the next day?", options: ["*Emma sat with Lucy at lunch.", "Lucy left the school.", "Emma left the chat."] },
       { q: "Why can one person make a big difference?", options: ["*It's easier for others to say no too.", "Groups are always right.", "Nobody listens to groups."] },
       { q: "What does the text say about good friends?", options: ["*When they are kind, you are often kind too.", "They are always dangerous.", "They don't exist."] }
     ],
@@ -3297,11 +3297,11 @@ Peer pressure can be good, too. When your friends are kind, you are often kind t
       ["calmly", "in a quiet, relaxed way"]
     ],
     gaps: [
-      "Last spring, Ema [chatted](chat) with her class online.",
+      "Last spring, Emma [chatted](chat) with her class online.",
       "In the video, Lucy [dances](dance) alone.",
-      "Ema [wrote](write) a kind message.",
-      "Now Ema and Lucy [are](be) good friends.",
-      "Look! Jakub [is deleting/'s deleting](delete) the video.",
+      "Emma [wrote](write) a kind message.",
+      "Now Emma and Lucy [are](be) good friends.",
+      "Look! Jacob [is deleting/'s deleting](delete) the video.",
       "When you [feel](feel) bad, leave the chat.",
       "[Don't send/Do not send](not send) unkind messages.",
       "Lucy dances [better](good) than all of us.",
@@ -3431,7 +3431,7 @@ So what does that mean in practice? Firstly, choose your company carefully, beca
     topic: "Technology & Life",
     grammar: ["Present Simple", "Present Continuous", "Comparatives & Superlatives", "Imperatives"],
     intro: "Perfect photos, perfect lives? Not really.",
-    text: `Nela is fourteen. Every evening, she looks at photos on her phone. Her friends are on the beach and at concerts. They are always smiling. Nela is sitting on her bed in old clothes. "Their lives are better than my life," she thinks.
+    text: `Nellie is fourteen. Every evening, she looks at photos on her phone. Her friends are on the beach and at concerts. They are always smiling. Nellie is sitting on her bed in old clothes. "Their lives are better than my life," she thinks.
 
 But is it true? No! People usually show only their best moments. Nobody shows a boring day. And a lot of photos have filters. A filter changes a photo. It makes faces prettier and the sky bluer. The photos are nicer than real life.
 
@@ -3439,16 +3439,16 @@ Phones aren't all bad. You can talk to friends and find new music. But use them 
 
 Here are some tips. Follow people who make you happy. Turn off your phone when you do homework. And meet your friends in real life!
 
-Tonight, Nela is reading a book. She feels happier already.`,
+Tonight, Nellie is reading a book. She feels happier already.`,
     questions: [
-      { q: "What does Nela do every evening?", options: ["*She looks at photos on her phone.", "She goes to concerts.", "She goes to the beach."] },
-      { q: "What does Nela think?", options: ["*Her friends' lives are better than hers.", "Her life is the best.", "Her friends are sad."] },
+      { q: "What does Nellie do every evening?", options: ["*She looks at photos on her phone.", "She goes to concerts.", "She goes to the beach."] },
+      { q: "What does Nellie think?", options: ["*Her friends' lives are better than hers.", "Her life is the best.", "Her friends are sad."] },
       { q: "What do people usually show?", options: ["*Only their best moments", "Boring days", "Their homework"] },
       { q: "What does a filter do?", options: ["*It changes a photo.", "It takes a photo.", "It deletes a photo."] },
       { q: "What can you do with your phone?", options: ["*Talk to friends and find new music", "Make your face prettier in real life", "Go to the beach"] },
       { q: "Who should you follow?", options: ["*People who make you happy", "Everybody", "Only famous people"] },
       { q: "When should you turn off your phone?", options: ["*When you do homework", "At the beach", "In the morning"] },
-      { q: "What is Nela doing tonight?", options: ["*Reading a book", "Looking at photos", "Watching videos"] }
+      { q: "What is Nellie doing tonight?", options: ["*Reading a book", "Looking at photos", "Watching videos"] }
     ],
     vocab: [
       ["concert", "a show where people play music"],
@@ -3459,8 +3459,8 @@ Tonight, Nela is reading a book. She feels happier already.`,
       ["turn off", "stop a machine working"]
     ],
     gaps: [
-      "Nela [looks](look) at photos every evening.",
-      "Right now, Nela [is sitting/'s sitting](sit) on her bed.",
+      "Nellie [looks](look) at photos every evening.",
+      "Right now, Nellie [is sitting/'s sitting](sit) on her bed.",
       "A filter makes the sky [bluer](blue).",
       "The photos are [nicer](nice) than real life.",
       "[Turn](turn) off your phone when you do homework.",
@@ -3477,14 +3477,14 @@ Tonight, Nela is reading a book. She feels happier already.`,
     level: "A2",
     topic: "Technology & Life",
     grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
-    intro: "Nela tried a week without social media. Here's what she learned.",
+    intro: "Nellie tried a week without social media. Here's what she learned.",
     text: `Last month, I tried something new. For one week, I deleted all my social media apps. I use them every day, so it was a big change.
 
 Why did I do it? One evening, I looked at photos of my friends' great weekends. I sat on my bed in my pyjamas with some cold pizza. Everyone looked happier and more interesting than me. I felt terrible. Then I saw the time. I was on my phone for three hours, and I didn't do my homework!
 
 The first two days were hard. I picked up my phone about fifty times. On the third day, I felt calmer. I finished a book. I went for a walk with my dog. And I called my best friend. We talked for an hour!
 
-I also learned something important. I told my friend Klára about my bad evening, and she laughed. "My beach photo? It was cold and windy! I took twenty photos and showed the best one." So her perfect weekend wasn't so perfect.
+I also learned something important. I told my friend Clara about my bad evening, and she laughed. "My beach photo? It was cold and windy! I took twenty photos and showed the best one." So her perfect weekend wasn't so perfect.
 
 After the week, I put some apps back on my phone. I missed funny videos and chatting with my cousins. But I changed a few things. I turned off my notifications. Now I only follow people who make me laugh or teach me something.
 
@@ -3496,7 +3496,7 @@ Social media isn't good or bad. It's a tool. Are you using it, or is it using yo
       { q: "How were the first two days?", options: ["*Hard", "Easy", "Boring"] },
       { q: "How did she feel on the third day?", options: ["*Calmer", "Angrier", "Sadder"] },
       { q: "What did she do instead of using social media?", options: ["*She read, walked the dog and called a friend.", "She watched TV all day.", "She slept."] },
-      { q: "What was true about Klára's beach photo?", options: ["*It was cold and windy.", "It was a perfect sunny day.", "It was her only photo."] },
+      { q: "What was true about Clara's beach photo?", options: ["*It was cold and windy.", "It was a perfect sunny day.", "It was her only photo."] },
       { q: "Why did the writer put some apps back?", options: ["*She missed funny videos and chatting with her cousins.", "Her friends were angry.", "She needed them for school."] },
       { q: "What did she change?", options: ["*She turned off notifications.", "She stopped using her phone.", "She deleted all her friends."] },
       { q: "What does the writer think about social media now?", options: ["*It's a tool, not good or bad.", "It's always bad.", "It's always good."] }
@@ -3516,7 +3516,7 @@ Social media isn't good or bad. It's a tool. Are you using it, or is it using yo
       "That evening, I [looked](look) at my friends' photos.",
       "On the third day, I [felt](feel) calmer.",
       "Everyone looked [happier](happy) than me.",
-      "Klára [took](take) twenty photos.",
+      "Clara [took](take) twenty photos.",
       "I [turned](turn) off my notifications.",
       "[Do you use](you / use) social media every day?",
       "That was [the best](good) week of the year.",
@@ -4315,7 +4315,7 @@ What all these customs have in common is that they bring people together at the 
     topic: "Technology & Life",
     grammar: ["Present Simple", "Present Continuous", "Imperatives"],
     intro: "Can you play video games as a job? Some people do!",
-    text: `Jakub is thirteen, and he loves video games. He plays for one hour every day after school. His dream? He wants to be an e-sports player.
+    text: `Jacob is thirteen, and he loves video games. He plays for one hour every day after school. His dream? He wants to be an e-sports player.
 
 What is e-sports? It's video game competitions. Players play in teams, and they try to win big prizes. Some competitions are in big stadiums. Thousands of fans watch in the stadium, and millions watch online.
 
@@ -4323,16 +4323,16 @@ Top players practise for eight or ten hours every day. It's a real job! But it's
 
 Good players also do sport, eat well and sleep a lot. Their eyes and hands need a rest.
 
-Right now, Jakub isn't playing. He is doing his homework. Then he is going to play football with his friends. Smart player!`,
+Right now, Jacob isn't playing. He is doing his homework. Then he is going to play football with his friends. Smart player!`,
     questions: [
-      { q: "How old is Jakub?", options: ["*Thirteen", "Ten", "Fifteen"] },
-      { q: "How long does Jakub play every day?", options: ["*One hour", "Ten hours", "Five minutes"] },
+      { q: "How old is Jacob?", options: ["*Thirteen", "Ten", "Fifteen"] },
+      { q: "How long does Jacob play every day?", options: ["*One hour", "Ten hours", "Five minutes"] },
       { q: "What is e-sports?", options: ["*Video game competitions", "Football on TV", "A sports shop"] },
       { q: "Where are some competitions?", options: ["*In big stadiums", "At school", "In parks"] },
       { q: "How many people watch online?", options: ["*Millions", "Ten", "A hundred"] },
       { q: "How long do top players practise every day?", options: ["*Eight or ten hours", "One hour", "Twenty hours"] },
       { q: "What do good players also do?", options: ["*Sport, eat well and sleep", "Play all night", "Eat sweets"] },
-      { q: "What is Jakub doing right now?", options: ["*His homework", "Playing a game", "Watching a competition"] }
+      { q: "What is Jacob doing right now?", options: ["*His homework", "Playing a game", "Watching a competition"] }
     ],
     vocab: [
       ["dream", "something you really want in the future"],
@@ -4343,11 +4343,11 @@ Right now, Jakub isn't playing. He is doing his homework. Then he is going to pl
       ["practise", "do something again and again to get better"]
     ],
     gaps: [
-      "Jakub [loves](love) video games.",
+      "Jacob [loves](love) video games.",
       "Players [play](play) in teams.",
       "Thousands of fans [watch](watch) in the stadium.",
       "Top players [practise](practise) every day.",
-      "Right now, Jakub [isn't playing/is not playing](not play).",
+      "Right now, Jacob [isn't playing/is not playing](not play).",
       "He [is doing/'s doing](do) his homework.",
       "[Don't play/Do not play](not play) games all night!"
     ],
@@ -4361,10 +4361,10 @@ Right now, Jakub isn't playing. He is doing his homework. Then he is going to pl
     level: "A2",
     topic: "Technology & Life",
     grammar: ["Past Simple", "Present Simple", "Future", "Comparatives & Superlatives"],
-    intro: "Filip went to his first big e-sports final. Now he has a plan.",
-    text: `Last summer, my cousin Filip went to an e-sports final in Berlin. Two teams played a video game on a huge stage. Ten thousand fans watched them in the stadium. Millions more watched online. The winners got a big silver cup and a lot of prize money.
+    intro: "Philip went to his first big e-sports final. Now he has a plan.",
+    text: `Last summer, my cousin Philip went to an e-sports final in Berlin. Two teams played a video game on a huge stage. Ten thousand fans watched them in the stadium. Millions more watched online. The winners got a big silver cup and a lot of prize money.
 
-"It was louder than a football match!" Filip told me. "Everybody screamed when the players won."
+"It was louder than a football match!" Philip told me. "Everybody screamed when the players won."
 
 E-sports is a real business today. The best players earn a lot of money, and big companies pay teams to wear their logos. At the Asian Games in 2022, e-sports players even won medals, like athletes.
 
@@ -4372,18 +4372,18 @@ But it isn't an easy career. Top players practise for many hours every day. They
 
 There are other jobs in e-sports too. Some people are coaches. Some are commentators, and they describe the games for fans. Others organise big events or make videos.
 
-So what is Filip's plan? He is going to study computer science. He still plays games, but only after his homework. "And I go running every morning," he says. "Good players need a healthy body too!"`,
+So what is Philip's plan? He is going to study computer science. He still plays games, but only after his homework. "And I go running every morning," he says. "Good players need a healthy body too!"`,
     questions: [
-      { q: "Where did Filip go last summer?", options: ["*To an e-sports final in Berlin", "To a football match", "To a computer shop"] },
+      { q: "Where did Philip go last summer?", options: ["*To an e-sports final in Berlin", "To a football match", "To a computer shop"] },
       { q: "How many fans watched in the stadium?", options: ["*Ten thousand", "One million", "A hundred"] },
       { q: "What did the winners get?", options: ["*A silver cup and prize money", "A new computer", "Free games"] },
-      { q: "What did Filip say about the final?", options: ["*It was louder than a football match.", "It was boring.", "It was very quiet."] },
+      { q: "What did Philip say about the final?", options: ["*It was louder than a football match.", "It was boring.", "It was very quiet."] },
       { q: "Why do companies pay teams?", options: ["*To wear their logos", "To lose games", "To sell tickets"] },
-      { q: "What happened at the Asian Games in 2022?", options: ["*E-sports players won medals.", "E-sports was banned.", "Filip played in a team."] },
+      { q: "What happened at the Asian Games in 2022?", options: ["*E-sports players won medals.", "E-sports was banned.", "Philip played in a team."] },
       { q: "What do top players need?", options: ["*Very fast reactions", "A big car", "Lots of sleep in the day"] },
       { q: "Which is NOT a problem from too much screen time?", options: ["*Stronger legs", "Hurt eyes", "Back problems"] },
       { q: "What do commentators do?", options: ["*They describe the games for fans.", "They train the players.", "They build computers."] },
-      { q: "What is Filip going to study?", options: ["*Computer science", "Sport", "Music"] }
+      { q: "What is Philip going to study?", options: ["*Computer science", "Sport", "Music"] }
     ],
     vocab: [
       ["final", "the last and most important game of a competition"],
@@ -4396,12 +4396,12 @@ So what is Filip's plan? He is going to study computer science. He still plays g
       ["commentator", "a person who describes a game as it happens"]
     ],
     gaps: [
-      "Last summer, Filip [went](go) to an e-sports final.",
+      "Last summer, Philip [went](go) to an e-sports final.",
       "Ten thousand fans [watched](watch) the game in the stadium.",
       "The final was [louder](loud) than a football match.",
       "Top players [practise](practise) for many hours every day.",
       "Top players [need](need) very fast reactions.",
-      "Filip [is going to study/'s going to study](study) computer science.",
+      "Philip [is going to study/'s going to study](study) computer science.",
       "He [doesn't play/does not play](not play) before his homework.",
       "It was [the most exciting](exciting) day of his life.",
       "Too [much](much / many) screen time can hurt your eyes."
@@ -5190,7 +5190,7 @@ Of course, not everyone enjoys fear, and that's perfectly normal. Our sweet spot
 
 K-pop groups have four, five, seven or more singers. They sing, and they dance at the same time. Their dances are very difficult. Their clothes are colourful, and their music videos are amazing.
 
-Mina's favourite group has seven members. She knows all their songs, and she watches their videos every day. Right now, she is learning a new dance from a video. She is practising in her bedroom with her friend Ela.
+Mina's favourite group has seven members. She knows all their songs, and she watches their videos every day. Right now, she is learning a new dance from a video. She is practising in her bedroom with her friend Ella.
 
 Mina is also learning Korean. She can say "annyeonghaseyo". It means "hello"!
 
@@ -5218,7 +5218,7 @@ There are K-pop fans in every country in the world. Do you like K-pop?`,
       "K-pop singers [dance](dance) and sing.",
       "Mina [watches](watch) their videos every day.",
       "Right now, she [is learning/'s learning](learn) a new dance.",
-      "Mina and Ela [are practising/'re practising](practise) in the bedroom.",
+      "Mina and Ella [are practising/'re practising](practise) in the bedroom.",
       "[There are](there / be) K-pop fans in every country.",
       "Mina [doesn't speak/does not speak](not speak) Korean very well yet."
     ],
@@ -5404,20 +5404,20 @@ What K-pop ultimately reveals is that cultural influence no longer flows in only
     intro: "Who is the smartest? Maybe everybody!",
     text: `Is your friend good at maths? Is your sister good at music? A scientist called Howard Gardner says that people are smart in different ways.
 
-Meet five friends. Ela loves words. She reads a lot of books, and she writes stories. Petr is good with numbers. He likes puzzles and computer games. Max is musical. He plays the guitar, and he sings all day. Lucy is good at sport. She learns new dances very fast. And Adam loves nature. He knows the names of all the birds in the park.
+Meet five friends. Ella loves words. She reads a lot of books, and she writes stories. Peter is good with numbers. He likes puzzles and computer games. Max is musical. He plays the guitar, and he sings all day. Lucy is good at sport. She learns new dances very fast. And Adam loves nature. He knows the names of all the birds in the park.
 
 Who is the smartest? All of them! They are smart in different ways.
 
 And you? Maybe you are good with people. Maybe you are good at drawing. Everyone is good at something!`,
     questions: [
-      { q: "Who is Howard Gardner?", options: ["*A scientist", "A singer", "A teacher at Ela's school"] },
+      { q: "Who is Howard Gardner?", options: ["*A scientist", "A singer", "A teacher at Ella's school"] },
       { q: "What does Howard Gardner say?", options: ["*People are smart in different ways.", "Only maths is important.", "Music is for everybody."] },
-      { q: "What does Ela love?", options: ["*Words", "Numbers", "Birds"] },
-      { q: "What does Petr like?", options: ["*Puzzles and computer games", "Dancing", "Singing"] },
+      { q: "What does Ella love?", options: ["*Words", "Numbers", "Birds"] },
+      { q: "What does Peter like?", options: ["*Puzzles and computer games", "Dancing", "Singing"] },
       { q: "What does Max play?", options: ["*The guitar", "Football", "The piano"] },
       { q: "What does Lucy learn very fast?", options: ["*New dances", "New words", "New songs"] },
       { q: "What does Adam know?", options: ["*The names of all the birds in the park", "All the songs on the radio", "Every country in the world"] },
-      { q: "Who is the smartest?", options: ["*All of them", "Petr", "Ela"] }
+      { q: "Who is the smartest?", options: ["*All of them", "Peter", "Ella"] }
     ],
     vocab: [
       ["smart", "clever; good at learning"],
@@ -5429,8 +5429,8 @@ And you? Maybe you are good with people. Maybe you are good at drawing. Everyone
     ],
     gaps: [
       "People [are](be) smart in different ways.",
-      "Ela [reads](read) a lot of books.",
-      "Petr [likes](like) puzzles.",
+      "Ella [reads](read) a lot of books.",
+      "Peter [likes](like) puzzles.",
       "Max [plays](play) the guitar.",
       "Lucy [learns](learn) new dances very fast.",
       "Adam [doesn't like/does not like](not like) maths, but he loves nature.",
