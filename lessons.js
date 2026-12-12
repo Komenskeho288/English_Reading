@@ -1162,11 +1162,11 @@ So when you count down to midnight this year, remember: if a few emperors, popes
 
 Maya has got four resolutions. She's going to read one book every month. She's going to walk the dog every morning. She isn't going to eat sweets every day. And she's going to learn ten new English words every week.
 
-"That's a long list!" says her brother Tom. "You aren't going to do all that!"
+"That's a long list!" says her brother Archie. "You aren't going to do all that!"
 
 "Yes, I am," says Maya.
 
-Tom has got only one resolution. "I'm going to sleep more," he says.
+Archie has got only one resolution. "I'm going to sleep more," he says.
 
 Here are some tips. Make small resolutions. Write them on paper. Tell a friend. And when you make a mistake, start again the next day!
 
@@ -1177,8 +1177,8 @@ What are you going to do this year?`,
       { q: "How many books is Maya going to read every month?", options: ["*One", "Four", "Ten"] },
       { q: "When is Maya going to walk the dog?", options: ["*Every morning", "Every evening", "At the weekend"] },
       { q: "What is Maya NOT going to do every day?", options: ["*Eat sweets", "Read", "Learn words"] },
-      { q: "What does Tom think about Maya's list?", options: ["*It's too long.", "It's too short.", "It's very good."] },
-      { q: "What is Tom's resolution?", options: ["*To sleep more", "To read more", "To eat more sweets"] },
+      { q: "What does Archie think about Maya's list?", options: ["*It's too long.", "It's too short.", "It's very good."] },
+      { q: "What is Archie's resolution?", options: ["*To sleep more", "To read more", "To eat more sweets"] },
       { q: "What can you do when you make a mistake?", options: ["*Start again the next day", "Stop", "Write a new list"] }
     ],
     vocab: [
@@ -1194,7 +1194,7 @@ What are you going to do this year?`,
       "She [is going to read/'s going to read](read) one book every month.",
       "She [isn't going to eat/is not going to eat](not eat) sweets every day.",
       "\"[Are you going to walk](you / walk) the dog?\" \"Yes, I am.\"",
-      "Tom [has got](have got) one resolution.",
+      "Archie [has got](have got) one resolution.",
       "[Write](write) your resolutions on paper.",
       "Maya's list is [longer](long) than Tom's list."
     ],
@@ -1208,39 +1208,39 @@ What are you going to do this year?`,
     level: "A2",
     topic: "Life & Goals",
     grammar: ["Future", "Present Simple", "Present Continuous", "Past Simple"],
-    intro: "Leo is going to get fit. Jess is going to spend less time on her phone. Will they do it?",
+    intro: "Felix is going to get fit. Faye is going to spend less time on her phone. Will they do it?",
     text: `Did you know that New Year's resolutions are about 4,000 years old? People in ancient Babylon made promises to their gods every new year.
 
-It's 31 December. Leo and his friend Jess are talking about next year.
+It's 31 December. Felix and his friend Faye are talking about next year.
 
-"So, what are your resolutions?" asks Jess.
+"So, what are your resolutions?" asks Faye.
 
-"I'm going to get fit," says Leo. "I've got a new running app. I'm going to run three times a week."
+"I'm going to get fit," says Felix. "I've got a new running app. I'm going to run three times a week."
 
-"In January? It's freezing!" laughs Jess. "You're going to stop after a week."
+"In January? It's freezing!" laughs Faye. "You're going to stop after a week."
 
 "No, I'm not! What about you?"
 
 "I'm going to spend less time on my phone. I use it five hours a day!"
 
-"I can help you," says Leo. "When we're together, give me your phone. I can put it in my bag."
+"I can help you," says Felix. "When we're together, give me your phone. I can put it in my bag."
 
-"Deal!" says Jess.
+"Deal!" says Faye.
 
 Many people stop their resolutions in January. A sports app found that a lot of people stop in the second week of the month.
 
-So how can you keep going? Make small, clear resolutions. "I'm going to be healthy" isn't clear. "I'm going to eat fruit for breakfast" is much better. And tell a friend, like Leo and Jess.
+So how can you keep going? Make small, clear resolutions. "I'm going to be healthy" isn't clear. "I'm going to eat fruit for breakfast" is much better. And tell a friend, like Felix and Faye.
 
 Look at the clock! The fireworks are going to start. Happy New Year!`,
     questions: [
       { q: "How old are New Year's resolutions?", options: ["*About 4,000 years old", "About 400 years old", "About 40 years old"] },
       { q: "Who did people in Babylon make promises to?", options: ["*Their gods", "Their friends", "Their teachers"] },
-      { q: "What has Leo got?", options: ["*A new running app", "New running shoes", "A new phone"] },
-      { q: "How often is Leo going to run?", options: ["*Three times a week", "Every day", "Once a week"] },
-      { q: "What does Jess think?", options: ["*Leo is going to stop after a week.", "Leo is going to run a marathon.", "It's going to snow."] },
-      { q: "What is Jess's resolution?", options: ["*To spend less time on her phone", "To run more", "To eat fruit"] },
-      { q: "How long does Jess use her phone every day?", options: ["*Five hours", "Three hours", "One hour"] },
-      { q: "How is Leo going to help Jess?", options: ["*He can keep her phone in his bag.", "He can call her every day.", "He can take photos of her."] },
+      { q: "What has Felix got?", options: ["*A new running app", "New running shoes", "A new phone"] },
+      { q: "How often is Felix going to run?", options: ["*Three times a week", "Every day", "Once a week"] },
+      { q: "What does Faye think?", options: ["*Felix is going to stop after a week.", "Felix is going to run a marathon.", "It's going to snow."] },
+      { q: "What is Faye's resolution?", options: ["*To spend less time on her phone", "To run more", "To eat fruit"] },
+      { q: "How long does Faye use her phone every day?", options: ["*Five hours", "Three hours", "One hour"] },
+      { q: "How is Felix going to help Faye?", options: ["*He can keep her phone in his bag.", "He can call her every day.", "He can take photos of her."] },
       { q: "When do a lot of people stop their resolutions?", options: ["*In the second week of January", "In December", "In the summer"] },
       { q: "Which resolution is clearer?", options: ["*I'm going to eat fruit for breakfast.", "I'm going to be healthy.", "I'm going to be happy."] }
     ],
@@ -1258,8 +1258,8 @@ Look at the clock! The fireworks are going to start. Happy New Year!`,
     gaps: [
       "I've got an app. I [am going to run/'m going to run](run) three times a week.",
       "Look at those clouds! It [is going to snow/'s going to snow](snow).",
-      "Jess [uses](use) her phone five hours a day.",
-      "Leo and Jess [are talking/'re talking](talk) about next year.",
+      "Faye [uses](use) her phone five hours a day.",
+      "Felix and Faye [are talking/'re talking](talk) about next year.",
       "We [aren't going to stop/are not going to stop](not stop).",
       "People in Babylon [made](make) promises to their gods.",
       "Small resolutions are [better](good) than big ones.",
@@ -1675,26 +1675,26 @@ What do you eat at Christmas?`,
     intro: "Five teenagers from five countries tell us what's on their table at Christmas.",
     text: `We asked five teenagers from English-speaking countries: "What do you eat at Christmas?"
 
-Oliver, 14, from the UK: "We always have turkey with potatoes and small sausages. Before we eat, we pull Christmas crackers. There's a paper hat and a joke inside. At three o'clock, my grandma watches the King on TV."
+Reggie, 14, from the UK: "We always have turkey with potatoes and small sausages. Before we eat, we pull Christmas crackers. There's a paper hat and a joke inside. At three o'clock, my grandma watches the King on TV."
 
 Ava, 13, from the USA: "We eat turkey in November, at Thanksgiving. So lots of families have ham at Christmas. We also make a lot of cookies. I love them!"
 
 Jack, 15, from Australia: "It's often about thirty degrees here at Christmas! We have fish, cold meat and salads, and then we go to the beach. For dessert, there's a white cake with cream and strawberries."
 
-Chloe, 12, from Canada: "I live in Quebec. On Christmas Eve, we have a big family dinner with a meat pie. We don't go to bed until two in the morning!"
+Imogen, 12, from Canada: "I live in Quebec. On Christmas Eve, we have a big family dinner with a meat pie. We don't go to bed until two in the morning!"
 
 Priya, 14, from India: "My family is Christian, and we live in the south of India. We have chicken curry and a special fruit cake. My Hindu and Muslim friends often come and share our cake."
 
 Which dinner would you like to try?`,
     questions: [
-      { q: "What does Oliver eat with his turkey?", options: ["*Potatoes and small sausages", "Fish and salad", "Meat pie"] },
+      { q: "What does Reggie eat with his turkey?", options: ["*Potatoes and small sausages", "Fish and salad", "Meat pie"] },
       { q: "What is inside a Christmas cracker?", options: ["*A paper hat and a joke", "Cookies", "Sausages"] },
-      { q: "What does Oliver's grandma do at three o'clock?", options: ["*She watches the King on TV.", "She cooks.", "She goes to bed."] },
+      { q: "What does Reggie's grandma do at three o'clock?", options: ["*She watches the King on TV.", "She cooks.", "She goes to bed."] },
       { q: "Why do many American families have ham at Christmas?", options: ["*They eat turkey in November, at Thanksgiving.", "Ham is cheaper.", "They don't like turkey."] },
       { q: "What does Ava love?", options: ["*Cookies", "Ham", "Turkey"] },
       { q: "How hot is it in Australia at Christmas?", options: ["*Often about thirty degrees", "About ten degrees", "Below zero"] },
       { q: "What does Jack do after dinner?", options: ["*He goes to the beach.", "He goes to bed.", "He watches TV."] },
-      { q: "What does Chloe's family eat on Christmas Eve?", options: ["*A meat pie", "Fish", "Curry"] },
+      { q: "What does Imogen's family eat on Christmas Eve?", options: ["*A meat pie", "Fish", "Curry"] },
       { q: "Where does Priya live?", options: ["*In the south of India", "In Canada", "In the UK"] },
       { q: "Who comes to share Priya's cake?", options: ["*Her Hindu and Muslim friends", "Her teachers", "Tourists"] }
     ],
@@ -2534,22 +2534,22 @@ If the Victorians hadn't fallen in love with Christmas, would we still celebrate
     intro: "An old tablet, a green button and two brothers far away from each other.",
     text: `Last Christmas, I didn't have much money. What can I give Grandad? I thought about it for a long time.
 
-Grandad lives alone. His brother, Frank, lives in Australia. That is very far away. They don't see each other. They only talk on the phone on their birthdays.
+Grandad lives alone. His brother, Stanley, lives in Australia. That is very far away. They don't see each other. They only talk on the phone on their birthdays.
 
 Then I had an idea. I had an old tablet. I cleaned it and put a video call app on it. I made a big card: "Press the green button. Smile!"
 
-On Christmas Day, I gave Grandad the tablet. "What's this?" he said. I pressed the green button, and we called Frank.
+On Christmas Day, I gave Grandad the tablet. "What's this?" he said. I pressed the green button, and we called Stanley.
 
-Then Frank's face was on the screen! Grandad was so happy. The two brothers talked for an hour.
+Then Stanley's face was on the screen! Grandad was so happy. The two brothers talked for an hour.
 
 Now they talk every Sunday. The present was free, but it's the best present I ever gave.`,
     questions: [
       { q: "Why didn't the writer buy an expensive present?", options: ["*She didn't have much money.", "Grandad didn't want a present.", "The shops were closed."] },
-      { q: "Where does Frank live?", options: ["*In Australia", "With Grandad", "Next door"] },
+      { q: "Where does Stanley live?", options: ["*In Australia", "With Grandad", "Next door"] },
       { q: "When did the brothers talk before?", options: ["*Only on their birthdays", "Every Sunday", "Every day"] },
       { q: "What did the writer give Grandad?", options: ["*Her old tablet", "A new phone", "A book"] },
       { q: "What was on the card?", options: ["*Press the green button. Smile!", "Happy birthday!", "Call me!"] },
-      { q: "Who did they call?", options: ["*Frank", "Grandma", "A friend"] },
+      { q: "Who did they call?", options: ["*Stanley", "Grandma", "A friend"] },
       { q: "How long did the brothers talk?", options: ["*For an hour", "For five minutes", "All day"] },
       { q: "How often do they talk now?", options: ["*Every Sunday", "Every day", "Only on birthdays"] }
     ],
@@ -2583,13 +2583,13 @@ Now they talk every Sunday. The present was free, but it's the best present I ev
     intro: "Grandad says he needs nothing. An old photo gives me an idea.",
     text: `Two years ago, I wanted a special Christmas present for Grandad. He isn't easy to buy for. He always says, "I don't need anything. I've got everything!"
 
-One evening, we looked at old photos together. He stopped at a picture of two boys on bikes. "That's me and my brother Frank," he said quietly. Frank moved to Australia in 1990. The brothers last met in 2005. Flights are expensive, and they're both over seventy now. They only phone each other on their birthdays.
+One evening, we looked at old photos together. He stopped at a picture of two boys on bikes. "That's me and my brother Stanley," he said quietly. Stanley moved to Australia in 1990. The brothers last met in 2005. Flights are expensive, and they're both over seventy now. They only phone each other on their birthdays.
 
-That night, I had an idea. I had an old tablet that I didn't use. I cleaned it and put a video call app on it. Then I sent a secret message to Frank's daughter, and she helped him in Australia.
+That night, I had an idea. I had an old tablet that I didn't use. I cleaned it and put a video call app on it. Then I sent a secret message to Stanley's daughter, and she helped him in Australia.
 
 Grandad doesn't use a smartphone. So I wrote easy instructions in big letters on a card.
 
-On Christmas morning, Grandad opened his present and looked confused. "What am I going to do with this?" he asked. I pressed the green button. A few seconds later, Frank was on the screen! He was in his garden in a Santa hat.
+On Christmas morning, Grandad opened his present and looked confused. "What am I going to do with this?" he asked. I pressed the green button. A few seconds later, Stanley was on the screen! He was in his garden in a Santa hat.
 
 I never saw Grandad so happy. The two brothers talked and laughed for two hours.
 
@@ -2597,14 +2597,14 @@ Now they call each other every Sunday. The present didn't cost any money, but it
     questions: [
       { q: "Why is Grandad difficult to buy presents for?", options: ["*He says he doesn't need anything.", "He doesn't like presents.", "He lives far away."] },
       { q: "What did the writer and Grandad look at together?", options: ["*Old photos", "A film", "A map of Australia"] },
-      { q: "When did Frank move to Australia?", options: ["*In 1990", "In 2005", "Two years ago"] },
-      { q: "Why don't the brothers meet?", options: ["*Flights are expensive and they're both over seventy.", "They don't like each other.", "Frank is always busy."] },
+      { q: "When did Stanley move to Australia?", options: ["*In 1990", "In 2005", "Two years ago"] },
+      { q: "Why don't the brothers meet?", options: ["*Flights are expensive and they're both over seventy.", "They don't like each other.", "Stanley is always busy."] },
       { q: "What did the writer use for the present?", options: ["*An old tablet", "A new phone", "A camera"] },
-      { q: "Who helped in Australia?", options: ["*Frank's daughter", "Grandma", "The writer's mum"] },
+      { q: "Who helped in Australia?", options: ["*Stanley's daughter", "Grandma", "The writer's mum"] },
       { q: "Why did the writer write instructions in big letters?", options: ["*Grandad doesn't use a smartphone.", "Grandad can't read.", "It was a game."] },
-      { q: "What was Frank wearing?", options: ["*A Santa hat", "A winter coat", "A suit"] },
+      { q: "What was Stanley wearing?", options: ["*A Santa hat", "A winter coat", "A suit"] },
       { q: "How long did the brothers talk?", options: ["*Two hours", "Ten minutes", "All day"] },
-      { q: "What is the writer going to do next year?", options: ["*Teach Grandma", "Buy Grandad a phone", "Visit Frank"] }
+      { q: "What is the writer going to do next year?", options: ["*Teach Grandma", "Buy Grandad a phone", "Visit Stanley"] }
     ],
     vocab: [
       ["quietly", "in a soft voice"],
@@ -2624,7 +2624,7 @@ Now they call each other every Sunday. The present didn't cost any money, but it
       "Grandad [doesn't use/does not use](not use) a smartphone.",
       "\"What [am I going to do](I / do) with this?\" he asked.",
       "Next year, I [am going to teach/'m going to teach](teach) Grandma.",
-      "Frank lives in [–](a / the / –) Australia.",
+      "Stanley lives in [–](a / the / –) Australia.",
       "It's the [best](good) present of my life.",
       "Flights to Australia are [more expensive](expensive) than flights to Spain."
     ],
@@ -2641,24 +2641,24 @@ Now they call each other every Sunday. The present didn't cost any money, but it
     intro: "A faded photo in the loft, a secret mission and the best present that cost nothing.",
     text: `Until two years ago, my Christmas presents followed a simple pattern: I'd panic on 20 December, rush to the shops and come home with chocolates or socks. So I can't quite believe that the best present I've ever given cost me absolutely nothing.
 
-It started in November, while I was helping Grandad sort out his loft. We were digging through a box of old photos when he held up a faded picture of two teenage boys on bikes. 'Me and our Frank,' he said. 'Summer 1968.' I knew that Grandad had a brother in Australia, but I hadn't realised how close they'd been. Frank had emigrated to Brisbane in 1990, and they hadn't seen each other for twenty years. These days, they only spoke on birthdays, on crackly phone calls that never lasted more than five minutes.
+It started in November, while I was helping Grandad sort out his loft. We were digging through a box of old photos when he held up a faded picture of two teenage boys on bikes. 'Me and our Stanley,' he said. 'Summer 1968.' I knew that Grandad had a brother in Australia, but I hadn't realised how close they'd been. Stanley had emigrated to Brisbane in 1990, and they hadn't seen each other for twenty years. These days, they only spoke on birthdays, on crackly phone calls that never lasted more than five minutes.
 
 On the way home, an idea hit me. I had an old tablet that I'd hardly touched since I got my phone. What if I turned it into a window to Australia?
 
-The next few weeks were like a secret mission. I reset the tablet, installed a video-calling app and made Grandad an account. Then I tracked down Frank's granddaughter online, and together we planned everything. The trickiest part was making it simple enough for Grandad, who had never owned a smartphone. In the end, I hid every app except one and wrote him a card in huge letters: 'Press the green button and smile.'
+The next few weeks were like a secret mission. I reset the tablet, installed a video-calling app and made Grandad an account. Then I tracked down Stanley's granddaughter online, and together we planned everything. The trickiest part was making it simple enough for Grandad, who had never owned a smartphone. In the end, I hid every app except one and wrote him a card in huge letters: 'Press the green button and smile.'
 
-On Christmas morning, he unwrapped it, frowned and asked whether it was a very thin television. I pressed the button. When Frank's face appeared, wearing a paper crown, Grandad went completely silent. Then they both started talking at once, and they didn't stop for nearly two hours.
+On Christmas morning, he unwrapped it, frowned and asked whether it was a very thin television. I pressed the button. When Stanley's face appeared, wearing a paper crown, Grandad went completely silent. Then they both started talking at once, and they didn't stop for nearly two hours.
 
 They've been calling each other every Sunday since then. Grandad has even learned to send photos, mostly of his tomatoes.
 
 Psychologists have found that spending money on other people often makes us happier than spending it on ourselves. I'd go further: if I had to choose between receiving any present in the world and seeing Grandad's face that morning again, I'd choose his face every time.`,
     questions: [
       { q: "What were the writer's Christmas presents usually like before?", options: ["*Last-minute and not very personal", "Expensive and well planned", "Home-made"] },
-      { q: "What were the writer and Grandad doing when they found the photo?", options: ["*Sorting out the loft", "Looking for the tablet", "Phoning Frank"] },
-      { q: "What hadn't the writer realised?", options: ["*How close Grandad and Frank had been", "That Grandad had a brother", "That Frank lived in Australia"] },
+      { q: "What were the writer and Grandad doing when they found the photo?", options: ["*Sorting out the loft", "Looking for the tablet", "Phoning Stanley"] },
+      { q: "What hadn't the writer realised?", options: ["*How close Grandad and Stanley had been", "That Grandad had a brother", "That Stanley lived in Australia"] },
       { q: "How did the brothers keep in touch before?", options: ["*Short phone calls on their birthdays", "Weekly video calls", "Letters every month"] },
       { q: "Why did the writer have a tablet she wasn't using?", options: ["*She'd hardly used it since getting her phone.", "It was broken.", "It was a present for Grandad."] },
-      { q: "Why did the writer contact Frank's granddaughter?", options: ["*To plan the call together", "To ask for money", "To get Frank's address"] },
+      { q: "Why did the writer contact Stanley's granddaughter?", options: ["*To plan the call together", "To ask for money", "To get Stanley's address"] },
       { q: "How did the writer make the tablet simple for Grandad?", options: ["*She hid all the apps except one.", "She bought a new, simpler one.", "She wrote a long manual."] },
       { q: "What did Grandad first think the tablet was?", options: ["*A very thin television", "A phone", "A photo frame"] },
       { q: "How often do the brothers talk now?", options: ["*Every Sunday", "Every day", "Only on birthdays"] },
@@ -2678,7 +2678,7 @@ Psychologists have found that spending money on other people often makes us happ
     gaps: [
       "I [was helping](help) Grandad sort out his loft when we found the photo.",
       "I [hadn't realised/had not realised](not realise) how close they had been.",
-      "Frank [had emigrated/'d emigrated](emigrate) to Australia in 1990.",
+      "Stanley [had emigrated/'d emigrated](emigrate) to Australia in 1990.",
       "They [have been calling/'ve been calling](call) each other every Sunday since then.",
       "Grandad, who [had never owned/'d never owned](never own) a smartphone, looked confused.",
       "If I [had](have) to choose, I [would choose/'d choose](choose) his face every time.",
@@ -2699,29 +2699,29 @@ Psychologists have found that spending money on other people often makes us happ
     intro: "What a forgotten tablet, a green button and some research taught me about giving.",
     text: `For most of my life, I'd treated Christmas shopping as a problem to be solved as quickly and cheaply as possible. So it's slightly embarrassing to admit that the gift I'm proudest of didn't come from a shop at all, and that I only stumbled across the idea by accident.
 
-Two Novembers ago, I was helping my grandad clear out his loft when he pulled a curling photograph from a shoebox: two skinny boys grinning on battered bikes. One was Grandad; the other was his younger brother, Frank, who had emigrated to Brisbane in 1990. They hadn't been in the same room for twenty years. Flights had always been too expensive, and now, both in their seventies, neither of them felt up to a twenty-four-hour journey. Their relationship had shrunk to two crackly birthday calls a year.
+Two Novembers ago, I was helping my grandad clear out his loft when he pulled a curling photograph from a shoebox: two skinny boys grinning on battered bikes. One was Grandad; the other was his younger brother, Stanley, who had emigrated to Brisbane in 1990. They hadn't been in the same room for twenty years. Flights had always been too expensive, and now, both in their seventies, neither of them felt up to a twenty-four-hour journey. Their relationship had shrunk to two crackly birthday calls a year.
 
-I'd been wondering what to do with my old tablet, which had been gathering dust since I got a phone, and suddenly the answer was obvious. Over the following weeks, I wiped it, installed a video-calling app, removed every distraction and wrote a single instruction in letters big enough to read without glasses: 'Press the green button and smile.' Through a cousin, I got hold of Frank's granddaughter, and we organised the first call for Christmas morning, which, conveniently, was Christmas evening in Brisbane.
+I'd been wondering what to do with my old tablet, which had been gathering dust since I got a phone, and suddenly the answer was obvious. Over the following weeks, I wiped it, installed a video-calling app, removed every distraction and wrote a single instruction in letters big enough to read without glasses: 'Press the green button and smile.' Through a cousin, I got hold of Stanley's granddaughter, and we organised the first call for Christmas morning, which, conveniently, was Christmas evening in Brisbane.
 
 Grandad's reaction when his brother's face filled the screen is something I'll be able to picture for the rest of my life. For a moment, he said nothing at all. Then the two of them were off, finishing each other's sentences and arguing about who had crashed whose bike in 1968.
 
 What surprised me later was discovering that researchers have studied exactly this kind of thing. Psychologists have found that people who spend money on others tend to feel happier than those who spend it on themselves. Other studies suggest that givers often overestimate how much the price of a gift matters, and that gifts which create shared experiences tend to bring people closer than material ones. If I'd read those studies earlier, I might have saved myself years of last-minute sock shopping.
 
-Had I simply bought Grandad another jumper that year, he'd probably still be waiting for those birthday calls. Instead, the brothers have spoken every Sunday for almost two years. Grandad sends Frank photos of his tomatoes, and Frank replies with pictures of the kangaroos in his garden, which, he insists, are completely normal there.
+Had I simply bought Grandad another jumper that year, he'd probably still be waiting for those birthday calls. Instead, the brothers have spoken every Sunday for almost two years. Grandad sends Stanley photos of his tomatoes, and Stanley replies with pictures of the kangaroos in his garden, which, he insists, are completely normal there.
 
 The tablet cost me nothing, and the time it took cost me a few evenings. It's easily the best present I've ever given, and I'm already plotting what to do for Grandma.`,
     questions: [
       { q: "What tone does the writer use when mentioning the kangaroos?", options: ["*Light-hearted", "Angry", "Worried"] },
       { q: "How did the writer use to approach Christmas shopping?", options: ["*As something to get done fast and cheaply", "As her favourite hobby", "As a chance to make things by hand"] },
       { q: "How did the writer get the idea for the gift?", options: ["*By chance, while clearing the loft", "From a website", "Grandad asked for it"] },
-      { q: "Why hadn't the brothers met for twenty years?", options: ["*The journey was too expensive and too long for them.", "They had argued about a bike.", "Frank didn't want to travel."] },
+      { q: "Why hadn't the brothers met for twenty years?", options: ["*The journey was too expensive and too long for them.", "They had argued about a bike.", "Stanley didn't want to travel."] },
       { q: "What does 'their relationship had shrunk' mean?", options: ["*They had much less contact than before.", "They had become shorter.", "They had stopped speaking completely."] },
-      { q: "What did the writer do to the tablet?", options: ["*She simplified it so that only one app was used.", "She sold it.", "She sent it to Frank."] },
-      { q: "Why was Christmas morning a convenient time for the call?", options: ["*It was evening in Brisbane, so both brothers were free.", "Grandad always woke up early.", "Frank was only free in the morning."] },
+      { q: "What did the writer do to the tablet?", options: ["*She simplified it so that only one app was used.", "She sold it.", "She sent it to Stanley."] },
+      { q: "Why was Christmas morning a convenient time for the call?", options: ["*It was evening in Brisbane, so both brothers were free.", "Grandad always woke up early.", "Stanley was only free in the morning."] },
       { q: "What did the brothers argue about?", options: ["*Who had crashed whose bike in 1968", "Who was older", "Grandad's tomatoes"] },
       { q: "Which research finding is NOT mentioned?", options: ["*Expensive gifts make people happiest.", "Spending on others makes people happier.", "Shared experiences bring people closer."] },
       { q: "What does the writer say about givers and price?", options: ["*Givers tend to think the price matters more than it does.", "Givers usually spend too little.", "Price is the most important thing."] },
-      { q: "What does the writer think would be true if she had bought a jumper?", options: ["*The brothers would probably still only talk on birthdays.", "Grandad would be happier.", "Frank would have visited."] },
+      { q: "What does the writer think would be true if she had bought a jumper?", options: ["*The brothers would probably still only talk on birthdays.", "Grandad would be happier.", "Stanley would have visited."] },
       { q: "What does 'plotting' suggest at the end?", options: ["*She is secretly planning another gift.", "She is writing a story.", "She is upset with Grandma."] }
     ],
     vocab: [
@@ -2739,7 +2739,7 @@ The tablet cost me nothing, and the time it took cost me a few evenings. It's ea
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
       "My old tablet [had been gathering/'d been gathering](gather) dust since I got a phone.",
-      "Frank [had emigrated/'d emigrated](emigrate) to Brisbane in 1990.",
+      "Stanley [had emigrated/'d emigrated](emigrate) to Brisbane in 1990.",
       "If I [had read/'d read](read) those studies earlier, I [might have saved/would have saved/'d have saved](might / save) myself years of sock shopping.",
       "If I [had bought/'d bought](buy) Grandad a jumper, he [would probably still be waiting/'d probably still be waiting/would still be waiting/'d still be waiting](probably still wait) for birthday calls.",
       "The brothers [have spoken/'ve spoken/have been speaking/'ve been speaking](speak) every Sunday for almost two years.",
@@ -2747,7 +2747,7 @@ The tablet cost me nothing, and the time it took cost me a few evenings. It's ea
       "Neither of [the](a / the / –) brothers felt up to such a long journey.",
       "It took me only [a few](a few / a little) evenings.",
       "The present didn't cost me [any](some / any) money.",
-      "Frank sends pictures of [–](a / the / –) kangaroos in his garden."
+      "Stanley sends pictures of [–](a / the / –) kangaroos in his garden."
     ],
     writing: "Write an article (150 to 200 words) for a teen magazine: 'The best presents don't come from shops.' Use your own experience or invent one, refer to the research in the text, and include a third or mixed conditional."
   },
@@ -2808,12 +2808,12 @@ When you study, put your phone in another room. And go to bed early. Your brain 
     level: "A2",
     topic: "School & Learning",
     grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
-    intro: "Ben studied for hours and got a bad mark. Then he tried a few simple tricks.",
-    text: `Last term, Ben had a big history test. The evening before, he sat at his desk for four hours. He read his notes five times and coloured almost every line with a yellow pen. The next morning, he looked at the first question, and he couldn't remember anything. He got a four.
+    intro: "Theo studied for hours and got a bad mark. Then he tried a few simple tricks.",
+    text: `Last term, Theo had a big history test. The evening before, he sat at his desk for four hours. He read his notes five times and coloured almost every line with a yellow pen. The next morning, he looked at the first question, and he couldn't remember anything. He got a four.
 
-Ben wasn't lazy. He just used the wrong way to study. Reading your notes again and again feels easy. So you think you know everything, but often you don't.
+Theo wasn't lazy. He just used the wrong way to study. Reading your notes again and again feels easy. So you think you know everything, but often you don't.
 
-Ben's older sister taught him three tricks.
+Theo's older sister taught him three tricks.
 
 First, test yourself. Close the book, write down everything you remember, and then check. It's harder than reading, but that's why it works.
 
@@ -2821,20 +2821,20 @@ Second, don't do everything in one evening. Study for twenty minutes every day. 
 
 Third, sleep. When you sleep, your brain saves the things you learned in the day.
 
-This term, Ben is trying all three tricks. He also leaves his phone in the kitchen when he studies. That was the hardest part! Last week, he had another history test, and he got a two.
+This term, Theo is trying all three tricks. He also leaves his phone in the kitchen when he studies. That was the hardest part! Last week, he had another history test, and he got a two.
 
 "I study less, but I learn more," he says.`,
     questions: [
-      { q: "How long did Ben study the evening before the test?", options: ["*Four hours", "Twenty minutes", "One hour"] },
+      { q: "How long did Theo study the evening before the test?", options: ["*Four hours", "Twenty minutes", "One hour"] },
       { q: "What happened when he saw the first question?", options: ["*He couldn't remember anything.", "He knew all the answers.", "He fell asleep."] },
-      { q: "Why did Ben get a bad mark?", options: ["*He used the wrong way to study.", "He was lazy.", "He didn't study."] },
+      { q: "Why did Theo get a bad mark?", options: ["*He used the wrong way to study.", "He was lazy.", "He didn't study."] },
       { q: "Why is reading notes again and again a problem?", options: ["*It feels easy, so you think you know everything.", "It's too hard.", "It's too short."] },
-      { q: "Who taught Ben the tricks?", options: ["*His older sister", "His teacher", "His friend"] },
+      { q: "Who taught Theo the tricks?", options: ["*His older sister", "His teacher", "His friend"] },
       { q: "What is the first trick?", options: ["*Test yourself", "Colour your notes", "Study at night"] },
       { q: "Why is it good to study a little every day?", options: ["*Your brain needs time between lessons.", "Teachers like it.", "It's faster."] },
       { q: "What does your brain do when you sleep?", options: ["*It saves what you learned.", "It forgets everything.", "It stops."] },
-      { q: "What was the hardest part for Ben?", options: ["*Leaving his phone in the kitchen", "Testing himself", "Sleeping more"] },
-      { q: "What mark did Ben get in his last test?", options: ["*A two", "A four", "A five"] }
+      { q: "What was the hardest part for Theo?", options: ["*Leaving his phone in the kitchen", "Testing himself", "Sleeping more"] },
+      { q: "What mark did Theo get in his last test?", options: ["*A two", "A four", "A five"] }
     ],
     vocab: [
       ["term", "one part of the school year"],
@@ -2847,12 +2847,12 @@ This term, Ben is trying all three tricks. He also leaves his phone in the kitch
       ["mark", "a number that shows how good your work is"]
     ],
     gaps: [
-      "The evening before, Ben [sat](sit) at his desk for four hours.",
+      "The evening before, Theo [sat](sit) at his desk for four hours.",
       "He [couldn't remember/could not remember](not can remember) anything.",
       "His sister [taught](teach) him three tricks.",
       "[Study](study) for twenty minutes every day.",
-      "This term, Ben [is trying/'s trying](try) all three tricks.",
-      "Ben [leaves](leave) his phone in the kitchen.",
+      "This term, Theo [is trying/'s trying](try) all three tricks.",
+      "Theo [leaves](leave) his phone in the kitchen.",
       "Testing yourself is [harder](hard) than reading.",
       "That was [the hardest](hard) part!",
       "I didn't have [much](much / many) time, so I studied for twenty minutes."
@@ -2984,8 +2984,8 @@ None of this requires expensive apps or extra hours. Swap some rereading for fla
     level: "A1",
     topic: "Life & Goals",
     grammar: ["Present Simple", "Present Continuous", "Imperatives", "Future"],
-    intro: "Sam has a project for Friday. So why is he watching cat videos?",
-    text: `It's Wednesday evening. Sam has a science project for Friday, but he isn't working on it. He's watching cat videos on his phone. Now he's making a sandwich. He's busy, but not with his project!
+    intro: "Joel has a project for Friday. So why is he watching cat videos?",
+    text: `It's Wednesday evening. Joel has a science project for Friday, but he isn't working on it. He's watching cat videos on his phone. Now he's making a sandwich. He's busy, but not with his project!
 
 Do you do this too? Lots of people do. The project looks big and difficult, so we don't want to start.
 
@@ -2997,16 +2997,16 @@ Third, put your phone in another room.
 
 And when you finish, have a little prize: a snack or a song.
 
-Tonight, Sam is going to try the five-minute trick. Good luck, Sam!`,
+Tonight, Joel is going to try the five-minute trick. Good luck, Joel!`,
     questions: [
-      { q: "When is Sam's project for?", options: ["*Friday", "Wednesday", "Monday"] },
-      { q: "What is Sam doing first?", options: ["*Watching cat videos", "Writing the title", "Doing homework"] },
+      { q: "When is Joel's project for?", options: ["*Friday", "Wednesday", "Monday"] },
+      { q: "What is Joel doing first?", options: ["*Watching cat videos", "Writing the title", "Doing homework"] },
       { q: "Why don't people want to start?", options: ["*The project looks big and difficult.", "They are ill.", "They like science."] },
       { q: "What is the first tip?", options: ["*Make the job small.", "Watch videos.", "Work all night."] },
       { q: "How long do you work at first?", options: ["*Five minutes", "One hour", "All evening"] },
       { q: "What often happens when you start?", options: ["*You don't want to stop.", "You fall asleep.", "You feel sad."] },
       { q: "Where can you put your phone?", options: ["*In another room", "Next to your book", "In your bag"] },
-      { q: "What is Sam going to do tonight?", options: ["*Try the five-minute trick", "Watch more videos", "Go to bed early"] }
+      { q: "What is Joel going to do tonight?", options: ["*Try the five-minute trick", "Watch more videos", "Go to bed early"] }
     ],
     vocab: [
       ["project", "a big piece of school work"],
@@ -3017,13 +3017,13 @@ Tonight, Sam is going to try the five-minute trick. Good luck, Sam!`,
       ["snack", "a small amount of food between meals"]
     ],
     gaps: [
-      "Look! Sam [is watching/'s watching](watch) cat videos.",
+      "Look! Joel [is watching/'s watching](watch) cat videos.",
       "Lots of people [leave](leave) things for later.",
       "[Put](put) your phone in another room.",
       "Small jobs are [easier](easy) than big jobs.",
-      "Sam [is going to try/'s going to try](try) the trick tonight.",
+      "Joel [is going to try/'s going to try](try) the trick tonight.",
       "[Don't think/Do not think](not think) about the whole project.",
-      "Sam [has](have) a project for Friday."
+      "Joel [has](have) a project for Friday."
     ],
     writing: "Write 4 to 6 sentences. What do you often leave for later? What do you do instead? Which tip are you going to try?"
   },
@@ -3035,7 +3035,7 @@ Tonight, Sam is going to try the five-minute trick. Good luck, Sam!`,
     level: "A2",
     topic: "Life & Goals",
     grammar: ["Past Simple", "Present Simple", "Imperatives", "Comparatives & Superlatives"],
-    intro: "Three weeks for a project, one night to do it. Sam explains how he finally changed.",
+    intro: "Three weeks for a project, one night to do it. Joel explains how he finally changed.",
     text: `My teacher gave us a history project three weeks before the end date. "That's lots of time," I thought. In the first week, I played football and watched a new series. In the second week, I said "I can start tomorrow" every day. On the last evening, my friends relaxed. I sat at my desk until midnight. I was very worried.
 
 Doing things later is very common. It isn't really about being lazy. We don't start because the job makes us feel bad. It's boring, or we don't know where to begin. So we watch a video or eat a snack. We feel better for a few minutes. But the bad feeling comes back later, and it's usually bigger.
@@ -3218,22 +3218,22 @@ As for this article, I finally sat down on Thursday night, promised myself I wou
     intro: "Your friends want you to do something. You don't want to. What can you say?",
     text: `Sometimes your friends want you to do something. But you don't want to do it. It's hard to say no. This is called peer pressure.
 
-Last Saturday, Adam was at the skate park with some older boys. "Jump off that wall with your board!" they said. The wall was very high. Adam didn't want to jump. But he didn't want to look scared.
+Last Saturday, Hugo was at the skate park with some older boys. "Jump off that wall with your board!" they said. The wall was very high. Hugo didn't want to jump. But he didn't want to look scared.
 
 What did he do? He smiled and said, "No, thanks. I like my legs!" The boys laughed. Then one boy said, "Yes, it's too high. Let's do something else."
 
 Here are some tips. Say no in a friendly voice. Don't say too much. Have a different idea. And stay with friends who say no too.
 
-Friends can help us, too. Adam's friend Tom runs every morning. Now Adam runs with him. Good friends make us better!`,
+Friends can help us, too. Hugo's friend Archie runs every morning. Now Hugo runs with him. Good friends make us better!`,
     questions: [
       { q: "What is peer pressure?", options: ["*When it's hard to say no to your friends", "A sport", "A school test"] },
-      { q: "Where was Adam last Saturday?", options: ["*At the skate park", "At school", "At home"] },
-      { q: "What did the boys want Adam to do?", options: ["*Jump off a high wall", "Go home", "Run in the park"] },
-      { q: "Why was it hard for Adam to say no?", options: ["*He didn't want to look scared.", "He wanted to jump.", "He liked the boys."] },
-      { q: "What did Adam say?", options: ["*No, thanks. I like my legs!", "Yes, OK!", "I'm going home."] },
+      { q: "Where was Hugo last Saturday?", options: ["*At the skate park", "At school", "At home"] },
+      { q: "What did the boys want Hugo to do?", options: ["*Jump off a high wall", "Go home", "Run in the park"] },
+      { q: "Why was it hard for Hugo to say no?", options: ["*He didn't want to look scared.", "He wanted to jump.", "He liked the boys."] },
+      { q: "What did Hugo say?", options: ["*No, thanks. I like my legs!", "Yes, OK!", "I'm going home."] },
       { q: "What did one boy say after that?", options: ["*Let's do something else.", "Jump now!", "You're boring."] },
       { q: "Which is NOT a tip in the text?", options: ["*Say a lot.", "Say no in a friendly voice.", "Have a different idea."] },
-      { q: "What does Adam do with Tom now?", options: ["*He runs every morning.", "He jumps off walls.", "He plays games."] }
+      { q: "What does Hugo do with Archie now?", options: ["*He runs every morning.", "He jumps off walls.", "He plays games."] }
     ],
     vocab: [
       ["pressure", "a strong feeling that you must do something"],
@@ -3244,12 +3244,12 @@ Friends can help us, too. Adam's friend Tom runs every morning. Now Adam runs wi
       ["voice", "the sound you make when you speak"]
     ],
     gaps: [
-      "Adam [was](be) at the skate park last Saturday.",
+      "Hugo [was](be) at the skate park last Saturday.",
       "The wall [was](be) very high.",
-      "Adam [didn't want/did not want](not want) to jump.",
+      "Hugo [didn't want/did not want](not want) to jump.",
       "[Say](say) no in a friendly voice.",
       "[Don't say/Do not say](not say) too much.",
-      "Tom [runs](run) every morning.",
+      "Archie [runs](run) every morning.",
       "The wall was [higher](high) than Adam."
     ],
     writing: "Write 4 to 6 sentences about a good friend. What do you do together? How does this friend help you?"
@@ -3265,24 +3265,24 @@ Friends can help us, too. Adam's friend Tom runs every morning. Now Adam runs wi
     intro: "A class chat, an unkind video and one message that changed everything.",
     text: `Do you sometimes do something just because everyone else does it? Most of us do. When all the people around us do one thing, it's very hard to do something different. That's peer pressure.
 
-Last spring, Emma and her class chatted online. Then someone posted a video of a new girl, Lucy. In the video, Lucy dances alone in the school corridor. She didn't know about the camera. Soon everyone sent laughing faces. Emma wanted to send one too.
+Last spring, Harriet and her class chatted online. Then someone posted a video of a new girl, Pippa. In the video, Pippa dances alone in the school corridor. She didn't know about the camera. Soon everyone sent laughing faces. Harriet wanted to send one too.
 
-But she stopped. She remembered her first week at a new school, when she didn't know anybody. So she wrote: "She dances better than all of us. Let's delete this." For a few seconds, nobody answered. Then her friend Jacob wrote: "True. I'm deleting it." Soon the video was gone. The next day, Emma sat with Lucy at lunch. Now they are good friends.
+But she stopped. She remembered her first week at a new school, when she didn't know anybody. So she wrote: "She dances better than all of us. Let's delete this." For a few seconds, nobody answered. Then her friend Jonah wrote: "True. I'm deleting it." Soon the video was gone. The next day, Harriet sat with Pippa at lunch. Now they are good friends.
 
 One person can make a big difference. When one person says no, it's much easier for other people to say no too.
 
-What can you do when you feel pressure? Ask yourself: "Do I really want to do this?" Say no calmly. When you feel bad, leave the chat or the place. And find a friend like Jacob.
+What can you do when you feel pressure? Ask yourself: "Do I really want to do this?" Say no calmly. When you feel bad, leave the chat or the place. And find a friend like Jonah.
 
 Peer pressure can be good, too. When your friends are kind, you are often kind too.`,
     questions: [
       { q: "What is peer pressure, according to the text?", options: ["*Doing what everyone around you does", "Being a good student", "Chatting online"] },
-      { q: "What did Emma and her class do last spring?", options: ["*They chatted online.", "They danced.", "They had lunch."] },
-      { q: "What did the video show?", options: ["*Lucy dancing alone in the corridor", "Emma at her new school", "A concert"] },
+      { q: "What did Harriet and her class do last spring?", options: ["*They chatted online.", "They danced.", "They had lunch."] },
+      { q: "What did the video show?", options: ["*Pippa dancing alone in the corridor", "Harriet at her new school", "A concert"] },
       { q: "What did other students send?", options: ["*Laughing faces", "Kind messages", "Photos"] },
-      { q: "Why did Emma stop?", options: ["*She remembered being new at a school.", "Her phone broke.", "A teacher saw it."] },
-      { q: "What did Emma write?", options: ["*That Lucy dances well and they should delete the video", "A laughing face", "Nothing"] },
-      { q: "How did Jacob help?", options: ["*He agreed with Emma.", "He posted another video.", "He told a teacher."] },
-      { q: "What happened the next day?", options: ["*Emma sat with Lucy at lunch.", "Lucy left the school.", "Emma left the chat."] },
+      { q: "Why did Harriet stop?", options: ["*She remembered being new at a school.", "Her phone broke.", "A teacher saw it."] },
+      { q: "What did Harriet write?", options: ["*That Pippa dances well and they should delete the video", "A laughing face", "Nothing"] },
+      { q: "How did Jonah help?", options: ["*He agreed with Harriet.", "He posted another video.", "He told a teacher."] },
+      { q: "What happened the next day?", options: ["*Harriet sat with Pippa at lunch.", "Pippa left the school.", "Harriet left the chat."] },
       { q: "Why can one person make a big difference?", options: ["*It's easier for others to say no too.", "Groups are always right.", "Nobody listens to groups."] },
       { q: "What does the text say about good friends?", options: ["*When they are kind, you are often kind too.", "They are always dangerous.", "They don't exist."] }
     ],
@@ -3297,14 +3297,14 @@ Peer pressure can be good, too. When your friends are kind, you are often kind t
       ["calmly", "in a quiet, relaxed way"]
     ],
     gaps: [
-      "Last spring, Emma [chatted](chat) with her class online.",
-      "In the video, Lucy [dances](dance) alone.",
-      "Emma [wrote](write) a kind message.",
-      "Now Emma and Lucy [are](be) good friends.",
-      "Look! Jacob [is deleting/'s deleting](delete) the video.",
+      "Last spring, Harriet [chatted](chat) with her class online.",
+      "In the video, Pippa [dances](dance) alone.",
+      "Harriet [wrote](write) a kind message.",
+      "Now Harriet and Pippa [are](be) good friends.",
+      "Look! Jonah [is deleting/'s deleting](delete) the video.",
       "When you [feel](feel) bad, leave the chat.",
       "[Don't send/Do not send](not send) unkind messages.",
-      "Lucy dances [better](good) than all of us.",
+      "Pippa dances [better](good) than all of us.",
       "It's [easier](easy) to say no when a friend says no too."
     ],
     writing: "Write a message to a friend who feels pressure from a group (50 to 80 words). Give two pieces of advice. Use 'Don't …' once."
@@ -3645,7 +3645,7 @@ If you had been an Australian fifteen-year-old in December 2025, would you have 
     id: "aware-a1",
     audio: "audio/uk/aware-a1.mp3",
     audioUS: "audio/us/aware-a1.mp3",
-    title: "Being Aware",
+    title: "Cleaning the Top of the World",
     level: "A1",
     topic: "Environment",
     grammar: ["Present Simple", "There is / There are", "Imperatives"],
@@ -3654,7 +3654,7 @@ If you had been an Australian fifteen-year-old in December 2025, would you have 
 
 But there is a problem. Climbers often leave things on the mountain: old tents, bottles, cans and plastic bags. It's very cold there, so the rubbish stays for years and years.
 
-Ken Noguchi is a climber from Japan. He climbs Everest, but not for fun. He collects rubbish! His team carries it down the mountain.
+Now Nepal does something about it. Every spring, soldiers and Sherpas go up the mountain, but not for fun. They collect rubbish! In 2024, they carried down eleven tonnes. That's eleven thousand kilos!
 
 The Sherpa people live near Everest. Many Sherpas work on the mountain. Sherpa teams collect a lot of rubbish every year. Today, there is a rule. Every climber must bring down eight kilos of rubbish.
 
@@ -3664,9 +3664,9 @@ Be aware of the problem! Take your rubbish home: from the mountains, from the pa
       { q: "How many people climb Everest every year?", options: ["*Hundreds", "Two", "Millions"] },
       { q: "Which is NOT rubbish on the mountain?", options: ["*Flowers", "Old tents", "Plastic bags"] },
       { q: "Why does the rubbish stay for years?", options: ["*It's very cold there.", "Nobody sees it.", "It's very heavy."] },
-      { q: "Where is Ken Noguchi from?", options: ["*Japan", "Nepal", "China"] },
-      { q: "Why does Ken climb Everest?", options: ["*To collect rubbish", "For fun", "To take photos"] },
-      { q: "Who lives near Everest?", options: ["*The Sherpa people", "Ken Noguchi", "Japanese climbers"] },
+      { q: "Who goes up the mountain every spring to collect rubbish?", options: ["*Soldiers and Sherpas", "Tourists", "Children"] },
+      { q: "How much rubbish did they carry down in 2024?", options: ["*Eleven tonnes", "Eleven kilos", "One tonne"] },
+      { q: "Who lives near Everest?", options: ["*The Sherpa people", "Soldiers from Japan", "Tourists"] },
       { q: "How much rubbish must every climber bring down?", options: ["*Eight kilos", "Eighty kilos", "One kilo"] }
     ],
     vocab: [
@@ -3681,7 +3681,7 @@ Be aware of the problem! Take your rubbish home: from the mountains, from the pa
       "Mount Everest [is](be) in Nepal.",
       "[There is/There's](there / be) a lot of rubbish on the mountain.",
       "The rubbish [stays](stay) for years.",
-      "Ken [collects](collect) rubbish.",
+      "Soldiers and Sherpas [collect](collect) rubbish.",
       "Sherpas [work](work) on the mountain.",
       "Every climber [must bring](must / bring) down eight kilos of rubbish.",
       "[Take](take) your rubbish home!"
@@ -3692,29 +3692,29 @@ Be aware of the problem! Take your rubbish home: from the mountains, from the pa
     id: "aware-a2",
     audio: "audio/uk/aware-a2.mp3",
     audioUS: "audio/us/aware-a2.mp3",
-    title: "Being Aware",
+    title: "Cleaning the Top of the World",
     level: "A2",
     topic: "Environment",
     grammar: ["Past Simple", "Present Simple", "Comparatives & Superlatives", "Countability"],
-    intro: "A Japanese climber, Sherpa rangers and drones: cleaning the top of the world.",
+    intro: "Soldiers, Sherpas, rangers and drones: cleaning the highest mountain in the world.",
     text: `In May 1953, two men reached the top of Mount Everest for the first time. They were Edmund Hillary from New Zealand and Tenzing Norgay from Nepal. After that, thousands of climbers went up Everest. And many of them left their rubbish behind.
 
 Climbers carry a lot of things: tents, sleeping bags, oxygen bottles, food and drinks. Near the top, the air is very thin, and climbers are very tired. So some people just leave their things there. Because it's so cold, the rubbish doesn't disappear. People started to call Everest "the highest rubbish dump in the world".
 
-Ken Noguchi, a Japanese climber, wanted to change this. He went up Everest with a team of climbers from Japan and Nepal. They brought down more than five hundred kilos of rubbish. Then Ken showed some of it to people in Japan, so everyone could see the problem.
+Nepal wanted to change this. In 2019, the government sent a team of twenty Sherpas up the mountain. They worked in April and May and brought down eleven tonnes of rubbish. Now there is a big clean-up almost every spring. In 2024, Nepali soldiers and Sherpas carried down eleven tonnes again. Most of it was from old climbing trips.
 
 Today, the Sherpa people lead the cleaning. Their organisation collects tonnes of rubbish every spring. In 2026, Everest got its first mountain rangers. They check that climbers bring their rubbish down. Some teams also use drones. A drone flies down from the first camp in six minutes. For a person, it's a four-hour walk!
 
 Being aware is the first step. What can you do in your town?`,
     questions: [
-      { q: "Who first reached the top of Everest?", options: ["*Edmund Hillary and Tenzing Norgay", "Ken Noguchi and his team", "Two Japanese climbers"] },
+      { q: "Who first reached the top of Everest?", options: ["*Edmund Hillary and Tenzing Norgay", "Two Nepali soldiers", "Two Japanese climbers"] },
       { q: "When did they reach the top?", options: ["*In May 1953", "In 2026", "In May 1935"] },
       { q: "Why do some climbers leave things near the top?", options: ["*The air is thin and they are very tired.", "They want to come back for them.", "Somebody asks them to."] },
       { q: "Why doesn't the rubbish disappear?", options: ["*It's very cold.", "It's made of metal.", "Nobody can see it."] },
       { q: "What did people start to call Everest?", options: ["*The highest rubbish dump in the world", "The coldest mountain", "The mountain of tents"] },
-      { q: "How much rubbish did Ken's team bring down?", options: ["*More than five hundred kilos", "Five kilos", "Fifty tonnes"] },
-      { q: "Why did Ken show the rubbish in Japan?", options: ["*So everyone could see the problem", "To sell it", "To win a prize"] },
-      { q: "Who leads the cleaning today?", options: ["*The Sherpa people", "Ken Noguchi", "Tourists"] },
+      { q: "Who did the government send up the mountain in 2019?", options: ["*Twenty Sherpas", "Two hundred tourists", "Twenty scientists"] },
+      { q: "How much rubbish did soldiers and Sherpas carry down in 2024?", options: ["*Eleven tonnes", "Eleven kilos", "Fifty tonnes"] },
+      { q: "Who leads the cleaning today?", options: ["*The Sherpa people", "Japanese climbers", "Tourists"] },
       { q: "What do the mountain rangers do?", options: ["*Check that climbers bring their rubbish down", "Carry climbers to the top", "Fly drones"] },
       { q: "How long does the walk from the first camp take?", options: ["*Four hours", "Six minutes", "Four days"] }
     ],
@@ -3732,8 +3732,8 @@ Being aware is the first step. What can you do in your town?`,
       "In 1953, two climbers [reached](reach) the top of Everest.",
       "Many climbers [left](leave) their rubbish behind.",
       "The rubbish [doesn't disappear/does not disappear](not disappear) because it's so cold.",
-      "Ken's team [brought](bring) down five hundred kilos of rubbish.",
-      "Ken [wanted](want) to change things.",
+      "In 2019, the team [brought](bring) down eleven tonnes of rubbish.",
+      "Nepal [wanted](want) to change things.",
       "Today, the Sherpas [collect](collect) tonnes of rubbish every spring.",
       "Everest is [the highest](high) mountain in the world.",
       "A drone is much [faster](fast) than a person.",
@@ -3745,29 +3745,29 @@ Being aware is the first step. What can you do in your town?`,
     id: "aware-b1",
     audio: "audio/uk/aware-b1.mp3",
     audioUS: "audio/us/aware-b1.mp3",
-    title: "Being Aware",
+    title: "Cleaning the Top of the World",
     level: "B1",
     topic: "Environment",
     grammar: ["Present Perfect", "Past Simple", "Passive", "Conditionals"],
-    intro: "How a Japanese climber and the Sherpa people have been cleaning up 'the highest rubbish dump in the world'.",
+    intro: "How Nepal and the Sherpa people have been cleaning up 'the highest rubbish dump in the world'.",
     text: `When Edmund Hillary and Tenzing Norgay stood on the summit of Mount Everest in May 1953, they were the first people ever to do so. Since then, the world's highest mountain has been climbed thousands of times, and modern equipment has made it much easier. Unfortunately, success has come at a price. For decades, climbers left behind everything they no longer needed: empty oxygen bottles, food packaging, drinks cans, broken tents and even sleeping bags. In the freezing air, almost nothing breaks down, so the rubbish simply stays where it was dropped. By 2000, the mountain had earned an embarrassing nickname: 'the highest rubbish dump in the world'.
 
-One of the first people to take action was the Japanese climber Ken Noguchi. After climbing Everest himself, he decided to go back, not for adventure, but to collect rubbish. His team of Japanese climbers and Nepalese Sherpas brought down more than a tonne of waste. Then Ken did something clever: he put some of it on display in Japan, where many climbers came from. He wanted to make people aware of the problem, because he knew that people only change their behaviour when they understand the damage they are causing.
+In 2019, Nepal's government decided it was time for a major clean-up. In April and May, a team of twenty Sherpas brought down eleven tonnes of rubbish from Base Camp and the higher camps: used oxygen bottles, torn tents, ropes, broken ladders and plastic wrappers. Since then, clean-up teams have returned regularly. In 2024, a team of Nepali soldiers and Sherpas removed another eleven tonnes, and their leader explained that most of it came from older expeditions. News of the clean-ups travelled around the world and made people aware of the problem, and people only change their behaviour when they understand the damage they are causing.
 
 Today, much of the work is done by the Sherpa people, who live in the valleys below Everest. Their own organisation, the Sagarmatha Pollution Control Committee, was founded in 1991. Every year, it removes around a hundred tonnes of waste, and in 2026 it introduced the mountain's first rangers, who check that climbers bring their rubbish down. Every climber must now return with at least eight kilos of rubbish, and drones now carry waste down from the lower camps.
 
 Things have improved, but the problem hasn't been solved. More people are climbing Everest than ever before, and the highest camps are still the most polluted.
 
-Ken Noguchi's message applies to all of us. If everyone took their rubbish home, from mountains, parks or beaches, nobody would need to clean up after them. Being aware is where change begins.`,
+The clean-up teams' message applies to all of us. If everyone took their rubbish home, from mountains, parks or beaches, nobody would need to clean up after them. Being aware is where change begins.`,
     questions: [
       { q: "What was special about Hillary and Tenzing in 1953?", options: ["*They were the first people to reach the top of Everest.", "They were the first people to clean Everest.", "They were the first Japanese climbers."] },
       { q: "What has made climbing Everest easier?", options: ["*Modern equipment", "Better weather", "Shorter routes"] },
       { q: "Why does rubbish stay on Everest for so long?", options: ["*Almost nothing breaks down in the freezing air.", "Nobody is allowed to touch it.", "Animals hide it."] },
       { q: "What nickname did Everest get?", options: ["*The highest rubbish dump in the world", "The roof of the world", "The coldest place on earth"] },
-      { q: "Why did Ken Noguchi go back to Everest?", options: ["*To collect rubbish", "To break a record", "To make a film"] },
-      { q: "Why did Ken put rubbish on display in Japan?", options: ["*To make people aware of the problem", "To sell it to museums", "To show off his climbing"] },
-      { q: "Who does much of the cleaning work today?", options: ["*The Sherpa people", "Japanese tourists", "The army of Japan"] },
-      { q: "What happened in 2026?", options: ["*Everest got its first mountain rangers.", "Everest was closed to climbers.", "Ken Noguchi climbed Everest again."] },
+      { q: "What did Nepal's government organise in 2019?", options: ["*A major clean-up", "A climbing race", "A new route to the top"] },
+      { q: "What did the leader of the 2024 team say about the rubbish?", options: ["*Most of it came from older expeditions.", "It was all from that year.", "It was mostly food."] },
+      { q: "Who does much of the cleaning work today?", options: ["*The Sherpa people", "Japanese tourists", "Scientists"] },
+      { q: "What happened in 2026?", options: ["*Everest got its first mountain rangers.", "Everest was closed to climbers.", "A hotel opened at the summit."] },
       { q: "How much rubbish must every climber bring down?", options: ["*At least eight kilos", "At least ninety kilos", "Nothing"] },
       { q: "What is the writer's final message?", options: ["*Change starts when people are aware.", "Only Sherpas can solve the problem.", "People should stop climbing mountains."] }
     ],
@@ -3798,14 +3798,14 @@ Ken Noguchi's message applies to all of us. If everyone took their rubbish home,
     id: "aware-b2",
     audio: "audio/uk/aware-b2.mp3",
     audioUS: "audio/us/aware-b2.mp3",
-    title: "Being Aware",
+    title: "Cleaning the Top of the World",
     level: "B2",
     topic: "Environment",
     grammar: ["Present Perfect", "Passive", "Conditionals", "Articles"],
     intro: "Rangers, rules and drones: can the world's highest mountain ever be cleaned up?",
     text: `In 1953, when Edmund Hillary and Tenzing Norgay became the first people to stand on the summit of Mount Everest, reaching the top was an extraordinary achievement. Seventy years later, it has become, for some, a bucket-list holiday. In 2026, Nepal issued a record number of climbing permits for Everest. With every expedition comes waste: oxygen cylinders, tents, ropes, food packaging and, less glamorously, human waste, which in the extreme cold can remain frozen for decades.
 
-The mountain's rubbish problem first attracted international attention in the 1990s and 2000s, thanks partly to climbers such as Ken Noguchi. Having reached the summit himself, the Japanese mountaineer led a series of clean-up expeditions, bringing down many tonnes of litter. Crucially, he didn't just dispose of it: he put some of it on public display in Japan, confronting his own country, where many climbers came from. Noguchi understood that awareness, not just effort, was the key to lasting change.
+For years, the problem seemed too big to tackle. Then, in the spring of 2019, Nepal's Department of Tourism launched its most ambitious response yet. Having spent two months on the mountain, a twenty-strong Sherpa team brought down around eleven tonnes of decades-old waste, from oxygen bottles and torn tents to broken ladders, along with the bodies of four climbers. Clean-ups have since become a regular part of the season: in 2024, a government-funded team of soldiers and Sherpas removed another eleven tonnes. Crucially, the campaigns were reported around the world, confronting climbers and tour companies with the damage. Awareness, not just effort, has proved to be the key to lasting change.
 
 Since then, responsibility has increasingly shifted to the people who know the mountain best. The Sagarmatha Pollution Control Committee, founded in 1991 by local Sherpa communities, manages waste and maintains the treacherous route through the Khumbu Icefall. It now removes around a hundred tonnes of waste a year, and in 2026 it introduced Everest's first mountain rangers. Stationed at Camp II, above the Khumbu Icefall, they weigh the rubbish that climbers bring down and provide emergency help when needed.
 
@@ -3815,8 +3815,8 @@ Will Everest ever be clean? Probably not completely. The South Col, the last cam
     questions: [
       { q: "How has climbing Everest changed since 1953?", options: ["*For some people, it has become a kind of holiday.", "It has become more dangerous.", "It is now forbidden."] },
       { q: "Why is human waste a particular problem on Everest?", options: ["*It stays frozen for a very long time.", "Climbers are not allowed to carry it.", "It attracts animals."] },
-      { q: "What was Ken Noguchi's most important idea?", options: ["*Showing the rubbish publicly to raise awareness", "Climbing without oxygen", "Charging climbers more money"] },
-      { q: "Who founded the Sagarmatha Pollution Control Committee?", options: ["*Local Sherpa communities", "The Japanese government", "Ken Noguchi"] },
+      { q: "Why were the clean-up campaigns important beyond the rubbish they removed?", options: ["*They were reported worldwide and raised awareness.", "They made climbing cheaper.", "They closed the mountain for a year."] },
+      { q: "Who founded the Sagarmatha Pollution Control Committee?", options: ["*Local Sherpa communities", "The Japanese government", "A group of tour companies"] },
       { q: "What do the mountain rangers do?", options: ["*Weigh climbers' rubbish and give emergency help", "Guide tourists to the summit", "Fly drones"] },
       { q: "Why did critics say the deposit scheme was 'easily gamed'?", options: ["*Climbers collected easy rubbish from lower camps.", "Climbers never paid the deposit.", "The rules changed every year."] },
       { q: "What will the new clean-up fee pay for?", options: ["*Rangers and support for Sherpa workers", "New hotels at Base Camp", "Climbers' oxygen"] },
@@ -3830,7 +3830,7 @@ Will Everest ever be clean? Probably not completely. The South Col, the last cam
       ["bucket list", "a list of things you want to do before you die"],
       ["expedition", "an organised journey, especially to a difficult place"],
       ["cylinder", "a metal container for gas"],
-      ["dispose of", "get rid of; throw away"],
+      ["launch", "start something big, such as a campaign"],
       ["confront", "make someone face a difficult situation"],
       ["treacherous", "very dangerous, especially because of hidden risks"],
       ["regulation", "an official rule; the control of something by rules"],
@@ -3841,7 +3841,7 @@ Will Everest ever be clean? Probably not completely. The South Col, the last cam
     gapNote: "Type – (a dash) where no word is needed.",
     gaps: [
       "Reaching the summit [has become/'s become](become) a bucket-list holiday for some.",
-      "[Having reached](reach) the summit himself, Noguchi led clean-up expeditions.",
+      "[Having spent](spend) two months on the mountain, the team brought down eleven tonnes of waste.",
       "The committee [was founded](found) in 1991 by local Sherpa communities.",
       "Every climber's rubbish [is weighed](weigh) at Camp II.",
       "Had nobody drawn attention to the rubbish, the mountain [might now be](might / now / be) buried in it.",
@@ -4090,9 +4090,9 @@ The question, then, is not only 'What would I do if it happened to me?' but 'Wha
     intro: "Painted eggs, chocolate eggs and a funny animal from Australia.",
     text: `Easter is in spring. It's on a Sunday in March or April. There are eggs everywhere!
 
-Katie lives in a village in the Czech Republic. Today she is painting eggs with her grandma. Her eggs are red, yellow and green. They are beautiful. In Czech, people call these eggs kraslice.
+Hattie lives in a village in the Czech Republic. Today she is painting eggs with her grandma. Her eggs are red, yellow and green. They are beautiful. In Czech, people call these eggs kraslice.
 
-Katie's English friend Tom lives in York. On Easter Sunday, he looks for chocolate eggs in the garden. His dad hides them under trees and flowers. Tom finds twelve eggs!
+Hattie's English friend Archie lives in York. On Easter Sunday, he looks for chocolate eggs in the garden. His dad hides them under trees and flowers. Archie finds twelve eggs!
 
 Why eggs? An egg is a sign of new life. In spring, there are baby animals and new flowers.
 
@@ -4102,10 +4102,10 @@ Do you like Easter?`,
     questions: [
       { q: "When is Easter?", options: ["*In spring", "In winter", "In summer"] },
       { q: "What day is Easter on?", options: ["*Sunday", "Monday", "Friday"] },
-      { q: "What is Katie doing today?", options: ["*Painting eggs", "Eating eggs", "Looking for eggs"] },
-      { q: "What colours are Katie's eggs?", options: ["*Red, yellow and green", "Blue and white", "Black and brown"] },
-      { q: "Where does Tom live?", options: ["*In York", "In Prague", "In Australia"] },
-      { q: "Where does Tom's dad hide the eggs?", options: ["*Under trees and flowers", "In the kitchen", "In a box"] },
+      { q: "What is Hattie doing today?", options: ["*Painting eggs", "Eating eggs", "Looking for eggs"] },
+      { q: "What colours are Hattie's eggs?", options: ["*Red, yellow and green", "Blue and white", "Black and brown"] },
+      { q: "Where does Archie live?", options: ["*In York", "In Prague", "In Australia"] },
+      { q: "Where does Archie's dad hide the eggs?", options: ["*Under trees and flowers", "In the kitchen", "In a box"] },
       { q: "What is an egg a sign of?", options: ["*New life", "Money", "Winter"] },
       { q: "What is a bilby?", options: ["*A small animal with big ears", "A chocolate egg", "A bird"] }
     ],
@@ -4119,10 +4119,10 @@ Do you like Easter?`,
     ],
     gaps: [
       "Easter [is](be) in spring.",
-      "Katie [is painting/'s painting](paint) eggs today.",
-      "Katie's grandma [helps](help) her.",
-      "Tom's dad [hides](hide) the eggs in the garden.",
-      "Tom [finds](find) twelve eggs.",
+      "Hattie [is painting/'s painting](paint) eggs today.",
+      "Hattie's grandma [helps](help) her.",
+      "Archie's dad [hides](hide) the eggs in the garden.",
+      "Archie [finds](find) twelve eggs.",
       "[There are](there / be) baby animals in spring.",
       "A bilby [has](have) very big ears."
     ],
@@ -4315,7 +4315,7 @@ What all these customs have in common is that they bring people together at the 
     topic: "Technology & Life",
     grammar: ["Present Simple", "Present Continuous", "Imperatives"],
     intro: "Can you play video games as a job? Some people do!",
-    text: `Jacob is thirteen, and he loves video games. He plays for one hour every day after school. His dream? He wants to be an e-sports player.
+    text: `Jonah is thirteen, and he loves video games. He plays for one hour every day after school. His dream? He wants to be an e-sports player.
 
 What is e-sports? It's video game competitions. Players play in teams, and they try to win big prizes. Some competitions are in big stadiums. Thousands of fans watch in the stadium, and millions watch online.
 
@@ -4323,16 +4323,16 @@ Top players practise for eight or ten hours every day. It's a real job! But it's
 
 Good players also do sport, eat well and sleep a lot. Their eyes and hands need a rest.
 
-Right now, Jacob isn't playing. He is doing his homework. Then he is going to play football with his friends. Smart player!`,
+Right now, Jonah isn't playing. He is doing his homework. Then he is going to play football with his friends. Smart player!`,
     questions: [
-      { q: "How old is Jacob?", options: ["*Thirteen", "Ten", "Fifteen"] },
-      { q: "How long does Jacob play every day?", options: ["*One hour", "Ten hours", "Five minutes"] },
+      { q: "How old is Jonah?", options: ["*Thirteen", "Ten", "Fifteen"] },
+      { q: "How long does Jonah play every day?", options: ["*One hour", "Ten hours", "Five minutes"] },
       { q: "What is e-sports?", options: ["*Video game competitions", "Football on TV", "A sports shop"] },
       { q: "Where are some competitions?", options: ["*In big stadiums", "At school", "In parks"] },
       { q: "How many people watch online?", options: ["*Millions", "Ten", "A hundred"] },
       { q: "How long do top players practise every day?", options: ["*Eight or ten hours", "One hour", "Twenty hours"] },
       { q: "What do good players also do?", options: ["*Sport, eat well and sleep", "Play all night", "Eat sweets"] },
-      { q: "What is Jacob doing right now?", options: ["*His homework", "Playing a game", "Watching a competition"] }
+      { q: "What is Jonah doing right now?", options: ["*His homework", "Playing a game", "Watching a competition"] }
     ],
     vocab: [
       ["dream", "something you really want in the future"],
@@ -4343,11 +4343,11 @@ Right now, Jacob isn't playing. He is doing his homework. Then he is going to pl
       ["practise", "do something again and again to get better"]
     ],
     gaps: [
-      "Jacob [loves](love) video games.",
+      "Jonah [loves](love) video games.",
       "Players [play](play) in teams.",
       "Thousands of fans [watch](watch) in the stadium.",
       "Top players [practise](practise) every day.",
-      "Right now, Jacob [isn't playing/is not playing](not play).",
+      "Right now, Jonah [isn't playing/is not playing](not play).",
       "He [is doing/'s doing](do) his homework.",
       "[Don't play/Do not play](not play) games all night!"
     ],
@@ -4747,9 +4747,9 @@ None of this means that donating clothes is wrong, or that second-hand trade sho
     intro: "It's the year 2045. Meet three people with brand-new jobs.",
     text: `Imagine it's the year 2045. Robots and computers do a lot of jobs. They drive buses and work in shops. But people have new and exciting jobs too!
 
-Meet Sara. She is a drone traffic controller. There are thousands of drones in the sky over her city. They carry food and parcels. Sara watches them on big screens, and she stops crashes.
+Meet Fern. She is a drone traffic controller. There are thousands of drones in the sky over her city. They carry food and parcels. Fern watches them on big screens, and she stops crashes.
 
-This is Tom. He is a robot teacher. He doesn't teach children. He teaches robots! He shows them how to be kind and polite to people.
+This is Archie. He is a robot teacher. He doesn't teach children. He teaches robots! He shows them how to be kind and polite to people.
 
 And this is Ana. She is a farmer, but her farm isn't in the country. It's in a tall building in the city. There are vegetables on every floor.
 
@@ -4758,10 +4758,10 @@ What job do you want in 2045?`,
       { q: "What year is it in the text?", options: ["*2045", "2025", "2054"] },
       { q: "What do robots do in 2045?", options: ["*They drive buses and work in shops.", "They teach children.", "They grow vegetables."] },
       { q: "What do the drones carry?", options: ["*Food and parcels", "People", "Robots"] },
-      { q: "Where does Sara watch the drones?", options: ["*On big screens", "From a plane", "From her window"] },
-      { q: "What does Sara stop?", options: ["*Crashes", "Buses", "Robots"] },
-      { q: "Who does Tom teach?", options: ["*Robots", "Children", "Farmers"] },
-      { q: "What does Tom teach them?", options: ["*To be kind and polite", "To drive buses", "To fly"] },
+      { q: "Where does Fern watch the drones?", options: ["*On big screens", "From a plane", "From her window"] },
+      { q: "What does Fern stop?", options: ["*Crashes", "Buses", "Robots"] },
+      { q: "Who does Archie teach?", options: ["*Robots", "Children", "Farmers"] },
+      { q: "What does Archie teach them?", options: ["*To be kind and polite", "To drive buses", "To fly"] },
       { q: "Where is Ana's farm?", options: ["*In a tall building in the city", "In the country", "On a boat"] }
     ],
     vocab: [
@@ -4774,9 +4774,9 @@ What job do you want in 2045?`,
     ],
     gaps: [
       "Robots [drive](drive) buses.",
-      "Sara [watches](watch) the drones on big screens.",
+      "Fern [watches](watch) the drones on big screens.",
       "She [stops](stop) crashes.",
-      "Tom [doesn't teach/does not teach](not teach) children.",
+      "Archie [doesn't teach/does not teach](not teach) children.",
       "[There are](there / be) vegetables on every floor.",
       "Look! A drone [is flying/'s flying](fly) over our school.",
       "Ana's farm [is](be) in a tall building."
@@ -4967,7 +4967,7 @@ What do these imaginary jobs have in common? They rely on qualities that AI stil
     topic: "Celebrations & Culture",
     grammar: ["Present Simple", "Present Continuous", "There is / There are"],
     intro: "Costumes, pumpkins and a funny apple game. It's Halloween!",
-    text: `It's 31 October. Tonight is Halloween! Mia is ten, and she lives in Manchester, in England. She is wearing a black hat and a long black dress. She is a witch! Her brother Leo is a skeleton.
+    text: `It's 31 October. Tonight is Halloween! Mia is ten, and she lives in Manchester, in England. She is wearing a black hat and a long black dress. She is a witch! Her brother Felix is a skeleton.
 
 There is a big orange pumpkin at the door. It has a scary face, and there is a candle inside it.
 
@@ -4980,7 +4980,7 @@ Happy Halloween!`,
       { q: "When is Halloween?", options: ["*On 31 October", "On 1 November", "On 24 December"] },
       { q: "Where does Mia live?", options: ["*In Manchester", "In London", "In Prague"] },
       { q: "What is Mia tonight?", options: ["*A witch", "A skeleton", "A cat"] },
-      { q: "What is Leo?", options: ["*A skeleton", "A witch", "A pumpkin"] },
+      { q: "What is Felix?", options: ["*A skeleton", "A witch", "A pumpkin"] },
       { q: "What is inside the pumpkin?", options: ["*A candle", "Sweets", "An apple"] },
       { q: "What do the children say at the doors?", options: ["*Trick or treat!", "Happy birthday!", "Good morning!"] },
       { q: "What does the old man give them?", options: ["*Apples", "Sweets", "Money"] },
@@ -5190,7 +5190,7 @@ Of course, not everyone enjoys fear, and that's perfectly normal. Our sweet spot
 
 K-pop groups have four, five, seven or more singers. They sing, and they dance at the same time. Their dances are very difficult. Their clothes are colourful, and their music videos are amazing.
 
-Mina's favourite group has seven members. She knows all their songs, and she watches their videos every day. Right now, she is learning a new dance from a video. She is practising in her bedroom with her friend Ella.
+Mina's favourite group has seven members. She knows all their songs, and she watches their videos every day. Right now, she is learning a new dance from a video. She is practising in her bedroom with her friend Tilly.
 
 Mina is also learning Korean. She can say "annyeonghaseyo". It means "hello"!
 
@@ -5218,7 +5218,7 @@ There are K-pop fans in every country in the world. Do you like K-pop?`,
       "K-pop singers [dance](dance) and sing.",
       "Mina [watches](watch) their videos every day.",
       "Right now, she [is learning/'s learning](learn) a new dance.",
-      "Mina and Ella [are practising/'re practising](practise) in the bedroom.",
+      "Mina and Tilly [are practising/'re practising](practise) in the bedroom.",
       "[There are](there / be) K-pop fans in every country.",
       "Mina [doesn't speak/does not speak](not speak) Korean very well yet."
     ],
@@ -5404,20 +5404,20 @@ What K-pop ultimately reveals is that cultural influence no longer flows in only
     intro: "Who is the smartest? Maybe everybody!",
     text: `Is your friend good at maths? Is your sister good at music? A scientist called Howard Gardner says that people are smart in different ways.
 
-Meet five friends. Ella loves words. She reads a lot of books, and she writes stories. Peter is good with numbers. He likes puzzles and computer games. Max is musical. He plays the guitar, and he sings all day. Lucy is good at sport. She learns new dances very fast. And Adam loves nature. He knows the names of all the birds in the park.
+Meet five friends. Tilly loves words. She reads a lot of books, and she writes stories. Gus is good with numbers. He likes puzzles and computer games. Barney is musical. He plays the guitar, and he sings all day. Pippa is good at sport. She learns new dances very fast. And Hugo loves nature. He knows the names of all the birds in the park.
 
 Who is the smartest? All of them! They are smart in different ways.
 
 And you? Maybe you are good with people. Maybe you are good at drawing. Everyone is good at something!`,
     questions: [
-      { q: "Who is Howard Gardner?", options: ["*A scientist", "A singer", "A teacher at Ella's school"] },
+      { q: "Who is Howard Gardner?", options: ["*A scientist", "A singer", "A teacher at Tilly's school"] },
       { q: "What does Howard Gardner say?", options: ["*People are smart in different ways.", "Only maths is important.", "Music is for everybody."] },
-      { q: "What does Ella love?", options: ["*Words", "Numbers", "Birds"] },
-      { q: "What does Peter like?", options: ["*Puzzles and computer games", "Dancing", "Singing"] },
-      { q: "What does Max play?", options: ["*The guitar", "Football", "The piano"] },
-      { q: "What does Lucy learn very fast?", options: ["*New dances", "New words", "New songs"] },
-      { q: "What does Adam know?", options: ["*The names of all the birds in the park", "All the songs on the radio", "Every country in the world"] },
-      { q: "Who is the smartest?", options: ["*All of them", "Peter", "Ella"] }
+      { q: "What does Tilly love?", options: ["*Words", "Numbers", "Birds"] },
+      { q: "What does Gus like?", options: ["*Puzzles and computer games", "Dancing", "Singing"] },
+      { q: "What does Barney play?", options: ["*The guitar", "Football", "The piano"] },
+      { q: "What does Pippa learn very fast?", options: ["*New dances", "New words", "New songs"] },
+      { q: "What does Hugo know?", options: ["*The names of all the birds in the park", "All the songs on the radio", "Every country in the world"] },
+      { q: "Who is the smartest?", options: ["*All of them", "Gus", "Tilly"] }
     ],
     vocab: [
       ["smart", "clever; good at learning"],
@@ -5429,11 +5429,11 @@ And you? Maybe you are good with people. Maybe you are good at drawing. Everyone
     ],
     gaps: [
       "People [are](be) smart in different ways.",
-      "Ella [reads](read) a lot of books.",
-      "Peter [likes](like) puzzles.",
-      "Max [plays](play) the guitar.",
-      "Lucy [learns](learn) new dances very fast.",
-      "Adam [doesn't like/does not like](not like) maths, but he loves nature.",
+      "Tilly [reads](read) a lot of books.",
+      "Gus [likes](like) puzzles.",
+      "Barney [plays](play) the guitar.",
+      "Pippa [learns](learn) new dances very fast.",
+      "Hugo [doesn't like/does not like](not like) maths, but he loves nature.",
       "Who is [the smartest](smart)?"
     ],
     writing: "Write 4 to 6 sentences about you. What are you good at? What do you love? How are you smart?"
@@ -5498,7 +5498,7 @@ Which kinds are your strongest?`,
       "Teachers [started](start) to use more songs and games.",
       "Last week, our class [did](do) a quiz.",
       "My best friend is [the most musical](musical) person in our class.",
-      "Look! Adam [is drawing/'s drawing](draw) a map of the park."
+      "Look! Hugo [is drawing/'s drawing](draw) a map of the park."
     ],
     writing: "Write about your two strongest kinds of intelligence (50 to 80 words). What do you do well? How do you like to learn new things?"
   },
@@ -5625,25 +5625,25 @@ So should schools abandon Gardner's ideas? Not necessarily. The theory's lasting
     topic: "Life & Goals",
     grammar: ["Present Simple", "Past Simple", "Comparatives & Superlatives"],
     intro: "Two friends, the same money, two different choices.",
-    text: `Ella and Max are friends. They are eleven. Last Saturday, their grandma gave them twenty euros each.
+    text: `Tilly and Barney are friends. They are eleven. Last Saturday, their grandma gave them twenty euros each.
 
-Max went to a shop and bought a new phone case. It was cool. He was happy for one day. Then he forgot about it.
+Barney went to a shop and bought a new phone case. It was cool. He was happy for one day. Then he forgot about it.
 
-Ella did something different. She bought two cinema tickets and some popcorn. She went to the cinema with her best friend. They laughed a lot. With the last two euros, she bought a small cake for her grandma.
+Tilly did something different. She bought two cinema tickets and some popcorn. She went to the cinema with her best friend. They laughed a lot. With the last two euros, she bought a small cake for her grandma.
 
-A week later, Ella still talks about the film. And she is still happy.
+A week later, Tilly still talks about the film. And she is still happy.
 
 Scientists say that things don't make us happy for a long time. But good times with friends and presents for other people make us happier.
 
 What do you do with your money?`,
     questions: [
-      { q: "How old are Ella and Max?", options: ["*Eleven", "Twelve", "Twenty"] },
+      { q: "How old are Tilly and Barney?", options: ["*Eleven", "Twelve", "Twenty"] },
       { q: "Who gave them money?", options: ["*Their grandma", "Their teacher", "Their mum"] },
       { q: "How much money did they get each?", options: ["*Twenty euros", "Two euros", "Ten euros"] },
-      { q: "What did Max buy?", options: ["*A phone case", "Cinema tickets", "A cake"] },
-      { q: "How long was Max happy?", options: ["*One day", "One week", "One year"] },
-      { q: "Where did Ella go?", options: ["*To the cinema", "To a phone shop", "To school"] },
-      { q: "What did Ella buy for her grandma?", options: ["*A small cake", "Popcorn", "A phone case"] },
+      { q: "What did Barney buy?", options: ["*A phone case", "Cinema tickets", "A cake"] },
+      { q: "How long was Barney happy?", options: ["*One day", "One week", "One year"] },
+      { q: "Where did Tilly go?", options: ["*To the cinema", "To a phone shop", "To school"] },
+      { q: "What did Tilly buy for her grandma?", options: ["*A small cake", "Popcorn", "A phone case"] },
       { q: "What makes us happier, according to scientists?", options: ["*Good times with friends and presents for others", "New things", "More money in the bank"] }
     ],
     vocab: [
@@ -5656,10 +5656,10 @@ What do you do with your money?`,
     ],
     gaps: [
       "Their grandma [gave](give) them twenty euros.",
-      "Max [bought](buy) a phone case.",
-      "Ella [went](go) to the cinema.",
+      "Barney [bought](buy) a phone case.",
+      "Tilly [went](go) to the cinema.",
       "They [laughed](laugh) a lot.",
-      "Ella still [talks](talk) about the film.",
+      "Tilly still [talks](talk) about the film.",
       "Things [don't make/do not make](not make) us happy for long.",
       "Good times with friends make us [happier](happy)."
     ],
@@ -5845,25 +5845,25 @@ So can money buy happiness? Up to a point, and for most people, beyond it. But h
     level: "A1",
     topic: "School & Learning",
     grammar: ["Present Simple", "Present Continuous", "Comparatives & Superlatives"],
-    intro: "Emma wears a uniform to school. Peter doesn't. Who is happier?",
-    text: `Emma is twelve, and she lives in Bristol, in England. Every morning, she puts on her school uniform: a white shirt, a blue jumper, a grey skirt and black shoes. All the students at her school wear the same clothes.
+    intro: "Harriet wears a uniform to school. Gus doesn't. Who is happier?",
+    text: `Harriet is twelve, and she lives in Bristol, in England. Every morning, she puts on her school uniform: a white shirt, a blue jumper, a grey skirt and black shoes. All the students at her school wear the same clothes.
 
-Peter is twelve too, and he lives in Brno, in the Czech Republic. Czech schools don't have uniforms. Today, Peter is wearing jeans, a green hoodie and trainers.
+Gus is twelve too, and he lives in Brno, in the Czech Republic. Czech schools don't have uniforms. Today, Gus is wearing jeans, a green hoodie and trainers.
 
-Emma likes her uniform. "It's easy," she says. "I don't think about clothes in the morning. And everybody looks the same, so it's fair."
+Harriet likes her uniform. "It's easy," she says. "I don't think about clothes in the morning. And everybody looks the same, so it's fair."
 
-Peter likes his clothes better. "I can wear my favourite things," he says. "My clothes show who I am."
+Gus likes his clothes better. "I can wear my favourite things," he says. "My clothes show who I am."
 
 What about you? Do you want a school uniform?`,
     questions: [
-      { q: "Where does Emma live?", options: ["*In Bristol", "In Brno", "In London"] },
-      { q: "What colour is Emma's jumper?", options: ["*Blue", "Grey", "Green"] },
-      { q: "Who wears the same clothes at Emma's school?", options: ["*All the students", "Only the girls", "Only the teachers"] },
+      { q: "Where does Harriet live?", options: ["*In Bristol", "In Brno", "In London"] },
+      { q: "What colour is Harriet's jumper?", options: ["*Blue", "Grey", "Green"] },
+      { q: "Who wears the same clothes at Harriet's school?", options: ["*All the students", "Only the girls", "Only the teachers"] },
       { q: "Do Czech schools have uniforms?", options: ["*No, they don't.", "Yes, they do.", "Only on Mondays."] },
-      { q: "What is Peter wearing today?", options: ["*Jeans, a green hoodie and trainers", "A white shirt and a grey skirt", "A blue jumper"] },
-      { q: "Why does Emma like her uniform?", options: ["*It's easy and fair.", "It's very cheap.", "Its colour is green."] },
-      { q: "Why does Peter like his clothes?", options: ["*He can wear his favourite things.", "They are new.", "His mum chooses them."] },
-      { q: "What do Peter's clothes show?", options: ["*Who he is", "His age", "His school"] }
+      { q: "What is Gus wearing today?", options: ["*Jeans, a green hoodie and trainers", "A white shirt and a grey skirt", "A blue jumper"] },
+      { q: "Why does Harriet like her uniform?", options: ["*It's easy and fair.", "It's very cheap.", "Its colour is green."] },
+      { q: "Why does Gus like his clothes?", options: ["*He can wear his favourite things.", "They are new.", "His mum chooses them."] },
+      { q: "What do Gus's clothes show?", options: ["*Who he is", "His age", "His school"] }
     ],
     vocab: [
       ["uniform", "special clothes that all people in a group wear"],
@@ -5874,12 +5874,12 @@ What about you? Do you want a school uniform?`,
       ["fair", "equal for everybody"]
     ],
     gaps: [
-      "Emma [puts](put) on her uniform every morning.",
+      "Harriet [puts](put) on her uniform every morning.",
       "All the students [wear](wear) the same clothes.",
       "Czech schools [don't have/do not have](not have) uniforms.",
-      "Today, Peter [is wearing/'s wearing](wear) jeans.",
-      "Emma [likes](like) her uniform.",
-      "Peter likes his own clothes [better](good).",
+      "Today, Gus [is wearing/'s wearing](wear) jeans.",
+      "Harriet [likes](like) her uniform.",
+      "Gus likes his own clothes [better](good).",
       "Look! The students [are walking/'re walking](walk) to school."
     ],
     writing: "Write 4 to 6 sentences. What do you wear to school? Do you want a uniform? Why or why not?"
@@ -6069,7 +6069,7 @@ Freddie lives in London. He waits in queues for other people! People pay him, an
 
 Rosa is an ice cream taster in the USA. Every day, she tastes new ice creams. She uses a gold spoon, because a gold spoon doesn't change the taste. She doesn't eat all the ice cream. She tastes it, and then she spits it out!
 
-Ken builds big models with Lego bricks. He works at a Lego park in England. His models are houses, ships and animals. One model has two hundred thousand bricks!
+Dexter builds big models with Lego bricks. He works at a Lego park in England. His models are houses, ships and animals. One model has two hundred thousand bricks!
 
 Which job do you like?`,
     questions: [
@@ -6079,8 +6079,8 @@ Which job do you like?`,
       { q: "What is Rosa's job?", options: ["*Ice cream taster", "Cook", "Teacher"] },
       { q: "What kind of spoon does Rosa use?", options: ["*A gold spoon", "A plastic spoon", "A big spoon"] },
       { q: "Does Rosa eat all the ice cream?", options: ["*No, she spits it out.", "Yes, every day.", "Yes, but only on Fridays."] },
-      { q: "What does Ken build?", options: ["*Models with Lego bricks", "Real houses", "Ships for the sea"] },
-      { q: "How many bricks has one of Ken's models got?", options: ["*Two hundred thousand", "Two hundred", "Two thousand"] }
+      { q: "What does Dexter build?", options: ["*Models with Lego bricks", "Real houses", "Ships for the sea"] },
+      { q: "How many bricks has one of Dexter's models got?", options: ["*Two hundred thousand", "Two hundred", "Two thousand"] }
     ],
     vocab: [
       ["unusual", "different and strange"],
@@ -6095,7 +6095,7 @@ Which job do you like?`,
       "People [pay](pay) him to wait.",
       "Rosa [tastes](taste) new ice creams every day.",
       "She [doesn't eat/does not eat](not eat) all the ice cream.",
-      "Ken [works](work) at a Lego park.",
+      "Dexter [works](work) at a Lego park.",
       "[There are](there / be) two hundred thousand bricks in one model.",
       "I [can't wait/cannot wait](not can wait) for ten hours!"
     ],
@@ -6110,27 +6110,27 @@ Which job do you like?`,
     topic: "Work & Future",
     grammar: ["Past Simple", "Present Simple", "Present Continuous", "Comparatives & Superlatives"],
     intro: "A day with a golf ball diver, and a few more jobs you never knew about.",
-    text: `Last summer, I spent a day with Jake. Jake is a golf ball diver in Florida, in the USA.
+    text: `Last summer, I spent a day with Tyler. Tyler is a golf ball diver in Florida, in the USA.
 
-Golf players often hit their balls into lakes. They don't go in and get them. But Jake does! He puts on his diving clothes and goes into the dark water. He can't see anything, so he finds the balls with his hands. Then he cleans the balls and sells them again.
+Golf players often hit their balls into lakes. They don't go in and get them. But Tyler does! He puts on his diving clothes and goes into the dark water. He can't see anything, so he finds the balls with his hands. Then he cleans the balls and sells them again.
 
-"It isn't an easy job," Jake told me. "The water is cold and dirty, and I can't see anything!"
+"It isn't an easy job," Tyler told me. "The water is cold and dirty, and I can't see anything!"
 
 Was he scared? "Sometimes," he laughed. "But I love my job. Every day is different, and I'm my own boss."
 
 There are many other unusual jobs. In Tokyo, train pushers help people get into very full trains in the morning. In China, panda nannies look after baby pandas. And some holiday companies pay people to test water slides. They go down the slides all day and write reports!
 
-Right now, I'm writing a report too. It's about my day with Jake. My hands are still cold!
+Right now, I'm writing a report too. It's about my day with Tyler. My hands are still cold!
 
 Which job is the best for you?`,
     questions: [
-      { q: "Where does Jake work?", options: ["*In Florida", "In Tokyo", "In China"] },
-      { q: "What does Jake look for?", options: ["*Golf balls", "Fish", "Old coins"] },
-      { q: "How does Jake find the balls?", options: ["*With his hands", "With his eyes", "With a dog"] },
-      { q: "How does Jake feel about his job?", options: ["*He loves it.", "He hates it.", "He is bored."] },
-      { q: "What does Jake do with the balls?", options: ["*He cleans them and sells them.", "He throws them away.", "He gives them to children."] },
-      { q: "Which is NOT a problem in Jake's job?", options: ["*The water is too hot.", "The water is cold.", "He can't see anything."] },
-      { q: "Why does Jake love his job?", options: ["*Every day is different and he's his own boss.", "It's very easy.", "He works with his friends."] },
+      { q: "Where does Tyler work?", options: ["*In Florida", "In Tokyo", "In China"] },
+      { q: "What does Tyler look for?", options: ["*Golf balls", "Fish", "Old coins"] },
+      { q: "How does Tyler find the balls?", options: ["*With his hands", "With his eyes", "With a dog"] },
+      { q: "How does Tyler feel about his job?", options: ["*He loves it.", "He hates it.", "He is bored."] },
+      { q: "What does Tyler do with the balls?", options: ["*He cleans them and sells them.", "He throws them away.", "He gives them to children."] },
+      { q: "Which is NOT a problem in Tyler's job?", options: ["*The water is too hot.", "The water is cold.", "He can't see anything."] },
+      { q: "Why does Tyler love his job?", options: ["*Every day is different and he's his own boss.", "It's very easy.", "He works with his friends."] },
       { q: "What do train pushers do?", options: ["*They help people get into full trains.", "They drive trains.", "They clean trains."] },
       { q: "What do panda nannies do?", options: ["*They look after baby pandas.", "They sell toy pandas.", "They take photos for tourists."] },
       { q: "What is the writer doing right now?", options: ["*Writing a report", "Diving in a lake", "Testing a water slide"] }
@@ -6146,11 +6146,11 @@ Which job is the best for you?`,
       ["report", "a text that tells people about something"]
     ],
     gaps: [
-      "Last summer, I [spent](spend) a day with Jake.",
-      "Jake [puts](put) on his diving clothes.",
+      "Last summer, I [spent](spend) a day with Tyler.",
+      "Tyler [puts](put) on his diving clothes.",
       "He [can't see/cannot see](not can see) anything in the water.",
-      "\"It [isn't/is not](not be) an easy job,\" Jake told me.",
-      "Jake [laughed](laugh) at my question.",
+      "\"It [isn't/is not](not be) an easy job,\" Tyler told me.",
+      "Tyler [laughed](laugh) at my question.",
       "Right now, I [am writing/'m writing](write) a report.",
       "The water in the lake is [colder](cold) than the sea.",
       "Which job is [the most interesting](interesting)?",
@@ -8080,7 +8080,7 @@ Gretel was clever. The witch went into the garden shed, and Gretel quickly close
 
 Gretel opened the cage. Inside the house, there was a box of gold. The children ran home. Their father was so happy to see them! The witch stayed in the shed, and the children never went back.`,
     questions: [
-      { q: "What were the children's names?", options: ["*Hansel and Gretel", "Jack and Jill", "Tom and Anna"] },
+      { q: "What were the children's names?", options: ["*Hansel and Gretel", "Jack and Jill", "Archie and Edie"] },
       { q: "Why did they go into the forest?", options: ["*To get wood with their father", "To find a witch", "To pick flowers"] },
       { q: "What happened in the forest?", options: ["*They got lost.", "They met a wolf.", "They found their mother."] },
       { q: "What was the house made of?", options: ["*Cake and sugar", "Bricks", "Wood"] },
