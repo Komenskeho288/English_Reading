@@ -700,8 +700,8 @@ function renderLesson(L) {
         ${stepHead(num("write"), "write", "Write")}
         <p class="task">${esc(L.writing)}</p>
         <textarea class="write" id="write-${esc(L.id)}" aria-label="Your text" placeholder="Start writing here…" spellcheck="false" autocorrect="off" autocomplete="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false"></textarea>
-        <div class="row-btns"><span class="wcount" id="w-count">0 words</span>${TEACHERS_.length ? "" : `<button class="btn" id="w-copy">Copy my text</button>`}<span class="small" id="w-msg" aria-live="polite"></span></div>
-        <p class="small">Type your own text: pasting is switched off.${TEACHERS_.length ? " When you finish, send it to your teacher in the last step." : " Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom."}</p>
+        <div class="row-btns"><span class="wcount" id="w-count">0 words</span><button class="btn" id="w-copy">Copy my text</button><span class="small" id="w-msg" aria-live="polite"></span></div>
+        <p class="small">Type your own text: pasting is switched off.${TEACHERS_.length ? " When you finish, send it to your teacher in the last step, or copy it and paste it where your teacher asks (for example Google Classroom)." : " Your teacher will tell you how to hand it in, for example by pasting it into Google Classroom."}</p>
       </section>` : ""}
 
       ${TEACHERS_.length ? `
@@ -955,6 +955,7 @@ function renderLesson(L) {
     ta.addEventListener("paste", noPaste); ta.addEventListener("drop", noPaste);
     ta.addEventListener("beforeinput", e => { if (e.inputType === "insertFromPaste" || e.inputType === "insertFromDrop" || e.inputType === "insertFromPasteAsQuotation") noPaste(e); });
     if ($("#w-copy")) $("#w-copy").onclick = async () => {
+      if (!ta.value.trim()) { $("#w-msg").textContent = "Write your text first."; ta.focus(); return; }
       try { await navigator.clipboard.writeText(ta.value); $("#w-msg").textContent = "Copied. Now paste it where your teacher asked."; }
       catch (e) { ta.select(); $("#w-msg").textContent = "Press Ctrl+C (or Copy) to copy the selected text."; }
     };
