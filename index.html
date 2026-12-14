@@ -317,6 +317,12 @@ textarea.write { width: 100%; min-height: 200px; border: 1px solid var(--line); 
 .send-fields label:not(:first-child) { flex: 0 1 140px; }
 .send-fields input { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 12px; font-size: 1rem; color: var(--ink); }
 .row-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+
+/* Coloured top band (the shared tab bar keeps it in the puzzle colour). Set here too so the page
+   opens with the band already in place, without a jump. */
+@media (min-width:700px){body{background-image:linear-gradient(#FF8C1A,#FF8C1A);background-size:100% 250px;background-repeat:no-repeat}
+ .site-head .tagline{padding-bottom:60px}}
+.site-head .brand,.site-head .tagline{color:#14213d}
 </style>
 <script src="https://komenskeho288.github.io/tabs.js" defer></script>
 </head>
