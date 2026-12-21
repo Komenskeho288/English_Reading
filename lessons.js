@@ -2522,6 +2522,220 @@ If the Victorians hadn't fallen in love with Christmas, would we still celebrate
     ],
     writing: "Write an essay (150 to 200 words): 'Christmas today has lost its original meaning.' Do you agree? Use ideas from the text and at least one third or mixed conditional."
   },
+  /* ================== THE KING OF KINGS (video: The Story of Baby Jesus) ================== */
+  {
+    id: "kingofkings-a1",
+    title: "The King of Kings",
+    level: "A1",
+    topic: "History & Culture",
+    grammar: ["Present Simple", "Past Simple", "There is / There are", "Articles"],
+    intro: "A famous writer, his son, a cat and the Christmas story in a new film.",
+    text: `The King of Kings is a cartoon film from 2025. It tells the Christmas story and the life of Jesus.
+
+The idea comes from a famous English writer, Charles Dickens. Dickens had ten children. Every Christmas, he read them a story about Jesus. He wrote it only for his children. People couldn't buy the book until 1934.
+
+In the film, Dickens tells the story to his son, Walter. Walter has a cat called Willa.
+
+First, an angel visits a young woman called Mary. He tells her: "You are going to have a baby." Mary and Joseph travel to Bethlehem. There is no room for them, so the baby, Jesus, sleeps in a manger. A manger is a box for animal food!
+
+Wise men follow a big star. They bring three presents: gold, frankincense and myrrh. But King Herod is angry.
+
+Famous actors speak in the film. Mark Hamill, Luke Skywalker from Star Wars, is King Herod.`,
+    questions: [
+      { q: "When is the film from?", options: ["*2025", "1934", "1843"] },
+      { q: "Who was Charles Dickens?", options: ["*A famous English writer", "A king", "An actor from Star Wars"] },
+      { q: "How many children did Dickens have?", options: ["*Ten", "Two", "Three"] },
+      { q: "When could people first buy Dickens's book about Jesus?", options: ["*In 1934", "In 2025", "Every Christmas"] },
+      { q: "Who listens to the story in the film?", options: ["*Walter, Dickens's son", "Mary", "King Herod"] },
+      { q: "What is a manger?", options: ["*A box for animal food", "A small house", "A kind of star"] },
+      { q: "What presents do the wise men bring?", options: ["*Gold, frankincense and myrrh", "Toys, books and sweets", "Gold, silver and bread"] },
+      { q: "Who is the voice of King Herod in the film?", options: ["*Mark Hamill", "Walter", "Charles Dickens"] }
+    ],
+    vocab: [
+      ["cartoon film", "a film with drawn pictures, not real people"],
+      ["writer", "a person who writes books"],
+      ["angel", "a spirit that brings messages from God"],
+      ["travel", "go from one place to another"],
+      ["follow", "go after someone or something"],
+      ["angry", "feeling very bad because something is wrong"]
+    ],
+    gapBank: true,
+    gaps: [
+      "Dickens [had](have) ten children.",
+      "Every Christmas, he [read](read) them a story.",
+      "Walter [has](have) a cat called Willa.",
+      "[There is](there is / there are) no room for Mary and Joseph.",
+      "The wise men [bring](bring) three presents.",
+      "King Herod [is](be) angry.",
+      "Dickens was [a](a / an / the) famous English writer."
+    ],
+    writing: "Watch the video again. Write 4 to 6 sentences about the Christmas story. Who is in it? Where does the baby sleep? What presents do the wise men bring? What do you like in the video?"
+  },
+  {
+    id: "kingofkings-a2",
+    title: "The King of Kings",
+    level: "A2",
+    topic: "History & Culture",
+    grammar: ["Past Simple", "Past Continuous", "Present Perfect", "Comparatives & Superlatives"],
+    intro: "A real Dickens book, a South Korean film and a famous Star Wars actor.",
+    text: `Have you seen The King of Kings? It's an animated film from 2025 about the life of Jesus, and it begins with the Christmas story.
+
+The film is based on a real book. Between 1846 and 1849, the English writer Charles Dickens wrote a short story of Jesus's life for his children. While he was writing it, he was also working on his famous novel David Copperfield. He read the story to his children every Christmas, but he didn't want anybody else to read it. The book stayed in the family for many years. It was finally published in 1934, 64 years after Dickens died.
+
+In the film, Dickens is telling the story to his young son Walter. At first, Walter is more interested in games and his cat, Willa. Slowly, he starts to listen.
+
+The Christmas part of the story follows the Bible. The angel Gabriel visits Mary in Nazareth. Later, Mary and Joseph travel about 150 kilometres to Bethlehem, because the Roman emperor wants to count all the people. While they are staying there, Jesus is born. They put him in a manger, because there is no other bed. Angels tell some shepherds the news, and wise men from the East follow a star. They bring gold, frankincense and myrrh. Did you know that the Bible never says there were three wise men? People guessed the number from the three presents.
+
+The film was made in South Korea by director Seong-ho Jang. Many famous actors gave their voices to it: Kenneth Branagh is Charles Dickens, Oscar Isaac is Jesus, and Mark Hamill, Luke Skywalker from Star Wars, plays the cruel King Herod.`,
+    questions: [
+      { q: "What kind of film is The King of Kings?", options: ["*An animated film", "A silent film", "A TV series"] },
+      { q: "When did Dickens write his story of Jesus?", options: ["*Between 1846 and 1849", "In 1934", "In 2025"] },
+      { q: "What else was Dickens writing at that time?", options: ["*David Copperfield", "A Christmas Carol", "Star Wars"] },
+      { q: "Why didn't people know the book for a long time?", options: ["*Dickens didn't want anybody else to read it.", "Nobody liked it.", "It was lost in Korea."] },
+      { q: "How many years after Dickens died was the book published?", options: ["*64", "34", "100"] },
+      { q: "What is Walter more interested in at first?", options: ["*Games and his cat", "Books", "The Bible"] },
+      { q: "Where does the angel Gabriel visit Mary?", options: ["*In Nazareth", "In Bethlehem", "In Rome"] },
+      { q: "Why do Mary and Joseph travel to Bethlehem?", options: ["*The Roman emperor wants to count the people.", "They want to see the star.", "They want to visit King Herod."] },
+      { q: "What does the Bible say about the number of wise men?", options: ["*Nothing. People guessed three from the presents.", "There were exactly three.", "There were twelve."] },
+      { q: "Where was the film made?", options: ["*In South Korea", "In England", "In Bethlehem"] }
+    ],
+    vocab: [
+      ["animated", "made from drawings or computer pictures, not filmed with actors"],
+      ["based on", "using something as the starting point"],
+      ["publish", "print a book so that people can buy it"],
+      ["at first", "at the beginning"],
+      ["emperor", "a very powerful king of a big empire"],
+      ["count", "find out how many people or things there are"],
+      ["guess", "say what you think, without knowing for sure"],
+      ["cruel", "happy to make other people suffer"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Dickens [wrote](write) the story for his children.",
+      "He [read](read) it to them every Christmas.",
+      "While Dickens [was writing](write) the story, he was also working on David Copperfield.",
+      "Walter [was playing](play) with his cat when his father started the story.",
+      "[Have you seen](you / see) The King of Kings?",
+      "At first, Walter is [more interested](interested) in games than in stories.",
+      "Bethlehem is about 150 kilometres from [–](a / the / –) Nazareth.",
+      "Mark Hamill is famous for [the](a / the / –) Star Wars films."
+    ],
+    writing: "Write 50 to 80 words. Which story did your parents or grandparents tell you when you were small? What was it about? Why do you still remember it?"
+  },
+  {
+    id: "kingofkings-b1",
+    title: "The King of Kings",
+    level: "B1",
+    topic: "History & Culture",
+    grammar: ["Past Perfect", "Present Perfect", "Conditionals", "Comparatives & Superlatives"],
+    intro: "Dickens's secret Christmas story, now on cinema screens around the world.",
+    text: `Charles Dickens is best known for 'A Christmas Carol', but in 2025 a different Christmas story of his reached cinemas around the world. The animated film The King of Kings retells the life of Jesus, and it opens with the Nativity, the story of Jesus's birth. What makes it unusual is the storyteller: Dickens himself.
+
+The film is inspired by a little-known book, 'The Life of Our Lord'. Dickens wrote it between 1846 and 1849, while he was also working on 'David Copperfield', and he read it aloud to his children every Christmas. He had written it for them alone, and he refused to let it be published. After his death in 1870, the handwritten manuscript stayed with the family, and it wasn't printed until 1934, by which time the last of his ten children had died.
+
+The film uses this real tradition as its frame. Dickens, voiced by Kenneth Branagh, tells the story to his restless son Walter, who would rather play with his cat, Willa. Step by step, the boy is drawn into the story.
+
+The Nativity scenes follow the Gospels of Matthew and Luke. The angel Gabriel tells Mary that she will have a son. A Roman census forces Joseph and Mary to travel to Bethlehem, where Jesus is laid in a manger. Shepherds hear the news from angels, and wise men from the East follow a star, carrying gold, frankincense and myrrh. Their visit worries King Herod, who has heard that a new 'king of the Jews' has been born.
+
+Here's a fact that surprises many people: the Bible never says how many wise men there were. The famous number three is simply a guess based on the three gifts.
+
+Behind the cartoon characters are some big names. Pierce Brosnan, a former James Bond, is Pontius Pilate, and Mark Hamill, Luke Skywalker himself, plays Herod. The film was written and directed by Seong-ho Jang and made by a South Korean animation studio. If Dickens could see his private bedtime story on cinema screens in nearly fifty countries today, he would probably be shocked. After all, he had never wanted strangers to read it at all.`,
+    questions: [
+      { q: "Why would Dickens probably be surprised by the film, according to the writer?", options: ["*He never meant the story for the public.", "He hated cartoons.", "He didn't like Christmas."] },
+      { q: "Which statement about the cast is true?", options: ["*A former James Bond plays Pontius Pilate.", "Kenneth Branagh plays Jesus.", "Mark Hamill plays Walter."] },
+      { q: "What did Dickens write at the same time as his story of Jesus?", options: ["*The novel 'David Copperfield'", "'A Christmas Carol'", "A play about King Herod"] },
+      { q: "Where does the idea of three wise men come from?", options: ["*The number of gifts they brought", "The Gospel of Luke", "Dickens's book"] },
+      { q: "What had happened by the time the book was printed?", options: ["*All of Dickens's children had died.", "The film had been made.", "The manuscript had been lost."] },
+      { q: "Why do Mary and Joseph go to Bethlehem?", options: ["*The Romans are counting the population.", "They want to hide from Herod.", "They are following a star."] },
+      { q: "How does the film present the story of Jesus?", options: ["*As a story a father tells his son", "As a documentary", "Through the eyes of the wise men"] },
+      { q: "Why is King Herod worried?", options: ["*He hears that a new king has been born.", "The shepherds don't pay taxes.", "The wise men forgot his gifts."] },
+      { q: "What is Walter like at the beginning?", options: ["*He'd prefer to play than to listen.", "He already knows the story well.", "He's afraid of his father."] },
+      { q: "Who made the film?", options: ["*A South Korean director and studio", "A British TV company", "Dickens's great-great-grandson"] }
+    ],
+    vocab: [
+      ["retell", "tell a story again, often in a new way"],
+      ["little-known", "not known by many people"],
+      ["refuse", "say that you will not do or allow something"],
+      ["manuscript", "a text written by hand before it is printed"],
+      ["restless", "unable to keep still or stay calm"],
+      ["be drawn into", "slowly become interested in and involved with something"],
+      ["census", "an official count of all the people in a country"],
+      ["a big name", "a famous person"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Dickens [had written/'d written](write) the story for his children alone.",
+      "He [was working](work) on 'David Copperfield' at the same time.",
+      "By 1934, the last of his children [had died/'d died](die).",
+      "Many people [have never noticed/'ve never noticed](never / notice) that the Bible doesn't give the number of wise men.",
+      "If Dickens [could](can) see the film today, he would probably be shocked.",
+      "If Walter listened more carefully, he [would understand/'d understand](understand) the story better.",
+      "The wise men came from [the](a / the / –) East.",
+      "Dickens is [best](well) known for 'A Christmas Carol'."
+    ],
+    writing: "Write a short review (100 to 150 words) of a film or series you have seen that is based on a book or a true story. What is it about? Who is in it? Would you recommend it? Use at least one second conditional (If you liked ..., you would ...)."
+  },
+  {
+    id: "kingofkings-b2",
+    title: "The King of Kings",
+    level: "B2",
+    topic: "History & Culture",
+    grammar: ["Past Perfect", "Conditionals", "Present Perfect", "Articles"],
+    intro: "How a book Dickens kept from the public became a 2025 film with a Hollywood cast.",
+    text: `When The King of Kings reached cinemas in April 2025, timed to arrive just before Easter, few people in the audience knew that the story rested on one of the best-kept secrets in English literature.
+
+Between 1846 and 1849, while he was also writing 'David Copperfield', Charles Dickens produced a short, plainly written account of the life of Jesus for his own children. He called it 'The Life of Our Lord' and read it aloud to them every Christmas. Unlike almost everything else he wrote, it was never meant for the public. Dickens forbade its publication, and after his death in 1870 the manuscript passed to his sister-in-law, Georgina Hogarth, and later to his son Henry. The family kept their promise for more than six decades: the book only appeared in 1934, after the last of Dickens's children had died. Had the family decided otherwise, we might never have read it at all.
+
+The film turns that private ritual into its framing device. Dickens, voiced by Kenneth Branagh, is trying to win the attention of his son Walter, a boy who is far more interested in his cat Willa than in a bedtime story.
+
+The Nativity sequence draws on two Gospels, which, interestingly, tell rather different parts of the story. Luke gives us the angel Gabriel, the census that sends Mary and Joseph to Bethlehem, the manger and the shepherds. Matthew provides the star, the wise men, or Magi, with their gold, frankincense and myrrh, and the jealous King Herod. Nowhere does either Gospel state that there were three Magi, or that they were kings; both ideas developed centuries later, largely from the three gifts.
+
+Despite its gentle look, the film is a truly international production. It was written and directed by the South Korean filmmaker Seong-ho Jang and animated by Mofac, a studio in Seoul, yet its voice cast reads like a Hollywood guest list: Oscar Isaac as Jesus, Uma Thurman as Dickens's wife Catherine, Ben Kingsley as the high priest Caiaphas and Pierce Brosnan, a former James Bond, as Pontius Pilate. In a piece of casting that fans loved, Mark Hamill, once the heroic Luke Skywalker, voices the villain Herod.
+
+The title itself has a long screen history. Cecil B. DeMille released a silent film called The King of Kings in 1927, and Hollywood returned to a very similar title in 1961. Each generation, it seems, has retold the story in the medium of its day: silent film, widescreen epic and now computer animation.
+
+Dickens, who once insisted that no copy of his little book should ever leave the house, would surely have been astonished to see it reach cinema screens in nearly fifty countries.`,
+    questions: [
+      { q: "What does the writer mean by 'one of the best-kept secrets in English literature'?", options: ["*A Dickens book that stayed private for decades", "A lost Dickens novel that was never found", "A secret about Dickens's son Walter"] },
+      { q: "Which detail comes from Matthew's Gospel, not Luke's?", options: ["*The star and the wise men", "The shepherds", "The census"] },
+      { q: "How was 'The Life of Our Lord' different from most of Dickens's work?", options: ["*It was written only for his family.", "It was written in verse.", "It was much longer."] },
+      { q: "What made Mark Hamill's role notable?", options: ["*An actor famous as a hero voices the villain.", "He voices Jesus.", "He also directed the film."] },
+      { q: "Who looked after the manuscript immediately after Dickens died?", options: ["*His sister-in-law", "His son Walter", "A film studio"] },
+      { q: "What does the writer say about the 'three kings'?", options: ["*Neither the number nor the title appears in the Gospels.", "Matthew names all three.", "Luke says they were kings."] },
+      { q: "Why did the book finally appear in 1934?", options: ["*Dickens's last surviving child had died.", "A film company bought it.", "It was found in a drawer."] },
+      { q: "Why was the release date in April significant?", options: ["*It was timed to come just before Easter.", "Dickens was born in April.", "It was the film's 100th anniversary."] },
+      { q: "What role does Dickens play in the film's structure?", options: ["*He is the storyteller who frames the story.", "He is one of the wise men.", "He directs the film."] },
+      { q: "What does the writer suggest about the film's title?", options: ["*Earlier films have used it or a very similar one.", "It was Dickens's original title.", "It was invented in 2025."] },
+      { q: "What point does the writer make about the production?", options: ["*It combines a South Korean studio with a Hollywood cast.", "It was made entirely in Hollywood.", "It was made in Britain."] },
+      { q: "What does the writer imply would have happened if the family had published the book earlier?", options: ["*Dickens's wishes would have been broken.", "The film would never have been made.", "The book would have been forgotten."] }
+    ],
+    vocab: [
+      ["best-kept secret", "something good that few people know about"],
+      ["forbid", "officially say that something must not happen"],
+      ["manuscript", "a text written by hand before it is printed"],
+      ["framing device", "a story that surrounds and introduces the main story"],
+      ["draw on", "use something as a source"],
+      ["jealous", "angry because someone may take what you have"],
+      ["casting", "choosing which actors will play which roles"],
+      ["villain", "the bad character in a story"],
+      ["medium", "a way of communicating, such as film, radio or TV"],
+      ["astonished", "extremely surprised"]
+    ],
+    gapNote: "Type – (a dash) where no word is needed.",
+    gaps: [
+      "Dickens [had already written/'d already written](already / write) 'A Christmas Carol' when he began the book.",
+      "After his death, the manuscript [passed/was passed](pass) to his sister-in-law.",
+      "By 1934, the last of his children [had died/'d died](die).",
+      "If Dickens [had known/'d known](know) about the film, he would have been astonished.",
+      "Had the family decided otherwise, we [might never have read](might / never / read) it.",
+      "Nowhere [does](do) either Gospel say that there were three Magi.",
+      "The story [has been retold](retell) on screen many times since 1927.",
+      "Dickens was trying to win [the](a / the / –) attention of his son.",
+      "The film reached cinemas in [–](a / the / –) April 2025.",
+      "Walter is far [more interested](interested) in his cat than in the story."
+    ],
+    writing: "Write an article (150 to 200 words) for a school magazine: 'Should films change the books and stories they are based on?' Use The King of Kings and at least one other film as examples, and include at least one third or mixed conditional."
+  },
   /* ================== THE BEST PRESENT I EVER GAVE ================== */
   {
     id: "bestgave-a1",
